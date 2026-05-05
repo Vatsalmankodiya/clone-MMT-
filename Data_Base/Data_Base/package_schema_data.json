@@ -1,0 +1,5142 @@
+[
+    {
+        "packageId": "PKG1000",
+        "packageTitle": "Goa Special Package 0",
+        "destination": "Goa",
+        "country": "India",
+        "city": "Goa",
+        "duration": "5N/6D",
+        "category": "Honeymoon",
+        "pricePerPerson": 21387,
+        "originalPrice": 27689,
+        "discount": 11,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Goa,0",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Goa,city,0",
+            "https://source.unsplash.com/400x300/?Goa,tour,0"
+        ],
+        "availableFrom": "2026-04-09T19:36:07.017783",
+        "availableTo": "2026-06-08T19:36:07.017783",
+        "seatsAvailable": 8,
+        "rating": 4.5,
+        "totalReviews": 25,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.018869",
+        "updatedAt": "2026-04-03T19:36:07.018875"
+    },
+    {
+        "packageId": "PKG1001",
+        "packageTitle": "Dubai Special Package 1",
+        "destination": "Dubai",
+        "country": "UAE",
+        "city": "Dubai",
+        "duration": "6N/7D",
+        "category": "Honeymoon",
+        "pricePerPerson": 79478,
+        "originalPrice": 83328,
+        "discount": 26,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "Day 7 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Dubai,1",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Dubai,city,1",
+            "https://source.unsplash.com/400x300/?Dubai,tour,1"
+        ],
+        "availableFrom": "2026-04-08T19:36:07.017783",
+        "availableTo": "2026-06-07T19:36:07.017783",
+        "seatsAvailable": 7,
+        "rating": 4.5,
+        "totalReviews": 46,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.018942",
+        "updatedAt": "2026-04-03T19:36:07.018947"
+    },
+    {
+        "packageId": "PKG1002",
+        "packageTitle": "Goa Special Package 2",
+        "destination": "Goa",
+        "country": "India",
+        "city": "Goa",
+        "duration": "3N/4D",
+        "category": "Adventure",
+        "pricePerPerson": 28987,
+        "originalPrice": 41953,
+        "discount": 20,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Goa,2",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Goa,city,2",
+            "https://source.unsplash.com/400x300/?Goa,tour,2"
+        ],
+        "availableFrom": "2026-04-12T19:36:07.017783",
+        "availableTo": "2026-06-11T19:36:07.017783",
+        "seatsAvailable": 10,
+        "rating": 4.4,
+        "totalReviews": 8,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.018998",
+        "updatedAt": "2026-04-03T19:36:07.019002"
+    },
+    {
+        "packageId": "PKG1003",
+        "packageTitle": "Paris Special Package 3",
+        "destination": "Paris",
+        "country": "France",
+        "city": "Paris",
+        "duration": "6N/7D",
+        "category": "Adventure",
+        "pricePerPerson": 87050,
+        "originalPrice": 92307,
+        "discount": 15,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "Day 7 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Paris,3",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Paris,city,3",
+            "https://source.unsplash.com/400x300/?Paris,tour,3"
+        ],
+        "availableFrom": "2026-04-05T19:36:07.017783",
+        "availableTo": "2026-06-04T19:36:07.017783",
+        "seatsAvailable": 5,
+        "rating": 4.6,
+        "totalReviews": 5,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019051",
+        "updatedAt": "2026-04-03T19:36:07.019055"
+    },
+    {
+        "packageId": "PKG1004",
+        "packageTitle": "Jaipur Special Package 4",
+        "destination": "Jaipur",
+        "country": "India",
+        "city": "Jaipur",
+        "duration": "6N/7D",
+        "category": "Family",
+        "pricePerPerson": 47664,
+        "originalPrice": 58918,
+        "discount": 21,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "Day 7 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Jaipur,4",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Jaipur,city,4",
+            "https://source.unsplash.com/400x300/?Jaipur,tour,4"
+        ],
+        "availableFrom": "2026-04-04T19:36:07.017783",
+        "availableTo": "2026-06-03T19:36:07.017783",
+        "seatsAvailable": 19,
+        "rating": 4.2,
+        "totalReviews": 26,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019103",
+        "updatedAt": "2026-04-03T19:36:07.019107"
+    },
+    {
+        "packageId": "PKG1005",
+        "packageTitle": "Goa Special Package 5",
+        "destination": "Goa",
+        "country": "India",
+        "city": "Goa",
+        "duration": "4N/5D",
+        "category": "Holiday",
+        "pricePerPerson": 61275,
+        "originalPrice": 65053,
+        "discount": 10,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Goa,5",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Goa,city,5",
+            "https://source.unsplash.com/400x300/?Goa,tour,5"
+        ],
+        "availableFrom": "2026-04-05T19:36:07.017783",
+        "availableTo": "2026-06-04T19:36:07.017783",
+        "seatsAvailable": 9,
+        "rating": 3.9,
+        "totalReviews": 9,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019155",
+        "updatedAt": "2026-04-03T19:36:07.019159"
+    },
+    {
+        "packageId": "PKG1006",
+        "packageTitle": "Bali Special Package 6",
+        "destination": "Bali",
+        "country": "Indonesia",
+        "city": "Bali",
+        "duration": "4N/5D",
+        "category": "Holiday",
+        "pricePerPerson": 49880,
+        "originalPrice": 64394,
+        "discount": 11,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Bali,6",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Bali,city,6",
+            "https://source.unsplash.com/400x300/?Bali,tour,6"
+        ],
+        "availableFrom": "2026-04-10T19:36:07.017783",
+        "availableTo": "2026-06-09T19:36:07.017783",
+        "seatsAvailable": 12,
+        "rating": 3.5,
+        "totalReviews": 48,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019203",
+        "updatedAt": "2026-04-03T19:36:07.019207"
+    },
+    {
+        "packageId": "PKG1007",
+        "packageTitle": "Goa Special Package 7",
+        "destination": "Goa",
+        "country": "India",
+        "city": "Goa",
+        "duration": "3N/4D",
+        "category": "Honeymoon",
+        "pricePerPerson": 107823,
+        "originalPrice": 119622,
+        "discount": 15,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Goa,7",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Goa,city,7",
+            "https://source.unsplash.com/400x300/?Goa,tour,7"
+        ],
+        "availableFrom": "2026-04-09T19:36:07.017783",
+        "availableTo": "2026-06-08T19:36:07.017783",
+        "seatsAvailable": 12,
+        "rating": 4.9,
+        "totalReviews": 27,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019247",
+        "updatedAt": "2026-04-03T19:36:07.019251"
+    },
+    {
+        "packageId": "PKG1008",
+        "packageTitle": "Dubai Special Package 8",
+        "destination": "Dubai",
+        "country": "UAE",
+        "city": "Dubai",
+        "duration": "5N/6D",
+        "category": "Family",
+        "pricePerPerson": 35989,
+        "originalPrice": 47060,
+        "discount": 19,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Dubai,8",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Dubai,city,8",
+            "https://source.unsplash.com/400x300/?Dubai,tour,8"
+        ],
+        "availableFrom": "2026-04-03T19:36:07.017783",
+        "availableTo": "2026-06-02T19:36:07.017783",
+        "seatsAvailable": 20,
+        "rating": 3.9,
+        "totalReviews": 7,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019299",
+        "updatedAt": "2026-04-03T19:36:07.019303"
+    },
+    {
+        "packageId": "PKG1009",
+        "packageTitle": "Bali Special Package 9",
+        "destination": "Bali",
+        "country": "Indonesia",
+        "city": "Bali",
+        "duration": "3N/4D",
+        "category": "Holiday",
+        "pricePerPerson": 34906,
+        "originalPrice": 42268,
+        "discount": 11,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Bali,9",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Bali,city,9",
+            "https://source.unsplash.com/400x300/?Bali,tour,9"
+        ],
+        "availableFrom": "2026-04-05T19:36:07.017783",
+        "availableTo": "2026-06-04T19:36:07.017783",
+        "seatsAvailable": 5,
+        "rating": 4.3,
+        "totalReviews": 7,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019345",
+        "updatedAt": "2026-04-03T19:36:07.019348"
+    },
+    {
+        "packageId": "PKG1010",
+        "packageTitle": "Bali Special Package 10",
+        "destination": "Bali",
+        "country": "Indonesia",
+        "city": "Bali",
+        "duration": "6N/7D",
+        "category": "Adventure",
+        "pricePerPerson": 86604,
+        "originalPrice": 101452,
+        "discount": 25,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "Day 7 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Bali,10",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Bali,city,10",
+            "https://source.unsplash.com/400x300/?Bali,tour,10"
+        ],
+        "availableFrom": "2026-04-08T19:36:07.017783",
+        "availableTo": "2026-06-07T19:36:07.017783",
+        "seatsAvailable": 8,
+        "rating": 4.8,
+        "totalReviews": 22,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019393",
+        "updatedAt": "2026-04-03T19:36:07.019396"
+    },
+    {
+        "packageId": "PKG1011",
+        "packageTitle": "Manali Special Package 11",
+        "destination": "Manali",
+        "country": "India",
+        "city": "Manali",
+        "duration": "5N/6D",
+        "category": "Honeymoon",
+        "pricePerPerson": 17852,
+        "originalPrice": 28425,
+        "discount": 6,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Train + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Manali,11",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Manali,city,11",
+            "https://source.unsplash.com/400x300/?Manali,tour,11"
+        ],
+        "availableFrom": "2026-04-10T19:36:07.017783",
+        "availableTo": "2026-06-09T19:36:07.017783",
+        "seatsAvailable": 7,
+        "rating": 4.6,
+        "totalReviews": 24,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019442",
+        "updatedAt": "2026-04-03T19:36:07.019446"
+    },
+    {
+        "packageId": "PKG1012",
+        "packageTitle": "Paris Special Package 12",
+        "destination": "Paris",
+        "country": "France",
+        "city": "Paris",
+        "duration": "3N/4D",
+        "category": "Adventure",
+        "pricePerPerson": 100003,
+        "originalPrice": 104716,
+        "discount": 13,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Paris,12",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Paris,city,12",
+            "https://source.unsplash.com/400x300/?Paris,tour,12"
+        ],
+        "availableFrom": "2026-04-05T19:36:07.017783",
+        "availableTo": "2026-06-04T19:36:07.017783",
+        "seatsAvailable": 5,
+        "rating": 4.4,
+        "totalReviews": 28,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019487",
+        "updatedAt": "2026-04-03T19:36:07.019491"
+    },
+    {
+        "packageId": "PKG1013",
+        "packageTitle": "Maldives Special Package 13",
+        "destination": "Maldives",
+        "country": "Maldives",
+        "city": "Maldives",
+        "duration": "4N/5D",
+        "category": "Holiday",
+        "pricePerPerson": 63745,
+        "originalPrice": 74678,
+        "discount": 21,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Maldives,13",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Maldives,city,13",
+            "https://source.unsplash.com/400x300/?Maldives,tour,13"
+        ],
+        "availableFrom": "2026-04-13T19:36:07.017783",
+        "availableTo": "2026-06-12T19:36:07.017783",
+        "seatsAvailable": 15,
+        "rating": 3.6,
+        "totalReviews": 13,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019534",
+        "updatedAt": "2026-04-03T19:36:07.019538"
+    },
+    {
+        "packageId": "PKG1014",
+        "packageTitle": "Manali Special Package 14",
+        "destination": "Manali",
+        "country": "India",
+        "city": "Manali",
+        "duration": "6N/7D",
+        "category": "Honeymoon",
+        "pricePerPerson": 17705,
+        "originalPrice": 21208,
+        "discount": 19,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Train + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "Day 7 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Manali,14",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Manali,city,14",
+            "https://source.unsplash.com/400x300/?Manali,tour,14"
+        ],
+        "availableFrom": "2026-04-05T19:36:07.017783",
+        "availableTo": "2026-06-04T19:36:07.017783",
+        "seatsAvailable": 9,
+        "rating": 3.5,
+        "totalReviews": 19,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019582",
+        "updatedAt": "2026-04-03T19:36:07.019586"
+    },
+    {
+        "packageId": "PKG1015",
+        "packageTitle": "Jaipur Special Package 15",
+        "destination": "Jaipur",
+        "country": "India",
+        "city": "Jaipur",
+        "duration": "4N/5D",
+        "category": "Holiday",
+        "pricePerPerson": 41396,
+        "originalPrice": 56019,
+        "discount": 7,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Jaipur,15",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Jaipur,city,15",
+            "https://source.unsplash.com/400x300/?Jaipur,tour,15"
+        ],
+        "availableFrom": "2026-04-06T19:36:07.017783",
+        "availableTo": "2026-06-05T19:36:07.017783",
+        "seatsAvailable": 11,
+        "rating": 4.2,
+        "totalReviews": 37,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019628",
+        "updatedAt": "2026-04-03T19:36:07.019632"
+    },
+    {
+        "packageId": "PKG1016",
+        "packageTitle": "Dubai Special Package 16",
+        "destination": "Dubai",
+        "country": "UAE",
+        "city": "Dubai",
+        "duration": "6N/7D",
+        "category": "Adventure",
+        "pricePerPerson": 90527,
+        "originalPrice": 97754,
+        "discount": 12,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "Day 7 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Dubai,16",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Dubai,city,16",
+            "https://source.unsplash.com/400x300/?Dubai,tour,16"
+        ],
+        "availableFrom": "2026-04-07T19:36:07.017783",
+        "availableTo": "2026-06-06T19:36:07.017783",
+        "seatsAvailable": 16,
+        "rating": 4.4,
+        "totalReviews": 38,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019678",
+        "updatedAt": "2026-04-03T19:36:07.019682"
+    },
+    {
+        "packageId": "PKG1017",
+        "packageTitle": "Paris Special Package 17",
+        "destination": "Paris",
+        "country": "France",
+        "city": "Paris",
+        "duration": "4N/5D",
+        "category": "Family",
+        "pricePerPerson": 46862,
+        "originalPrice": 53325,
+        "discount": 29,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Paris,17",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Paris,city,17",
+            "https://source.unsplash.com/400x300/?Paris,tour,17"
+        ],
+        "availableFrom": "2026-04-13T19:36:07.017783",
+        "availableTo": "2026-06-12T19:36:07.017783",
+        "seatsAvailable": 18,
+        "rating": 3.8,
+        "totalReviews": 49,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019723",
+        "updatedAt": "2026-04-03T19:36:07.019727"
+    },
+    {
+        "packageId": "PKG1018",
+        "packageTitle": "Paris Special Package 18",
+        "destination": "Paris",
+        "country": "France",
+        "city": "Paris",
+        "duration": "5N/6D",
+        "category": "Honeymoon",
+        "pricePerPerson": 77812,
+        "originalPrice": 89917,
+        "discount": 7,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Paris,18",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Paris,city,18",
+            "https://source.unsplash.com/400x300/?Paris,tour,18"
+        ],
+        "availableFrom": "2026-04-04T19:36:07.017783",
+        "availableTo": "2026-06-03T19:36:07.017783",
+        "seatsAvailable": 18,
+        "rating": 4.9,
+        "totalReviews": 42,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019907",
+        "updatedAt": "2026-04-03T19:36:07.019911"
+    },
+    {
+        "packageId": "PKG1019",
+        "packageTitle": "Manali Special Package 19",
+        "destination": "Manali",
+        "country": "India",
+        "city": "Manali",
+        "duration": "6N/7D",
+        "category": "Adventure",
+        "pricePerPerson": 39243,
+        "originalPrice": 51288,
+        "discount": 21,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "Day 7 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Manali,19",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Manali,city,19",
+            "https://source.unsplash.com/400x300/?Manali,tour,19"
+        ],
+        "availableFrom": "2026-04-09T19:36:07.017783",
+        "availableTo": "2026-06-08T19:36:07.017783",
+        "seatsAvailable": 19,
+        "rating": 4.0,
+        "totalReviews": 32,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.019991",
+        "updatedAt": "2026-04-03T19:36:07.019996"
+    },
+    {
+        "packageId": "PKG1020",
+        "packageTitle": "Jaipur Special Package 20",
+        "destination": "Jaipur",
+        "country": "India",
+        "city": "Jaipur",
+        "duration": "5N/6D",
+        "category": "Honeymoon",
+        "pricePerPerson": 39696,
+        "originalPrice": 48888,
+        "discount": 13,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Jaipur,20",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Jaipur,city,20",
+            "https://source.unsplash.com/400x300/?Jaipur,tour,20"
+        ],
+        "availableFrom": "2026-04-12T19:36:07.017783",
+        "availableTo": "2026-06-11T19:36:07.017783",
+        "seatsAvailable": 12,
+        "rating": 4.9,
+        "totalReviews": 30,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020041",
+        "updatedAt": "2026-04-03T19:36:07.020045"
+    },
+    {
+        "packageId": "PKG1021",
+        "packageTitle": "Manali Special Package 21",
+        "destination": "Manali",
+        "country": "India",
+        "city": "Manali",
+        "duration": "3N/4D",
+        "category": "Holiday",
+        "pricePerPerson": 16959,
+        "originalPrice": 30240,
+        "discount": 29,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Train + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Manali,21",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Manali,city,21",
+            "https://source.unsplash.com/400x300/?Manali,tour,21"
+        ],
+        "availableFrom": "2026-04-05T19:36:07.017783",
+        "availableTo": "2026-06-04T19:36:07.017783",
+        "seatsAvailable": 13,
+        "rating": 3.7,
+        "totalReviews": 13,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020113",
+        "updatedAt": "2026-04-03T19:36:07.020117"
+    },
+    {
+        "packageId": "PKG1022",
+        "packageTitle": "Bali Special Package 22",
+        "destination": "Bali",
+        "country": "Indonesia",
+        "city": "Bali",
+        "duration": "5N/6D",
+        "category": "Honeymoon",
+        "pricePerPerson": 95909,
+        "originalPrice": 101087,
+        "discount": 15,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Bali,22",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Bali,city,22",
+            "https://source.unsplash.com/400x300/?Bali,tour,22"
+        ],
+        "availableFrom": "2026-04-11T19:36:07.017783",
+        "availableTo": "2026-06-10T19:36:07.017783",
+        "seatsAvailable": 12,
+        "rating": 3.8,
+        "totalReviews": 42,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020184",
+        "updatedAt": "2026-04-03T19:36:07.020188"
+    },
+    {
+        "packageId": "PKG1023",
+        "packageTitle": "Goa Special Package 23",
+        "destination": "Goa",
+        "country": "India",
+        "city": "Goa",
+        "duration": "3N/4D",
+        "category": "Honeymoon",
+        "pricePerPerson": 21315,
+        "originalPrice": 28131,
+        "discount": 24,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Goa,23",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Goa,city,23",
+            "https://source.unsplash.com/400x300/?Goa,tour,23"
+        ],
+        "availableFrom": "2026-04-08T19:36:07.017783",
+        "availableTo": "2026-06-07T19:36:07.017783",
+        "seatsAvailable": 19,
+        "rating": 4.6,
+        "totalReviews": 17,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020228",
+        "updatedAt": "2026-04-03T19:36:07.020232"
+    },
+    {
+        "packageId": "PKG1024",
+        "packageTitle": "Maldives Special Package 24",
+        "destination": "Maldives",
+        "country": "Maldives",
+        "city": "Maldives",
+        "duration": "6N/7D",
+        "category": "Adventure",
+        "pricePerPerson": 61531,
+        "originalPrice": 74892,
+        "discount": 23,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "Day 7 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Maldives,24",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Maldives,city,24",
+            "https://source.unsplash.com/400x300/?Maldives,tour,24"
+        ],
+        "availableFrom": "2026-04-12T19:36:07.017783",
+        "availableTo": "2026-06-11T19:36:07.017783",
+        "seatsAvailable": 20,
+        "rating": 3.8,
+        "totalReviews": 31,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020278",
+        "updatedAt": "2026-04-03T19:36:07.020281"
+    },
+    {
+        "packageId": "PKG1025",
+        "packageTitle": "Paris Special Package 25",
+        "destination": "Paris",
+        "country": "France",
+        "city": "Paris",
+        "duration": "4N/5D",
+        "category": "Family",
+        "pricePerPerson": 69914,
+        "originalPrice": 84682,
+        "discount": 28,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Paris,25",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Paris,city,25",
+            "https://source.unsplash.com/400x300/?Paris,tour,25"
+        ],
+        "availableFrom": "2026-04-03T19:36:07.017783",
+        "availableTo": "2026-06-02T19:36:07.017783",
+        "seatsAvailable": 7,
+        "rating": 4.5,
+        "totalReviews": 36,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020357",
+        "updatedAt": "2026-04-03T19:36:07.020362"
+    },
+    {
+        "packageId": "PKG1026",
+        "packageTitle": "Jaipur Special Package 26",
+        "destination": "Jaipur",
+        "country": "India",
+        "city": "Jaipur",
+        "duration": "4N/5D",
+        "category": "Honeymoon",
+        "pricePerPerson": 52131,
+        "originalPrice": 65302,
+        "discount": 13,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Jaipur,26",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Jaipur,city,26",
+            "https://source.unsplash.com/400x300/?Jaipur,tour,26"
+        ],
+        "availableFrom": "2026-04-08T19:36:07.017783",
+        "availableTo": "2026-06-07T19:36:07.017783",
+        "seatsAvailable": 20,
+        "rating": 4.2,
+        "totalReviews": 30,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020460",
+        "updatedAt": "2026-04-03T19:36:07.020464"
+    },
+    {
+        "packageId": "PKG1027",
+        "packageTitle": "Goa Special Package 27",
+        "destination": "Goa",
+        "country": "India",
+        "city": "Goa",
+        "duration": "6N/7D",
+        "category": "Honeymoon",
+        "pricePerPerson": 70896,
+        "originalPrice": 83855,
+        "discount": 11,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "Day 7 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Goa,27",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Goa,city,27",
+            "https://source.unsplash.com/400x300/?Goa,tour,27"
+        ],
+        "availableFrom": "2026-04-08T19:36:07.017783",
+        "availableTo": "2026-06-07T19:36:07.017783",
+        "seatsAvailable": 7,
+        "rating": 3.7,
+        "totalReviews": 40,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020512",
+        "updatedAt": "2026-04-03T19:36:07.020516"
+    },
+    {
+        "packageId": "PKG1028",
+        "packageTitle": "Manali Special Package 28",
+        "destination": "Manali",
+        "country": "India",
+        "city": "Manali",
+        "duration": "3N/4D",
+        "category": "Adventure",
+        "pricePerPerson": 65348,
+        "originalPrice": 68369,
+        "discount": 16,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Manali,28",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Manali,city,28",
+            "https://source.unsplash.com/400x300/?Manali,tour,28"
+        ],
+        "availableFrom": "2026-04-07T19:36:07.017783",
+        "availableTo": "2026-06-06T19:36:07.017783",
+        "seatsAvailable": 5,
+        "rating": 4.3,
+        "totalReviews": 24,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020555",
+        "updatedAt": "2026-04-03T19:36:07.020559"
+    },
+    {
+        "packageId": "PKG1029",
+        "packageTitle": "Manali Special Package 29",
+        "destination": "Manali",
+        "country": "India",
+        "city": "Manali",
+        "duration": "5N/6D",
+        "category": "Honeymoon",
+        "pricePerPerson": 92658,
+        "originalPrice": 107305,
+        "discount": 19,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Manali,29",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Manali,city,29",
+            "https://source.unsplash.com/400x300/?Manali,tour,29"
+        ],
+        "availableFrom": "2026-04-04T19:36:07.017783",
+        "availableTo": "2026-06-03T19:36:07.017783",
+        "seatsAvailable": 19,
+        "rating": 4.1,
+        "totalReviews": 40,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020607",
+        "updatedAt": "2026-04-03T19:36:07.020611"
+    },
+    {
+        "packageId": "PKG1030",
+        "packageTitle": "Paris Special Package 30",
+        "destination": "Paris",
+        "country": "France",
+        "city": "Paris",
+        "duration": "5N/6D",
+        "category": "Family",
+        "pricePerPerson": 38903,
+        "originalPrice": 51623,
+        "discount": 18,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Paris,30",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Paris,city,30",
+            "https://source.unsplash.com/400x300/?Paris,tour,30"
+        ],
+        "availableFrom": "2026-04-10T19:36:07.017783",
+        "availableTo": "2026-06-09T19:36:07.017783",
+        "seatsAvailable": 13,
+        "rating": 4.6,
+        "totalReviews": 49,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020653",
+        "updatedAt": "2026-04-03T19:36:07.020657"
+    },
+    {
+        "packageId": "PKG1031",
+        "packageTitle": "Dubai Special Package 31",
+        "destination": "Dubai",
+        "country": "UAE",
+        "city": "Dubai",
+        "duration": "3N/4D",
+        "category": "Family",
+        "pricePerPerson": 96093,
+        "originalPrice": 108179,
+        "discount": 11,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Dubai,31",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Dubai,city,31",
+            "https://source.unsplash.com/400x300/?Dubai,tour,31"
+        ],
+        "availableFrom": "2026-04-05T19:36:07.017783",
+        "availableTo": "2026-06-04T19:36:07.017783",
+        "seatsAvailable": 18,
+        "rating": 4.0,
+        "totalReviews": 12,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020701",
+        "updatedAt": "2026-04-03T19:36:07.020705"
+    },
+    {
+        "packageId": "PKG1032",
+        "packageTitle": "Paris Special Package 32",
+        "destination": "Paris",
+        "country": "France",
+        "city": "Paris",
+        "duration": "5N/6D",
+        "category": "Adventure",
+        "pricePerPerson": 51901,
+        "originalPrice": 59226,
+        "discount": 22,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Paris,32",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Paris,city,32",
+            "https://source.unsplash.com/400x300/?Paris,tour,32"
+        ],
+        "availableFrom": "2026-04-05T19:36:07.017783",
+        "availableTo": "2026-06-04T19:36:07.017783",
+        "seatsAvailable": 15,
+        "rating": 4.1,
+        "totalReviews": 20,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020747",
+        "updatedAt": "2026-04-03T19:36:07.020751"
+    },
+    {
+        "packageId": "PKG1033",
+        "packageTitle": "Goa Special Package 33",
+        "destination": "Goa",
+        "country": "India",
+        "city": "Goa",
+        "duration": "3N/4D",
+        "category": "Family",
+        "pricePerPerson": 85611,
+        "originalPrice": 89512,
+        "discount": 11,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Goa,33",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Goa,city,33",
+            "https://source.unsplash.com/400x300/?Goa,tour,33"
+        ],
+        "availableFrom": "2026-04-11T19:36:07.017783",
+        "availableTo": "2026-06-10T19:36:07.017783",
+        "seatsAvailable": 18,
+        "rating": 4.7,
+        "totalReviews": 49,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020791",
+        "updatedAt": "2026-04-03T19:36:07.020795"
+    },
+    {
+        "packageId": "PKG1034",
+        "packageTitle": "Bali Special Package 34",
+        "destination": "Bali",
+        "country": "Indonesia",
+        "city": "Bali",
+        "duration": "5N/6D",
+        "category": "Family",
+        "pricePerPerson": 86820,
+        "originalPrice": 99107,
+        "discount": 16,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Train + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Bali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Bali,34",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Bali,city,34",
+            "https://source.unsplash.com/400x300/?Bali,tour,34"
+        ],
+        "availableFrom": "2026-04-04T19:36:07.017783",
+        "availableTo": "2026-06-03T19:36:07.017783",
+        "seatsAvailable": 13,
+        "rating": 4.1,
+        "totalReviews": 26,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020868",
+        "updatedAt": "2026-04-03T19:36:07.020872"
+    },
+    {
+        "packageId": "PKG1035",
+        "packageTitle": "Goa Special Package 35",
+        "destination": "Goa",
+        "country": "India",
+        "city": "Goa",
+        "duration": "5N/6D",
+        "category": "Honeymoon",
+        "pricePerPerson": 15217,
+        "originalPrice": 18017,
+        "discount": 6,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Goa,35",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Goa,city,35",
+            "https://source.unsplash.com/400x300/?Goa,tour,35"
+        ],
+        "availableFrom": "2026-04-04T19:36:07.017783",
+        "availableTo": "2026-06-03T19:36:07.017783",
+        "seatsAvailable": 19,
+        "rating": 3.7,
+        "totalReviews": 48,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020914",
+        "updatedAt": "2026-04-03T19:36:07.020918"
+    },
+    {
+        "packageId": "PKG1036",
+        "packageTitle": "Manali Special Package 36",
+        "destination": "Manali",
+        "country": "India",
+        "city": "Manali",
+        "duration": "4N/5D",
+        "category": "Honeymoon",
+        "pricePerPerson": 94738,
+        "originalPrice": 97426,
+        "discount": 16,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Manali attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Manali,36",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Manali,city,36",
+            "https://source.unsplash.com/400x300/?Manali,tour,36"
+        ],
+        "availableFrom": "2026-04-12T19:36:07.017783",
+        "availableTo": "2026-06-11T19:36:07.017783",
+        "seatsAvailable": 13,
+        "rating": 4.2,
+        "totalReviews": 28,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.020971",
+        "updatedAt": "2026-04-03T19:36:07.020975"
+    },
+    {
+        "packageId": "PKG1037",
+        "packageTitle": "Maldives Special Package 37",
+        "destination": "Maldives",
+        "country": "Maldives",
+        "city": "Maldives",
+        "duration": "4N/5D",
+        "category": "Adventure",
+        "pricePerPerson": 27999,
+        "originalPrice": 37211,
+        "discount": 25,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Train + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Maldives,37",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Maldives,city,37",
+            "https://source.unsplash.com/400x300/?Maldives,tour,37"
+        ],
+        "availableFrom": "2026-04-12T19:36:07.017783",
+        "availableTo": "2026-06-11T19:36:07.017783",
+        "seatsAvailable": 10,
+        "rating": 4.4,
+        "totalReviews": 48,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.021018",
+        "updatedAt": "2026-04-03T19:36:07.021022"
+    },
+    {
+        "packageId": "PKG1038",
+        "packageTitle": "Maldives Special Package 38",
+        "destination": "Maldives",
+        "country": "Maldives",
+        "city": "Maldives",
+        "duration": "5N/6D",
+        "category": "Adventure",
+        "pricePerPerson": 46403,
+        "originalPrice": 57114,
+        "discount": 10,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Maldives,38",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Maldives,city,38",
+            "https://source.unsplash.com/400x300/?Maldives,tour,38"
+        ],
+        "availableFrom": "2026-04-04T19:36:07.017783",
+        "availableTo": "2026-06-03T19:36:07.017783",
+        "seatsAvailable": 13,
+        "rating": 3.6,
+        "totalReviews": 21,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.021066",
+        "updatedAt": "2026-04-03T19:36:07.021070"
+    },
+    {
+        "packageId": "PKG1039",
+        "packageTitle": "Paris Special Package 39",
+        "destination": "Paris",
+        "country": "France",
+        "city": "Paris",
+        "duration": "3N/4D",
+        "category": "Adventure",
+        "pricePerPerson": 93198,
+        "originalPrice": 98631,
+        "discount": 18,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Paris,39",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Paris,city,39",
+            "https://source.unsplash.com/400x300/?Paris,tour,39"
+        ],
+        "availableFrom": "2026-04-07T19:36:07.017783",
+        "availableTo": "2026-06-06T19:36:07.017783",
+        "seatsAvailable": 12,
+        "rating": 4.5,
+        "totalReviews": 19,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.021109",
+        "updatedAt": "2026-04-03T19:36:07.021113"
+    },
+    {
+        "packageId": "PKG1040",
+        "packageTitle": "Dubai Special Package 40",
+        "destination": "Dubai",
+        "country": "UAE",
+        "city": "Dubai",
+        "duration": "6N/7D",
+        "category": "Honeymoon",
+        "pricePerPerson": 100352,
+        "originalPrice": 105486,
+        "discount": 16,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Train + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "Day 7 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Dubai,40",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Dubai,city,40",
+            "https://source.unsplash.com/400x300/?Dubai,tour,40"
+        ],
+        "availableFrom": "2026-04-03T19:36:07.017783",
+        "availableTo": "2026-06-02T19:36:07.017783",
+        "seatsAvailable": 17,
+        "rating": 4.9,
+        "totalReviews": 15,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.021156",
+        "updatedAt": "2026-04-03T19:36:07.021160"
+    },
+    {
+        "packageId": "PKG1041",
+        "packageTitle": "Goa Special Package 41",
+        "destination": "Goa",
+        "country": "India",
+        "city": "Goa",
+        "duration": "6N/7D",
+        "category": "Holiday",
+        "pricePerPerson": 109141,
+        "originalPrice": 118452,
+        "discount": 22,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "Day 7 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Goa,41",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Goa,city,41",
+            "https://source.unsplash.com/400x300/?Goa,tour,41"
+        ],
+        "availableFrom": "2026-04-09T19:36:07.017783",
+        "availableTo": "2026-06-08T19:36:07.017783",
+        "seatsAvailable": 6,
+        "rating": 4.7,
+        "totalReviews": 18,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.021203",
+        "updatedAt": "2026-04-03T19:36:07.021207"
+    },
+    {
+        "packageId": "PKG1042",
+        "packageTitle": "Goa Special Package 42",
+        "destination": "Goa",
+        "country": "India",
+        "city": "Goa",
+        "duration": "4N/5D",
+        "category": "Holiday",
+        "pricePerPerson": 26942,
+        "originalPrice": 33899,
+        "discount": 19,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Goa attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Goa,42",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Goa,city,42",
+            "https://source.unsplash.com/400x300/?Goa,tour,42"
+        ],
+        "availableFrom": "2026-04-13T19:36:07.017783",
+        "availableTo": "2026-06-12T19:36:07.017783",
+        "seatsAvailable": 6,
+        "rating": 3.5,
+        "totalReviews": 37,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.021247",
+        "updatedAt": "2026-04-03T19:36:07.021252"
+    },
+    {
+        "packageId": "PKG1043",
+        "packageTitle": "Maldives Special Package 43",
+        "destination": "Maldives",
+        "country": "Maldives",
+        "city": "Maldives",
+        "duration": "4N/5D",
+        "category": "Family",
+        "pricePerPerson": 114872,
+        "originalPrice": 125627,
+        "discount": 28,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Train + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Maldives,43",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Maldives,city,43",
+            "https://source.unsplash.com/400x300/?Maldives,tour,43"
+        ],
+        "availableFrom": "2026-04-05T19:36:07.017783",
+        "availableTo": "2026-06-04T19:36:07.017783",
+        "seatsAvailable": 7,
+        "rating": 3.7,
+        "totalReviews": 45,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.021295",
+        "updatedAt": "2026-04-03T19:36:07.021299"
+    },
+    {
+        "packageId": "PKG1044",
+        "packageTitle": "Dubai Special Package 44",
+        "destination": "Dubai",
+        "country": "UAE",
+        "city": "Dubai",
+        "duration": "5N/6D",
+        "category": "Adventure",
+        "pricePerPerson": 115175,
+        "originalPrice": 119990,
+        "discount": 13,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "5 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 6,
+                "title": "Day 6 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Dubai,44",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Dubai,city,44",
+            "https://source.unsplash.com/400x300/?Dubai,tour,44"
+        ],
+        "availableFrom": "2026-04-12T19:36:07.017783",
+        "availableTo": "2026-06-11T19:36:07.017783",
+        "seatsAvailable": 6,
+        "rating": 4.2,
+        "totalReviews": 15,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.021371",
+        "updatedAt": "2026-04-03T19:36:07.021375"
+    },
+    {
+        "packageId": "PKG1045",
+        "packageTitle": "Dubai Special Package 45",
+        "destination": "Dubai",
+        "country": "UAE",
+        "city": "Dubai",
+        "duration": "4N/5D",
+        "category": "Adventure",
+        "pricePerPerson": 42961,
+        "originalPrice": 54362,
+        "discount": 18,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Dubai attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Dubai,45",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Dubai,city,45",
+            "https://source.unsplash.com/400x300/?Dubai,tour,45"
+        ],
+        "availableFrom": "2026-04-04T19:36:07.017783",
+        "availableTo": "2026-06-03T19:36:07.017783",
+        "seatsAvailable": 6,
+        "rating": 5.0,
+        "totalReviews": 31,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.021420",
+        "updatedAt": "2026-04-03T19:36:07.021424"
+    },
+    {
+        "packageId": "PKG1046",
+        "packageTitle": "Paris Special Package 46",
+        "destination": "Paris",
+        "country": "France",
+        "city": "Paris",
+        "duration": "4N/5D",
+        "category": "Family",
+        "pricePerPerson": 22244,
+        "originalPrice": 31160,
+        "discount": 17,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Train + Cab",
+        "hotelType": "3 Star",
+        "mealsIncluded": "All Meals",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Paris,46",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Paris,city,46",
+            "https://source.unsplash.com/400x300/?Paris,tour,46"
+        ],
+        "availableFrom": "2026-04-03T19:36:07.017783",
+        "availableTo": "2026-06-02T19:36:07.017783",
+        "seatsAvailable": 17,
+        "rating": 4.2,
+        "totalReviews": 16,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.021464",
+        "updatedAt": "2026-04-03T19:36:07.021467"
+    },
+    {
+        "packageId": "PKG1047",
+        "packageTitle": "Maldives Special Package 47",
+        "destination": "Maldives",
+        "country": "Maldives",
+        "city": "Maldives",
+        "duration": "4N/5D",
+        "category": "Holiday",
+        "pricePerPerson": 83991,
+        "originalPrice": 87801,
+        "discount": 15,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Flight + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Maldives attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Maldives,47",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Maldives,city,47",
+            "https://source.unsplash.com/400x300/?Maldives,tour,47"
+        ],
+        "availableFrom": "2026-04-11T19:36:07.017783",
+        "availableTo": "2026-06-10T19:36:07.017783",
+        "seatsAvailable": 18,
+        "rating": 4.0,
+        "totalReviews": 38,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.021510",
+        "updatedAt": "2026-04-03T19:36:07.021513"
+    },
+    {
+        "packageId": "PKG1048",
+        "packageTitle": "Jaipur Special Package 48",
+        "destination": "Jaipur",
+        "country": "India",
+        "city": "Jaipur",
+        "duration": "3N/4D",
+        "category": "Family",
+        "pricePerPerson": 21444,
+        "originalPrice": 35353,
+        "discount": 10,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Bus + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Jaipur attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Jaipur,48",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Jaipur,city,48",
+            "https://source.unsplash.com/400x300/?Jaipur,tour,48"
+        ],
+        "availableFrom": "2026-04-09T19:36:07.017783",
+        "availableTo": "2026-06-08T19:36:07.017783",
+        "seatsAvailable": 13,
+        "rating": 3.8,
+        "totalReviews": 17,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.021555",
+        "updatedAt": "2026-04-03T19:36:07.021559"
+    },
+    {
+        "packageId": "PKG1049",
+        "packageTitle": "Paris Special Package 49",
+        "destination": "Paris",
+        "country": "France",
+        "city": "Paris",
+        "duration": "4N/5D",
+        "category": "Adventure",
+        "pricePerPerson": 58534,
+        "originalPrice": 71077,
+        "discount": 13,
+        "currency": "INR",
+        "startLocation": "Ahmedabad",
+        "transportType": "Train + Cab",
+        "hotelType": "4 Star",
+        "mealsIncluded": "Breakfast & Dinner",
+        "highlights": [
+            "Best Places",
+            "Comfort Stay",
+            "Guided Tours"
+        ],
+        "itinerary": [
+            {
+                "day": 1,
+                "title": "Day 1 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 2,
+                "title": "Day 2 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Day 3 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 4,
+                "title": "Day 4 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            },
+            {
+                "day": 5,
+                "title": "Day 5 Tour",
+                "description": "Explore Paris attractions",
+                "activities": [
+                    "Sightseeing",
+                    "Local Food",
+                    "Photography"
+                ]
+            }
+        ],
+        "included": [
+            "Hotel",
+            "Meals",
+            "Transport"
+        ],
+        "excluded": [
+            "Personal Expense",
+            "Insurance"
+        ],
+        "thumbnailImage": "https://source.unsplash.com/400x300/?travel,Paris,49",
+        "galleryImages": [
+            "https://source.unsplash.com/400x300/?Paris,city,49",
+            "https://source.unsplash.com/400x300/?Paris,tour,49"
+        ],
+        "availableFrom": "2026-04-08T19:36:07.017783",
+        "availableTo": "2026-06-07T19:36:07.017783",
+        "seatsAvailable": 6,
+        "rating": 4.2,
+        "totalReviews": 45,
+        "reviews": [],
+        "bookings": [],
+        "status": "Active",
+        "createdAt": "2026-04-03T19:36:07.021602",
+        "updatedAt": "2026-04-03T19:36:07.021606"
+    }
+]

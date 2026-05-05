@@ -1,0 +1,1952 @@
+[
+  {
+    "trainNumber": "64344",
+    "trainName": "Garib Rath",
+    "from": "Surat",
+    "to": "Jaipur",
+    "departureTime": "07:15",
+    "arrivalTime": "13:15",
+    "duration": "6h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 1253,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 148,
+        "availableSeats": 38
+      },
+      {
+        "type": "Chair Car",
+        "fare": 871,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 178,
+        "availableSeats": 173
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 1714,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 76,
+        "availableSeats": 56
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-07"
+  },
+  {
+    "trainNumber": "53243",
+    "trainName": "Garib Rath",
+    "from": "Bangalore",
+    "to": "Mumbai",
+    "departureTime": "18:15",
+    "arrivalTime": "01:15",
+    "duration": "7h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Chair Car",
+        "fare": 1159,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 166,
+        "availableSeats": 139
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 2061,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 171,
+        "availableSeats": 0
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 1311,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 198,
+        "availableSeats": 22
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-02"
+  },
+  {
+    "trainNumber": "57220",
+    "trainName": "Garib Rath",
+    "from": "Pune",
+    "to": "Ahmedabad",
+    "departureTime": "14:45",
+    "arrivalTime": "05:45",
+    "duration": "15h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 2 Tier",
+        "fare": 1037,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 178,
+        "availableSeats": 136
+      },
+      {
+        "type": "Chair Car",
+        "fare": 360,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 58,
+        "availableSeats": 11
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 234,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 151,
+        "availableSeats": 17
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-24"
+  },
+  {
+    "trainNumber": "37609",
+    "trainName": "Shatabdi Express",
+    "from": "Bangalore",
+    "to": "Jaipur",
+    "departureTime": "13:15",
+    "arrivalTime": "17:15",
+    "duration": "4h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Sleeper",
+        "fare": 2992,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 199,
+        "availableSeats": 135
+      },
+      {
+        "type": "First Class",
+        "fare": 1805,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 98,
+        "availableSeats": 62
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 1733,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 100,
+        "availableSeats": 33
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-01"
+  },
+  {
+    "trainNumber": "74836",
+    "trainName": "Duronto Express",
+    "from": "Jaipur",
+    "to": "Bangalore",
+    "departureTime": "16:45",
+    "arrivalTime": "20:45",
+    "duration": "4h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Sleeper",
+        "fare": 1456,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 68,
+        "availableSeats": 15
+      },
+      {
+        "type": "Chair Car",
+        "fare": 2245,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 103,
+        "availableSeats": 21
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 1508,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 130,
+        "availableSeats": 61
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-18"
+  },
+  {
+    "trainNumber": "95231",
+    "trainName": "Rajdhani Express",
+    "from": "Jaipur",
+    "to": "Mumbai",
+    "departureTime": "12:45",
+    "arrivalTime": "22:45",
+    "duration": "10h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Sleeper",
+        "fare": 476,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 107,
+        "availableSeats": 0
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 468,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 81,
+        "availableSeats": 28
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 1336,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 62,
+        "availableSeats": 47
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-18"
+  },
+  {
+    "trainNumber": "47226",
+    "trainName": "Rajdhani Express",
+    "from": "Mumbai",
+    "to": "Delhi",
+    "departureTime": "07:15",
+    "arrivalTime": "21:15",
+    "duration": "14h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Chair Car",
+        "fare": 2604,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 81,
+        "availableSeats": 41
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 708,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 117,
+        "availableSeats": 59
+      },
+      {
+        "type": "First Class",
+        "fare": 1715,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 188,
+        "availableSeats": 5
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-20"
+  },
+  {
+    "trainNumber": "73452",
+    "trainName": "Garib Rath",
+    "from": "Pune",
+    "to": "Surat",
+    "departureTime": "14:15",
+    "arrivalTime": "11:15",
+    "duration": "21h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 2 Tier",
+        "fare": 2982,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 111,
+        "availableSeats": 0
+      },
+      {
+        "type": "Sleeper",
+        "fare": 2470,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 76,
+        "availableSeats": 66
+      },
+      {
+        "type": "Chair Car",
+        "fare": 2542,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 91,
+        "availableSeats": 48
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-01"
+  },
+  {
+    "trainNumber": "54558",
+    "trainName": "Superfast Express",
+    "from": "Mumbai",
+    "to": "Kolkata",
+    "departureTime": "05:45",
+    "arrivalTime": "16:45",
+    "duration": "11h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 3 Tier",
+        "fare": 272,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 175,
+        "availableSeats": 147
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 957,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 69,
+        "availableSeats": 22
+      },
+      {
+        "type": "First Class",
+        "fare": 2460,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 174,
+        "availableSeats": 22
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-02"
+  },
+  {
+    "trainNumber": "10194",
+    "trainName": "Garib Rath",
+    "from": "Surat",
+    "to": "Kolkata",
+    "departureTime": "16:00",
+    "arrivalTime": "23:00",
+    "duration": "7h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 580,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 177,
+        "availableSeats": 159
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 2594,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 181,
+        "availableSeats": 27
+      },
+      {
+        "type": "Chair Car",
+        "fare": 507,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 173,
+        "availableSeats": 24
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-07"
+  },
+  {
+    "trainNumber": "71307",
+    "trainName": "Garib Rath",
+    "from": "Surat",
+    "to": "Delhi",
+    "departureTime": "08:30",
+    "arrivalTime": "04:30",
+    "duration": "20h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Sleeper",
+        "fare": 1138,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 97,
+        "availableSeats": 23
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 315,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 109,
+        "availableSeats": 70
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 757,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 120,
+        "availableSeats": 28
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-03"
+  },
+  {
+    "trainNumber": "84959",
+    "trainName": "Garib Rath",
+    "from": "Delhi",
+    "to": "Surat",
+    "departureTime": "12:00",
+    "arrivalTime": "03:00",
+    "duration": "15h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Chair Car",
+        "fare": 1914,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 144,
+        "availableSeats": 28
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 2583,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 186,
+        "availableSeats": 72
+      },
+      {
+        "type": "First Class",
+        "fare": 2824,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 103,
+        "availableSeats": 78
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-01"
+  },
+  {
+    "trainNumber": "43030",
+    "trainName": "Rajdhani Express",
+    "from": "Surat",
+    "to": "Ahmedabad",
+    "departureTime": "21:45",
+    "arrivalTime": "14:45",
+    "duration": "17h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 2 Tier",
+        "fare": 248,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 51,
+        "availableSeats": 36
+      },
+      {
+        "type": "Sleeper",
+        "fare": 745,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 58,
+        "availableSeats": 54
+      },
+      {
+        "type": "Chair Car",
+        "fare": 2884,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 72,
+        "availableSeats": 2
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-23"
+  },
+  {
+    "trainNumber": "34342",
+    "trainName": "Superfast Express",
+    "from": "Ahmedabad",
+    "to": "Surat",
+    "departureTime": "22:15",
+    "arrivalTime": "05:15",
+    "duration": "7h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 2 Tier",
+        "fare": 2997,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 75,
+        "availableSeats": 75
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 1203,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 178,
+        "availableSeats": 66
+      },
+      {
+        "type": "Chair Car",
+        "fare": 1406,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 169,
+        "availableSeats": 133
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-06"
+  },
+  {
+    "trainNumber": "73453",
+    "trainName": "Shatabdi Express",
+    "from": "Mumbai",
+    "to": "Jaipur",
+    "departureTime": "22:45",
+    "arrivalTime": "15:45",
+    "duration": "17h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 3 Tier",
+        "fare": 1761,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 98,
+        "availableSeats": 63
+      },
+      {
+        "type": "Chair Car",
+        "fare": 2439,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 165,
+        "availableSeats": 19
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 2430,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 144,
+        "availableSeats": 3
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-07"
+  },
+  {
+    "trainNumber": "44958",
+    "trainName": "Duronto Express",
+    "from": "Bangalore",
+    "to": "Ahmedabad",
+    "departureTime": "11:00",
+    "arrivalTime": "16:00",
+    "duration": "5h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 1023,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 118,
+        "availableSeats": 78
+      },
+      {
+        "type": "Sleeper",
+        "fare": 2200,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 169,
+        "availableSeats": 32
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 2819,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 122,
+        "availableSeats": 34
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-29"
+  },
+  {
+    "trainNumber": "18614",
+    "trainName": "Superfast Express",
+    "from": "Pune",
+    "to": "Kolkata",
+    "departureTime": "16:00",
+    "arrivalTime": "16:00",
+    "duration": "24h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 269,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 54,
+        "availableSeats": 42
+      },
+      {
+        "type": "Chair Car",
+        "fare": 739,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 57,
+        "availableSeats": 1
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 1576,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 107,
+        "availableSeats": 76
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-29"
+  },
+  {
+    "trainNumber": "30099",
+    "trainName": "Superfast Express",
+    "from": "Ahmedabad",
+    "to": "Bangalore",
+    "departureTime": "20:15",
+    "arrivalTime": "13:15",
+    "duration": "17h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Chair Car",
+        "fare": 1772,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 53,
+        "availableSeats": 12
+      },
+      {
+        "type": "First Class",
+        "fare": 380,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 133,
+        "availableSeats": 112
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 1056,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 173,
+        "availableSeats": 20
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-27"
+  },
+  {
+    "trainNumber": "72074",
+    "trainName": "Garib Rath",
+    "from": "Bangalore",
+    "to": "Jaipur",
+    "departureTime": "20:45",
+    "arrivalTime": "14:45",
+    "duration": "18h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 2068,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 99,
+        "availableSeats": 46
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 2775,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 111,
+        "availableSeats": 85
+      },
+      {
+        "type": "Sleeper",
+        "fare": 1495,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 162,
+        "availableSeats": 72
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-18"
+  },
+  {
+    "trainNumber": "57104",
+    "trainName": "Garib Rath",
+    "from": "Delhi",
+    "to": "Kolkata",
+    "departureTime": "13:15",
+    "arrivalTime": "06:15",
+    "duration": "17h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 3 Tier",
+        "fare": 661,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 97,
+        "availableSeats": 54
+      },
+      {
+        "type": "First Class",
+        "fare": 487,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 87,
+        "availableSeats": 17
+      },
+      {
+        "type": "Chair Car",
+        "fare": 1270,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 173,
+        "availableSeats": 56
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-07"
+  },
+  {
+    "trainNumber": "48198",
+    "trainName": "Garib Rath",
+    "from": "Bangalore",
+    "to": "Delhi",
+    "departureTime": "10:45",
+    "arrivalTime": "02:45",
+    "duration": "16h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Sleeper",
+        "fare": 1265,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 188,
+        "availableSeats": 81
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 1017,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 200,
+        "availableSeats": 188
+      },
+      {
+        "type": "First Class",
+        "fare": 319,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 71,
+        "availableSeats": 47
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-25"
+  },
+  {
+    "trainNumber": "95155",
+    "trainName": "Garib Rath",
+    "from": "Kolkata",
+    "to": "Surat",
+    "departureTime": "15:15",
+    "arrivalTime": "02:15",
+    "duration": "11h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 2574,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 124,
+        "availableSeats": 41
+      },
+      {
+        "type": "Chair Car",
+        "fare": 1072,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 53,
+        "availableSeats": 4
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 394,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 182,
+        "availableSeats": 18
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-26"
+  },
+  {
+    "trainNumber": "58269",
+    "trainName": "Rajdhani Express",
+    "from": "Delhi",
+    "to": "Bangalore",
+    "departureTime": "00:15",
+    "arrivalTime": "20:15",
+    "duration": "20h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 1957,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 60,
+        "availableSeats": 59
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 2594,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 138,
+        "availableSeats": 31
+      },
+      {
+        "type": "Chair Car",
+        "fare": 2914,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 107,
+        "availableSeats": 47
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-21"
+  },
+  {
+    "trainNumber": "57013",
+    "trainName": "Superfast Express",
+    "from": "Kolkata",
+    "to": "Ahmedabad",
+    "departureTime": "04:30",
+    "arrivalTime": "12:30",
+    "duration": "8h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Sleeper",
+        "fare": 2188,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 142,
+        "availableSeats": 20
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 1770,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 192,
+        "availableSeats": 120
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 1578,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 55,
+        "availableSeats": 2
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-19"
+  },
+  {
+    "trainNumber": "76236",
+    "trainName": "Rajdhani Express",
+    "from": "Bangalore",
+    "to": "Surat",
+    "departureTime": "10:30",
+    "arrivalTime": "18:30",
+    "duration": "8h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 3 Tier",
+        "fare": 1145,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 182,
+        "availableSeats": 8
+      },
+      {
+        "type": "First Class",
+        "fare": 2195,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 157,
+        "availableSeats": 125
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 289,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 72,
+        "availableSeats": 3
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-07"
+  },
+  {
+    "trainNumber": "71660",
+    "trainName": "Garib Rath",
+    "from": "Jaipur",
+    "to": "Kolkata",
+    "departureTime": "06:45",
+    "arrivalTime": "15:45",
+    "duration": "9h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 2 Tier",
+        "fare": 965,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 76,
+        "availableSeats": 49
+      },
+      {
+        "type": "Chair Car",
+        "fare": 812,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 141,
+        "availableSeats": 100
+      },
+      {
+        "type": "First Class",
+        "fare": 1738,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 86,
+        "availableSeats": 4
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-03"
+  },
+  {
+    "trainNumber": "70247",
+    "trainName": "Garib Rath",
+    "from": "Jaipur",
+    "to": "Delhi",
+    "departureTime": "11:00",
+    "arrivalTime": "04:00",
+    "duration": "17h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Sleeper",
+        "fare": 1013,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 149,
+        "availableSeats": 8
+      },
+      {
+        "type": "First Class",
+        "fare": 1819,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 165,
+        "availableSeats": 68
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 1957,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 171,
+        "availableSeats": 131
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-21"
+  },
+  {
+    "trainNumber": "40246",
+    "trainName": "Duronto Express",
+    "from": "Jaipur",
+    "to": "Kolkata",
+    "departureTime": "17:00",
+    "arrivalTime": "23:00",
+    "duration": "6h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 3 Tier",
+        "fare": 2719,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 83,
+        "availableSeats": 81
+      },
+      {
+        "type": "Sleeper",
+        "fare": 1915,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 62,
+        "availableSeats": 56
+      },
+      {
+        "type": "Chair Car",
+        "fare": 2432,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 127,
+        "availableSeats": 104
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-26"
+  },
+  {
+    "trainNumber": "11963",
+    "trainName": "Rajdhani Express",
+    "from": "Jaipur",
+    "to": "Pune",
+    "departureTime": "02:45",
+    "arrivalTime": "02:45",
+    "duration": "24h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 2084,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 141,
+        "availableSeats": 82
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 1424,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 71,
+        "availableSeats": 60
+      },
+      {
+        "type": "Chair Car",
+        "fare": 2095,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 186,
+        "availableSeats": 9
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-24"
+  },
+  {
+    "trainNumber": "74242",
+    "trainName": "Rajdhani Express",
+    "from": "Ahmedabad",
+    "to": "Jaipur",
+    "departureTime": "13:15",
+    "arrivalTime": "10:15",
+    "duration": "21h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 256,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 114,
+        "availableSeats": 95
+      },
+      {
+        "type": "Sleeper",
+        "fare": 836,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 75,
+        "availableSeats": 68
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 1135,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 117,
+        "availableSeats": 47
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-03"
+  },
+  {
+    "trainNumber": "48708",
+    "trainName": "Garib Rath",
+    "from": "Ahmedabad",
+    "to": "Surat",
+    "departureTime": "22:30",
+    "arrivalTime": "18:30",
+    "duration": "20h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 3 Tier",
+        "fare": 999,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 99,
+        "availableSeats": 2
+      },
+      {
+        "type": "Chair Car",
+        "fare": 2845,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 130,
+        "availableSeats": 126
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 862,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 190,
+        "availableSeats": 73
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-25"
+  },
+  {
+    "trainNumber": "74396",
+    "trainName": "Superfast Express",
+    "from": "Jaipur",
+    "to": "Mumbai",
+    "departureTime": "15:45",
+    "arrivalTime": "03:45",
+    "duration": "12h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Chair Car",
+        "fare": 2135,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 97,
+        "availableSeats": 42
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 2404,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 188,
+        "availableSeats": 186
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 821,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 178,
+        "availableSeats": 126
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-02"
+  },
+  {
+    "trainNumber": "15340",
+    "trainName": "Duronto Express",
+    "from": "Bangalore",
+    "to": "Pune",
+    "departureTime": "19:00",
+    "arrivalTime": "01:00",
+    "duration": "6h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 2003,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 142,
+        "availableSeats": 14
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 404,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 58,
+        "availableSeats": 33
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 2448,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 72,
+        "availableSeats": 23
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-30"
+  },
+  {
+    "trainNumber": "58120",
+    "trainName": "Superfast Express",
+    "from": "Pune",
+    "to": "Bangalore",
+    "departureTime": "10:15",
+    "arrivalTime": "21:15",
+    "duration": "11h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 2 Tier",
+        "fare": 657,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 170,
+        "availableSeats": 152
+      },
+      {
+        "type": "First Class",
+        "fare": 643,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 100,
+        "availableSeats": 73
+      },
+      {
+        "type": "Chair Car",
+        "fare": 1343,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 92,
+        "availableSeats": 77
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-19"
+  },
+  {
+    "trainNumber": "63874",
+    "trainName": "Shatabdi Express",
+    "from": "Jaipur",
+    "to": "Kolkata",
+    "departureTime": "23:15",
+    "arrivalTime": "10:15",
+    "duration": "11h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 838,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 134,
+        "availableSeats": 32
+      },
+      {
+        "type": "Chair Car",
+        "fare": 1859,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 172,
+        "availableSeats": 60
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 1269,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 62,
+        "availableSeats": 32
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-26"
+  },
+  {
+    "trainNumber": "17809",
+    "trainName": "Rajdhani Express",
+    "from": "Delhi",
+    "to": "Pune",
+    "departureTime": "03:00",
+    "arrivalTime": "00:00",
+    "duration": "21h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 2160,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 153,
+        "availableSeats": 67
+      },
+      {
+        "type": "Chair Car",
+        "fare": 2180,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 69,
+        "availableSeats": 47
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 2864,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 125,
+        "availableSeats": 88
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-02"
+  },
+  {
+    "trainNumber": "62145",
+    "trainName": "Rajdhani Express",
+    "from": "Kolkata",
+    "to": "Bangalore",
+    "departureTime": "06:15",
+    "arrivalTime": "06:15",
+    "duration": "24h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Chair Car",
+        "fare": 944,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 185,
+        "availableSeats": 91
+      },
+      {
+        "type": "First Class",
+        "fare": 2990,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 175,
+        "availableSeats": 55
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 2339,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 182,
+        "availableSeats": 31
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-01"
+  },
+  {
+    "trainNumber": "42077",
+    "trainName": "Rajdhani Express",
+    "from": "Kolkata",
+    "to": "Bangalore",
+    "departureTime": "06:00",
+    "arrivalTime": "16:00",
+    "duration": "10h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 3 Tier",
+        "fare": 2036,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 195,
+        "availableSeats": 107
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 1363,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 142,
+        "availableSeats": 130
+      },
+      {
+        "type": "Chair Car",
+        "fare": 2323,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 84,
+        "availableSeats": 84
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-22"
+  },
+  {
+    "trainNumber": "44926",
+    "trainName": "Duronto Express",
+    "from": "Mumbai",
+    "to": "Jaipur",
+    "departureTime": "23:30",
+    "arrivalTime": "16:30",
+    "duration": "17h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 539,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 162,
+        "availableSeats": 54
+      },
+      {
+        "type": "Chair Car",
+        "fare": 1169,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 168,
+        "availableSeats": 33
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 1279,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 51,
+        "availableSeats": 43
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-19"
+  },
+  {
+    "trainNumber": "85729",
+    "trainName": "Duronto Express",
+    "from": "Ahmedabad",
+    "to": "Delhi",
+    "departureTime": "16:30",
+    "arrivalTime": "05:30",
+    "duration": "13h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 3 Tier",
+        "fare": 1126,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 74,
+        "availableSeats": 8
+      },
+      {
+        "type": "First Class",
+        "fare": 609,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 57,
+        "availableSeats": 52
+      },
+      {
+        "type": "Sleeper",
+        "fare": 241,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 182,
+        "availableSeats": 55
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-28"
+  },
+  {
+    "trainNumber": "26951",
+    "trainName": "Duronto Express",
+    "from": "Ahmedabad",
+    "to": "Delhi",
+    "departureTime": "19:15",
+    "arrivalTime": "05:15",
+    "duration": "10h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Chair Car",
+        "fare": 2043,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 171,
+        "availableSeats": 144
+      },
+      {
+        "type": "First Class",
+        "fare": 1812,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 159,
+        "availableSeats": 107
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 2613,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 108,
+        "availableSeats": 78
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-29"
+  },
+  {
+    "trainNumber": "31559",
+    "trainName": "Garib Rath",
+    "from": "Ahmedabad",
+    "to": "Surat",
+    "departureTime": "17:15",
+    "arrivalTime": "16:15",
+    "duration": "23h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Sleeper",
+        "fare": 1979,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 113,
+        "availableSeats": 100
+      },
+      {
+        "type": "Chair Car",
+        "fare": 1413,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 65,
+        "availableSeats": 11
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 1035,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 192,
+        "availableSeats": 152
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-30"
+  },
+  {
+    "trainNumber": "60311",
+    "trainName": "Shatabdi Express",
+    "from": "Kolkata",
+    "to": "Ahmedabad",
+    "departureTime": "16:45",
+    "arrivalTime": "01:45",
+    "duration": "9h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 1312,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 103,
+        "availableSeats": 70
+      },
+      {
+        "type": "Sleeper",
+        "fare": 1875,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 136,
+        "availableSeats": 77
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 1342,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 144,
+        "availableSeats": 128
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-07"
+  },
+  {
+    "trainNumber": "17059",
+    "trainName": "Shatabdi Express",
+    "from": "Kolkata",
+    "to": "Mumbai",
+    "departureTime": "05:30",
+    "arrivalTime": "14:30",
+    "duration": "9h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 1940,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 200,
+        "availableSeats": 174
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 1404,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 120,
+        "availableSeats": 42
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 2512,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 161,
+        "availableSeats": 107
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-24"
+  },
+  {
+    "trainNumber": "81369",
+    "trainName": "Rajdhani Express",
+    "from": "Delhi",
+    "to": "Kolkata",
+    "departureTime": "14:30",
+    "arrivalTime": "02:30",
+    "duration": "12h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Chair Car",
+        "fare": 2292,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 107,
+        "availableSeats": 97
+      },
+      {
+        "type": "First Class",
+        "fare": 635,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 143,
+        "availableSeats": 29
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 1005,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 144,
+        "availableSeats": 55
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-27"
+  },
+  {
+    "trainNumber": "14037",
+    "trainName": "Shatabdi Express",
+    "from": "Kolkata",
+    "to": "Surat",
+    "departureTime": "13:30",
+    "arrivalTime": "02:30",
+    "duration": "13h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "First Class",
+        "fare": 1573,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 160,
+        "availableSeats": 120
+      },
+      {
+        "type": "Sleeper",
+        "fare": 2454,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 54,
+        "availableSeats": 20
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 2047,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 100,
+        "availableSeats": 3
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-28"
+  },
+  {
+    "trainNumber": "18625",
+    "trainName": "Rajdhani Express",
+    "from": "Pune",
+    "to": "Kolkata",
+    "departureTime": "14:15",
+    "arrivalTime": "08:15",
+    "duration": "18h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 2 Tier",
+        "fare": 1478,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 53,
+        "availableSeats": 48
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 1098,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 157,
+        "availableSeats": 128
+      },
+      {
+        "type": "Sleeper",
+        "fare": 1720,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 93,
+        "availableSeats": 35
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-23"
+  },
+  {
+    "trainNumber": "63171",
+    "trainName": "Rajdhani Express",
+    "from": "Surat",
+    "to": "Jaipur",
+    "departureTime": "22:45",
+    "arrivalTime": "14:45",
+    "duration": "16h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Chair Car",
+        "fare": 740,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 132,
+        "availableSeats": 86
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 1102,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 179,
+        "availableSeats": 79
+      },
+      {
+        "type": "First Class",
+        "fare": 1131,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 165,
+        "availableSeats": 72
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-21"
+  },
+  {
+    "trainNumber": "90901",
+    "trainName": "Rajdhani Express",
+    "from": "Mumbai",
+    "to": "Delhi",
+    "departureTime": "19:00",
+    "arrivalTime": "10:00",
+    "duration": "15h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "Chair Car",
+        "fare": 2261,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 64,
+        "availableSeats": 5
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 2796,
+        "status": "Limited",
+        "color": "orange",
+        "totalSeats": 99,
+        "availableSeats": 2
+      },
+      {
+        "type": "AC 2 Tier",
+        "fare": 2911,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 134,
+        "availableSeats": 68
+      }
+    ],
+    "isActive": true,
+    "date": "2026-05-04"
+  },
+  {
+    "trainNumber": "18337",
+    "trainName": "Duronto Express",
+    "from": "Mumbai",
+    "to": "Surat",
+    "departureTime": "23:15",
+    "arrivalTime": "03:15",
+    "duration": "4h",
+    "days": "Daily",
+    "trainType": "Express",
+    "availableClasses": [
+      {
+        "type": "AC 2 Tier",
+        "fare": 562,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 134,
+        "availableSeats": 133
+      },
+      {
+        "type": "Chair Car",
+        "fare": 979,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 91,
+        "availableSeats": 86
+      },
+      {
+        "type": "AC 3 Tier",
+        "fare": 2763,
+        "status": "Available",
+        "color": "green",
+        "totalSeats": 73,
+        "availableSeats": 11
+      }
+    ],
+    "isActive": true,
+    "date": "2026-04-21"
+  }
+]

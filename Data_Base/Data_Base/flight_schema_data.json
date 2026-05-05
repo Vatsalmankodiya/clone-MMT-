@@ -1,0 +1,2452 @@
+[
+    {
+        "airline": "Air India",
+        "airlineName": "Air India",
+        "flightNumber": "AI100",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,0",
+        "from": "Jaipur",
+        "to": "Goa",
+        "departureCity": "Jaipur",
+        "arrivalCity": "Goa",
+        "date": "2026-04-17",
+        "departureTime": "01:19",
+        "arrivalTime": "20:02",
+        "duration": "5h 24m",
+        "stops": "Non Stop",
+        "basePrice": 5832,
+        "totalFare": 6466,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": false,
+        "availableSeats": 19,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 5832,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 9369,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 9322,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E101",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,1",
+        "from": "Mumbai",
+        "to": "Delhi",
+        "departureCity": "Mumbai",
+        "arrivalCity": "Delhi",
+        "date": "2026-04-10",
+        "departureTime": "09:21",
+        "arrivalTime": "10:50",
+        "duration": "1h 51m",
+        "stops": "Non Stop",
+        "basePrice": 3872,
+        "totalFare": 4905,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": false,
+        "availableSeats": 44,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 3872,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 8784,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 6035,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Akasa Air",
+        "airlineName": "Akasa Air",
+        "flightNumber": "QP102",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,2",
+        "from": "Mumbai",
+        "to": "Delhi",
+        "departureCity": "Mumbai",
+        "arrivalCity": "Delhi",
+        "date": "2026-04-06",
+        "departureTime": "17:14",
+        "arrivalTime": "18:35",
+        "duration": "2h 10m",
+        "stops": "Non Stop",
+        "basePrice": 2703,
+        "totalFare": 3617,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": true,
+        "availableSeats": 42,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 2703,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 6561,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 7048,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Air India",
+        "airlineName": "Air India",
+        "flightNumber": "AI103",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,3",
+        "from": "Vadodara",
+        "to": "Mumbai",
+        "departureCity": "Vadodara",
+        "arrivalCity": "Mumbai",
+        "date": "2026-04-14",
+        "departureTime": "16:45",
+        "arrivalTime": "22:05",
+        "duration": "2h 21m",
+        "stops": "1 Stop",
+        "basePrice": 7913,
+        "totalFare": 9178,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": true,
+        "availableSeats": 56,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 7913,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 10413,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 11177,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Air India",
+        "airlineName": "Air India",
+        "flightNumber": "AI104",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,4",
+        "from": "Vadodara",
+        "to": "Ahmedabad",
+        "departureCity": "Vadodara",
+        "arrivalCity": "Ahmedabad",
+        "date": "2026-04-09",
+        "departureTime": "14:00",
+        "arrivalTime": "00:31",
+        "duration": "3h 34m",
+        "stops": "1 Stop",
+        "basePrice": 4284,
+        "totalFare": 6201,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 58,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 4284,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 6316,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 9136,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "SpiceJet",
+        "airlineName": "SpiceJet",
+        "flightNumber": "SG105",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,5",
+        "from": "Goa",
+        "to": "Hyderabad",
+        "departureCity": "Goa",
+        "arrivalCity": "Hyderabad",
+        "date": "2026-04-07",
+        "departureTime": "11:35",
+        "arrivalTime": "22:34",
+        "duration": "1h 31m",
+        "stops": "Non Stop",
+        "basePrice": 3436,
+        "totalFare": 4169,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": false,
+        "availableSeats": 48,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 3436,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 5668,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 6217,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Akasa Air",
+        "airlineName": "Akasa Air",
+        "flightNumber": "QP106",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,6",
+        "from": "Bangalore",
+        "to": "Mumbai",
+        "departureCity": "Bangalore",
+        "arrivalCity": "Mumbai",
+        "date": "2026-04-08",
+        "departureTime": "02:35",
+        "arrivalTime": "14:11",
+        "duration": "1h 24m",
+        "stops": "Non Stop",
+        "basePrice": 6377,
+        "totalFare": 7696,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": true,
+        "availableSeats": 59,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 6377,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 9573,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 8390,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Akasa Air",
+        "airlineName": "Akasa Air",
+        "flightNumber": "QP107",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,7",
+        "from": "Jaipur",
+        "to": "Goa",
+        "departureCity": "Jaipur",
+        "arrivalCity": "Goa",
+        "date": "2026-04-15",
+        "departureTime": "22:26",
+        "arrivalTime": "16:34",
+        "duration": "3h 26m",
+        "stops": "1 Stop",
+        "basePrice": 3728,
+        "totalFare": 4946,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 39,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 3728,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 6185,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 5715,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Vistara",
+        "airlineName": "Vistara",
+        "flightNumber": "UK108",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,8",
+        "from": "Mumbai",
+        "to": "Goa",
+        "departureCity": "Mumbai",
+        "arrivalCity": "Goa",
+        "date": "2026-04-17",
+        "departureTime": "09:18",
+        "arrivalTime": "03:12",
+        "duration": "5h 14m",
+        "stops": "1 Stop",
+        "basePrice": 5652,
+        "totalFare": 6695,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": true,
+        "availableSeats": 44,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 5652,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 8110,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 10257,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "SpiceJet",
+        "airlineName": "SpiceJet",
+        "flightNumber": "SG109",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,9",
+        "from": "Delhi",
+        "to": "Jaipur",
+        "departureCity": "Delhi",
+        "arrivalCity": "Jaipur",
+        "date": "2026-04-12",
+        "departureTime": "19:18",
+        "arrivalTime": "04:49",
+        "duration": "1h 52m",
+        "stops": "1 Stop",
+        "basePrice": 3776,
+        "totalFare": 4860,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": true,
+        "availableSeats": 47,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 3776,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 6118,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 5177,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Air India",
+        "airlineName": "Air India",
+        "flightNumber": "AI110",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,10",
+        "from": "Vadodara",
+        "to": "Hyderabad",
+        "departureCity": "Vadodara",
+        "arrivalCity": "Hyderabad",
+        "date": "2026-04-09",
+        "departureTime": "00:20",
+        "arrivalTime": "13:11",
+        "duration": "1h 28m",
+        "stops": "1 Stop",
+        "basePrice": 7569,
+        "totalFare": 8152,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 22,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 7569,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 10758,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 10190,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "SpiceJet",
+        "airlineName": "SpiceJet",
+        "flightNumber": "SG111",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,11",
+        "from": "Jaipur",
+        "to": "Hyderabad",
+        "departureCity": "Jaipur",
+        "arrivalCity": "Hyderabad",
+        "date": "2026-04-03",
+        "departureTime": "02:07",
+        "arrivalTime": "22:50",
+        "duration": "4h 26m",
+        "stops": "Non Stop",
+        "basePrice": 5538,
+        "totalFare": 6832,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": false,
+        "availableSeats": 37,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 5538,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 9716,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 10223,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Akasa Air",
+        "airlineName": "Akasa Air",
+        "flightNumber": "QP112",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,12",
+        "from": "Delhi",
+        "to": "Ahmedabad",
+        "departureCity": "Delhi",
+        "arrivalCity": "Ahmedabad",
+        "date": "2026-04-08",
+        "departureTime": "15:11",
+        "arrivalTime": "00:57",
+        "duration": "5h 59m",
+        "stops": "1 Stop",
+        "basePrice": 7396,
+        "totalFare": 8112,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 15,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 7396,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 9332,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 11132,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E113",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,13",
+        "from": "Hyderabad",
+        "to": "Goa",
+        "departureCity": "Hyderabad",
+        "arrivalCity": "Goa",
+        "date": "2026-04-04",
+        "departureTime": "19:24",
+        "arrivalTime": "22:33",
+        "duration": "5h 13m",
+        "stops": "1 Stop",
+        "basePrice": 5217,
+        "totalFare": 5813,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": false,
+        "availableSeats": 34,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 5217,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 6997,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 6589,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Akasa Air",
+        "airlineName": "Akasa Air",
+        "flightNumber": "QP114",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,14",
+        "from": "Hyderabad",
+        "to": "Delhi",
+        "departureCity": "Hyderabad",
+        "arrivalCity": "Delhi",
+        "date": "2026-04-11",
+        "departureTime": "09:57",
+        "arrivalTime": "23:04",
+        "duration": "4h 27m",
+        "stops": "1 Stop",
+        "basePrice": 4954,
+        "totalFare": 6825,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 36,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 4954,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 9510,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 9139,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E115",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,15",
+        "from": "Vadodara",
+        "to": "Bangalore",
+        "departureCity": "Vadodara",
+        "arrivalCity": "Bangalore",
+        "date": "2026-04-10",
+        "departureTime": "04:13",
+        "arrivalTime": "16:49",
+        "duration": "1h 59m",
+        "stops": "Non Stop",
+        "basePrice": 3812,
+        "totalFare": 5394,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 53,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 3812,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 7867,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 8647,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E116",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,16",
+        "from": "Delhi",
+        "to": "Hyderabad",
+        "departureCity": "Delhi",
+        "arrivalCity": "Hyderabad",
+        "date": "2026-04-10",
+        "departureTime": "06:51",
+        "arrivalTime": "16:16",
+        "duration": "1h 44m",
+        "stops": "Non Stop",
+        "basePrice": 5697,
+        "totalFare": 6795,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 16,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 5697,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 8126,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 9705,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Air India",
+        "airlineName": "Air India",
+        "flightNumber": "AI117",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,17",
+        "from": "Mumbai",
+        "to": "Goa",
+        "departureCity": "Mumbai",
+        "arrivalCity": "Goa",
+        "date": "2026-04-10",
+        "departureTime": "11:54",
+        "arrivalTime": "20:53",
+        "duration": "1h 27m",
+        "stops": "1 Stop",
+        "basePrice": 3339,
+        "totalFare": 4576,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": true,
+        "availableSeats": 41,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 3339,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 6678,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 6894,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Vistara",
+        "airlineName": "Vistara",
+        "flightNumber": "UK118",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,18",
+        "from": "Mumbai",
+        "to": "Vadodara",
+        "departureCity": "Mumbai",
+        "arrivalCity": "Vadodara",
+        "date": "2026-04-17",
+        "departureTime": "09:56",
+        "arrivalTime": "07:58",
+        "duration": "3h 58m",
+        "stops": "1 Stop",
+        "basePrice": 5961,
+        "totalFare": 7653,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 29,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 5961,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 10778,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 7581,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Vistara",
+        "airlineName": "Vistara",
+        "flightNumber": "UK119",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,19",
+        "from": "Vadodara",
+        "to": "Jaipur",
+        "departureCity": "Vadodara",
+        "arrivalCity": "Jaipur",
+        "date": "2026-04-09",
+        "departureTime": "02:28",
+        "arrivalTime": "08:52",
+        "duration": "3h 6m",
+        "stops": "1 Stop",
+        "basePrice": 3966,
+        "totalFare": 4915,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 32,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 3966,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 5696,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 7266,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Akasa Air",
+        "airlineName": "Akasa Air",
+        "flightNumber": "QP120",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,20",
+        "from": "Delhi",
+        "to": "Bangalore",
+        "departureCity": "Delhi",
+        "arrivalCity": "Bangalore",
+        "date": "2026-04-10",
+        "departureTime": "21:45",
+        "arrivalTime": "04:12",
+        "duration": "5h 3m",
+        "stops": "Non Stop",
+        "basePrice": 4253,
+        "totalFare": 6096,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": false,
+        "availableSeats": 44,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 4253,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 7749,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 9062,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Akasa Air",
+        "airlineName": "Akasa Air",
+        "flightNumber": "QP121",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,21",
+        "from": "Bangalore",
+        "to": "Goa",
+        "departureCity": "Bangalore",
+        "arrivalCity": "Goa",
+        "date": "2026-04-16",
+        "departureTime": "09:19",
+        "arrivalTime": "07:37",
+        "duration": "1h 37m",
+        "stops": "1 Stop",
+        "basePrice": 2980,
+        "totalFare": 3665,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 11,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 2980,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 4231,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 5789,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Vistara",
+        "airlineName": "Vistara",
+        "flightNumber": "UK122",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,22",
+        "from": "Jaipur",
+        "to": "Bangalore",
+        "departureCity": "Jaipur",
+        "arrivalCity": "Bangalore",
+        "date": "2026-04-13",
+        "departureTime": "23:40",
+        "arrivalTime": "13:29",
+        "duration": "4h 20m",
+        "stops": "Non Stop",
+        "basePrice": 4653,
+        "totalFare": 5654,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 34,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 4653,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 6058,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 8690,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Air India",
+        "airlineName": "Air India",
+        "flightNumber": "AI123",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,23",
+        "from": "Bangalore",
+        "to": "Jaipur",
+        "departureCity": "Bangalore",
+        "arrivalCity": "Jaipur",
+        "date": "2026-04-07",
+        "departureTime": "03:51",
+        "arrivalTime": "00:21",
+        "duration": "4h 8m",
+        "stops": "1 Stop",
+        "basePrice": 3294,
+        "totalFare": 4914,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": true,
+        "availableSeats": 45,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 3294,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 7964,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 4562,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E124",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,24",
+        "from": "Ahmedabad",
+        "to": "Hyderabad",
+        "departureCity": "Ahmedabad",
+        "arrivalCity": "Hyderabad",
+        "date": "2026-04-17",
+        "departureTime": "17:34",
+        "arrivalTime": "20:11",
+        "duration": "2h 7m",
+        "stops": "1 Stop",
+        "basePrice": 7206,
+        "totalFare": 8262,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": true,
+        "availableSeats": 16,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 7206,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 8292,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 8772,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Akasa Air",
+        "airlineName": "Akasa Air",
+        "flightNumber": "QP125",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,25",
+        "from": "Vadodara",
+        "to": "Jaipur",
+        "departureCity": "Vadodara",
+        "arrivalCity": "Jaipur",
+        "date": "2026-04-08",
+        "departureTime": "13:14",
+        "arrivalTime": "02:10",
+        "duration": "2h 26m",
+        "stops": "Non Stop",
+        "basePrice": 5342,
+        "totalFare": 6926,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": false,
+        "availableSeats": 48,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 5342,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 9468,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 6993,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Akasa Air",
+        "airlineName": "Akasa Air",
+        "flightNumber": "QP126",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,26",
+        "from": "Bangalore",
+        "to": "Goa",
+        "departureCity": "Bangalore",
+        "arrivalCity": "Goa",
+        "date": "2026-04-09",
+        "departureTime": "16:08",
+        "arrivalTime": "19:06",
+        "duration": "1h 53m",
+        "stops": "1 Stop",
+        "basePrice": 7777,
+        "totalFare": 8449,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": false,
+        "availableSeats": 60,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 7777,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 8918,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 11982,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E127",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,27",
+        "from": "Hyderabad",
+        "to": "Ahmedabad",
+        "departureCity": "Hyderabad",
+        "arrivalCity": "Ahmedabad",
+        "date": "2026-04-15",
+        "departureTime": "14:40",
+        "arrivalTime": "20:17",
+        "duration": "1h 6m",
+        "stops": "Non Stop",
+        "basePrice": 7058,
+        "totalFare": 7957,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 51,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 7058,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 11620,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 10523,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E128",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,28",
+        "from": "Hyderabad",
+        "to": "Goa",
+        "departureCity": "Hyderabad",
+        "arrivalCity": "Goa",
+        "date": "2026-04-06",
+        "departureTime": "09:39",
+        "arrivalTime": "16:38",
+        "duration": "3h 42m",
+        "stops": "1 Stop",
+        "basePrice": 6271,
+        "totalFare": 7551,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 20,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 6271,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 9697,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 8129,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Vistara",
+        "airlineName": "Vistara",
+        "flightNumber": "UK129",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,29",
+        "from": "Delhi",
+        "to": "Hyderabad",
+        "departureCity": "Delhi",
+        "arrivalCity": "Hyderabad",
+        "date": "2026-04-06",
+        "departureTime": "19:26",
+        "arrivalTime": "07:03",
+        "duration": "4h 26m",
+        "stops": "Non Stop",
+        "basePrice": 4766,
+        "totalFare": 6578,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": true,
+        "availableSeats": 13,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 4766,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 7210,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 9526,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Air India",
+        "airlineName": "Air India",
+        "flightNumber": "AI130",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,30",
+        "from": "Jaipur",
+        "to": "Mumbai",
+        "departureCity": "Jaipur",
+        "arrivalCity": "Mumbai",
+        "date": "2026-04-05",
+        "departureTime": "00:25",
+        "arrivalTime": "12:05",
+        "duration": "5h 38m",
+        "stops": "Non Stop",
+        "basePrice": 5472,
+        "totalFare": 7424,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": true,
+        "availableSeats": 56,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 5472,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 7632,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 8459,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Akasa Air",
+        "airlineName": "Akasa Air",
+        "flightNumber": "QP131",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,31",
+        "from": "Vadodara",
+        "to": "Bangalore",
+        "departureCity": "Vadodara",
+        "arrivalCity": "Bangalore",
+        "date": "2026-04-16",
+        "departureTime": "09:25",
+        "arrivalTime": "07:45",
+        "duration": "2h 40m",
+        "stops": "1 Stop",
+        "basePrice": 6168,
+        "totalFare": 8131,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 30,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 6168,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 10976,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 8639,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Akasa Air",
+        "airlineName": "Akasa Air",
+        "flightNumber": "QP132",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,32",
+        "from": "Bangalore",
+        "to": "Jaipur",
+        "departureCity": "Bangalore",
+        "arrivalCity": "Jaipur",
+        "date": "2026-04-06",
+        "departureTime": "06:29",
+        "arrivalTime": "22:18",
+        "duration": "4h 39m",
+        "stops": "Non Stop",
+        "basePrice": 5252,
+        "totalFare": 7222,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 30,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 5252,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 8783,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 8581,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Air India",
+        "airlineName": "Air India",
+        "flightNumber": "AI133",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,33",
+        "from": "Ahmedabad",
+        "to": "Delhi",
+        "departureCity": "Ahmedabad",
+        "arrivalCity": "Delhi",
+        "date": "2026-04-17",
+        "departureTime": "06:25",
+        "arrivalTime": "21:52",
+        "duration": "5h 43m",
+        "stops": "1 Stop",
+        "basePrice": 5088,
+        "totalFare": 6314,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 16,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 5088,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 10068,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 6180,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E134",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,34",
+        "from": "Mumbai",
+        "to": "Ahmedabad",
+        "departureCity": "Mumbai",
+        "arrivalCity": "Ahmedabad",
+        "date": "2026-04-07",
+        "departureTime": "02:02",
+        "arrivalTime": "01:28",
+        "duration": "4h 54m",
+        "stops": "Non Stop",
+        "basePrice": 5968,
+        "totalFare": 6600,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 31,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 5968,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 8373,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 7644,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E135",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,35",
+        "from": "Jaipur",
+        "to": "Hyderabad",
+        "departureCity": "Jaipur",
+        "arrivalCity": "Hyderabad",
+        "date": "2026-04-03",
+        "departureTime": "07:34",
+        "arrivalTime": "10:30",
+        "duration": "3h 59m",
+        "stops": "Non Stop",
+        "basePrice": 6055,
+        "totalFare": 7575,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 46,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 6055,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 8567,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 9193,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Air India",
+        "airlineName": "Air India",
+        "flightNumber": "AI136",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,36",
+        "from": "Ahmedabad",
+        "to": "Hyderabad",
+        "departureCity": "Ahmedabad",
+        "arrivalCity": "Hyderabad",
+        "date": "2026-04-06",
+        "departureTime": "02:38",
+        "arrivalTime": "08:04",
+        "duration": "5h 29m",
+        "stops": "Non Stop",
+        "basePrice": 3493,
+        "totalFare": 4274,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 43,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 3493,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 5521,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 4967,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Air India",
+        "airlineName": "Air India",
+        "flightNumber": "AI137",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,37",
+        "from": "Delhi",
+        "to": "Bangalore",
+        "departureCity": "Delhi",
+        "arrivalCity": "Bangalore",
+        "date": "2026-04-09",
+        "departureTime": "23:18",
+        "arrivalTime": "08:55",
+        "duration": "1h 59m",
+        "stops": "Non Stop",
+        "basePrice": 5496,
+        "totalFare": 6912,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": false,
+        "availableSeats": 14,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 5496,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 9191,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 7244,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Air India",
+        "airlineName": "Air India",
+        "flightNumber": "AI138",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,38",
+        "from": "Jaipur",
+        "to": "Ahmedabad",
+        "departureCity": "Jaipur",
+        "arrivalCity": "Ahmedabad",
+        "date": "2026-04-12",
+        "departureTime": "14:24",
+        "arrivalTime": "21:27",
+        "duration": "5h 22m",
+        "stops": "Non Stop",
+        "basePrice": 6238,
+        "totalFare": 6739,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": true,
+        "availableSeats": 39,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 6238,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 9477,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 11140,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Akasa Air",
+        "airlineName": "Akasa Air",
+        "flightNumber": "QP139",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,39",
+        "from": "Hyderabad",
+        "to": "Delhi",
+        "departureCity": "Hyderabad",
+        "arrivalCity": "Delhi",
+        "date": "2026-04-17",
+        "departureTime": "19:16",
+        "arrivalTime": "03:34",
+        "duration": "1h 32m",
+        "stops": "1 Stop",
+        "basePrice": 3011,
+        "totalFare": 4231,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": true,
+        "availableSeats": 24,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 3011,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 4765,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 7767,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E140",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,40",
+        "from": "Jaipur",
+        "to": "Vadodara",
+        "departureCity": "Jaipur",
+        "arrivalCity": "Vadodara",
+        "date": "2026-04-16",
+        "departureTime": "14:55",
+        "arrivalTime": "16:09",
+        "duration": "5h 45m",
+        "stops": "1 Stop",
+        "basePrice": 4506,
+        "totalFare": 5911,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 57,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 4506,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 7796,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 6044,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E141",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,41",
+        "from": "Ahmedabad",
+        "to": "Goa",
+        "departureCity": "Ahmedabad",
+        "arrivalCity": "Goa",
+        "date": "2026-04-16",
+        "departureTime": "06:26",
+        "arrivalTime": "01:50",
+        "duration": "5h 59m",
+        "stops": "Non Stop",
+        "basePrice": 3473,
+        "totalFare": 5292,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": true,
+        "availableSeats": 33,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 3473,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 6917,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 5342,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Vistara",
+        "airlineName": "Vistara",
+        "flightNumber": "UK142",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,42",
+        "from": "Delhi",
+        "to": "Hyderabad",
+        "departureCity": "Delhi",
+        "arrivalCity": "Hyderabad",
+        "date": "2026-04-17",
+        "departureTime": "14:58",
+        "arrivalTime": "15:50",
+        "duration": "4h 26m",
+        "stops": "1 Stop",
+        "basePrice": 4879,
+        "totalFare": 5495,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": true,
+        "availableSeats": 43,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 4879,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 6560,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 7414,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Vistara",
+        "airlineName": "Vistara",
+        "flightNumber": "UK143",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,43",
+        "from": "Ahmedabad",
+        "to": "Mumbai",
+        "departureCity": "Ahmedabad",
+        "arrivalCity": "Mumbai",
+        "date": "2026-04-16",
+        "departureTime": "21:45",
+        "arrivalTime": "09:37",
+        "duration": "3h 43m",
+        "stops": "1 Stop",
+        "basePrice": 4298,
+        "totalFare": 5239,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": false,
+        "availableSeats": 57,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 4298,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 7513,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 5332,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "SpiceJet",
+        "airlineName": "SpiceJet",
+        "flightNumber": "SG144",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,44",
+        "from": "Goa",
+        "to": "Ahmedabad",
+        "departureCity": "Goa",
+        "arrivalCity": "Ahmedabad",
+        "date": "2026-04-12",
+        "departureTime": "12:55",
+        "arrivalTime": "11:40",
+        "duration": "3h 29m",
+        "stops": "1 Stop",
+        "basePrice": 3373,
+        "totalFare": 3958,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 49,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 3373,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 7369,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 7524,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E145",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,45",
+        "from": "Jaipur",
+        "to": "Ahmedabad",
+        "departureCity": "Jaipur",
+        "arrivalCity": "Ahmedabad",
+        "date": "2026-04-05",
+        "departureTime": "10:17",
+        "arrivalTime": "04:15",
+        "duration": "1h 26m",
+        "stops": "Non Stop",
+        "basePrice": 6607,
+        "totalFare": 7267,
+        "currency": "INR",
+        "passportRequired": true,
+        "visaRequired": false,
+        "availableSeats": 53,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 6607,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 11479,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 11369,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E146",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,46",
+        "from": "Jaipur",
+        "to": "Bangalore",
+        "departureCity": "Jaipur",
+        "arrivalCity": "Bangalore",
+        "date": "2026-04-15",
+        "departureTime": "07:12",
+        "arrivalTime": "20:56",
+        "duration": "1h 11m",
+        "stops": "Non Stop",
+        "basePrice": 7044,
+        "totalFare": 8258,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": true,
+        "availableSeats": 21,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 7044,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 11474,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 9847,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "IndiGo",
+        "airlineName": "IndiGo",
+        "flightNumber": "6E147",
+        "flightType": "Domestic",
+        "logo": "https://source.unsplash.com/200x100/?airline,47",
+        "from": "Bangalore",
+        "to": "Mumbai",
+        "departureCity": "Bangalore",
+        "arrivalCity": "Mumbai",
+        "date": "2026-04-06",
+        "departureTime": "05:55",
+        "arrivalTime": "04:36",
+        "duration": "1h 22m",
+        "stops": "Non Stop",
+        "basePrice": 3765,
+        "totalFare": 4528,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 43,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 3765,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 7623,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 7979,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Akasa Air",
+        "airlineName": "Akasa Air",
+        "flightNumber": "QP148",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,48",
+        "from": "Ahmedabad",
+        "to": "Hyderabad",
+        "departureCity": "Ahmedabad",
+        "arrivalCity": "Hyderabad",
+        "date": "2026-04-12",
+        "departureTime": "01:44",
+        "arrivalTime": "16:16",
+        "duration": "1h 29m",
+        "stops": "Non Stop",
+        "basePrice": 5158,
+        "totalFare": 5914,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 15,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 5158,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 9230,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 6863,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    },
+    {
+        "airline": "Vistara",
+        "airlineName": "Vistara",
+        "flightNumber": "UK149",
+        "flightType": "International",
+        "logo": "https://source.unsplash.com/200x100/?airline,49",
+        "from": "Goa",
+        "to": "Delhi",
+        "departureCity": "Goa",
+        "arrivalCity": "Delhi",
+        "date": "2026-04-03",
+        "departureTime": "03:29",
+        "arrivalTime": "13:26",
+        "duration": "4h 44m",
+        "stops": "Non Stop",
+        "basePrice": 6263,
+        "totalFare": 7809,
+        "currency": "INR",
+        "passportRequired": false,
+        "visaRequired": false,
+        "availableSeats": 33,
+        "fares": [
+            {
+                "type": "Economy",
+                "price": 6263,
+                "benefits": [
+                    "Cabin Baggage",
+                    "Meal"
+                ]
+            },
+            {
+                "type": "Premium Economy",
+                "price": 9076,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            },
+            {
+                "type": "Business",
+                "price": 8083,
+                "benefits": [
+                    "Priority Boarding",
+                    "Extra Baggage"
+                ]
+            }
+        ],
+        "occupiedSeats": []
+    }
+]

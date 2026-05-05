@@ -1,0 +1,1952 @@
+[
+    {
+        "trainNumber": "120090",
+        "trainName": "Shatabdi Express",
+        "from": "Jaipur",
+        "to": "Surat",
+        "departureTime": "23:14",
+        "arrivalTime": "21:31",
+        "duration": "13h 5m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "SL",
+                "fare": 1413,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 118,
+                "availableSeats": 46
+            },
+            {
+                "type": "1A",
+                "fare": 1063,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 66,
+                "availableSeats": 57
+            },
+            {
+                "type": "3A",
+                "fare": 930,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 118,
+                "availableSeats": 14
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-11"
+    },
+    {
+        "trainNumber": "190151",
+        "trainName": "Saurashtra Express",
+        "from": "Ahmedabad",
+        "to": "Jaipur",
+        "departureTime": "03:51",
+        "arrivalTime": "06:32",
+        "duration": "22h 24m",
+        "days": "Daily",
+        "trainType": "Rajdhani",
+        "availableClasses": [
+            {
+                "type": "1A",
+                "fare": 2340,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 133,
+                "availableSeats": 132
+            },
+            {
+                "type": "SL",
+                "fare": 1146,
+                "status": "Available",
+                "color": "orange",
+                "totalSeats": 95,
+                "availableSeats": 3
+            },
+            {
+                "type": "2A",
+                "fare": 2154,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 59,
+                "availableSeats": 26
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-15"
+    },
+    {
+        "trainNumber": "120092",
+        "trainName": "Shatabdi Express",
+        "from": "Mumbai",
+        "to": "Jaipur",
+        "departureTime": "11:08",
+        "arrivalTime": "22:05",
+        "duration": "7h 5m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "2A",
+                "fare": 2163,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 59,
+                "availableSeats": 13
+            },
+            {
+                "type": "1A",
+                "fare": 1332,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 52,
+                "availableSeats": 33
+            },
+            {
+                "type": "3A",
+                "fare": 321,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 94,
+                "availableSeats": 30
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-06"
+    },
+    {
+        "trainNumber": "129513",
+        "trainName": "Mumbai Rajdhani",
+        "from": "Vadodara",
+        "to": "Jaipur",
+        "departureTime": "06:55",
+        "arrivalTime": "00:49",
+        "duration": "18h 41m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "2A",
+                "fare": 634,
+                "status": "Available",
+                "color": "orange",
+                "totalSeats": 106,
+                "availableSeats": 3
+            },
+            {
+                "type": "3A",
+                "fare": 1934,
+                "status": "Available",
+                "color": "orange",
+                "totalSeats": 72,
+                "availableSeats": 4
+            },
+            {
+                "type": "1A",
+                "fare": 1625,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 135,
+                "availableSeats": 72
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-07"
+    },
+    {
+        "trainNumber": "129314",
+        "trainName": "Double Decker",
+        "from": "Ahmedabad",
+        "to": "Delhi",
+        "departureTime": "16:58",
+        "arrivalTime": "19:20",
+        "duration": "9h 23m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "2A",
+                "fare": 740,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 131,
+                "availableSeats": 21
+            },
+            {
+                "type": "3A",
+                "fare": 2338,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 69,
+                "availableSeats": 50
+            },
+            {
+                "type": "CC",
+                "fare": 476,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 53,
+                "availableSeats": 31
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-07"
+    },
+    {
+        "trainNumber": "129315",
+        "trainName": "Double Decker",
+        "from": "Surat",
+        "to": "Jaipur",
+        "departureTime": "18:21",
+        "arrivalTime": "21:21",
+        "duration": "23h 0m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "1A",
+                "fare": 1338,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 70,
+                "availableSeats": 40
+            },
+            {
+                "type": "3A",
+                "fare": 663,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 139,
+                "availableSeats": 36
+            },
+            {
+                "type": "2A",
+                "fare": 1316,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 108,
+                "availableSeats": 40
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-12"
+    },
+    {
+        "trainNumber": "129316",
+        "trainName": "Double Decker",
+        "from": "Surat",
+        "to": "Jaipur",
+        "departureTime": "20:08",
+        "arrivalTime": "22:41",
+        "duration": "18h 50m",
+        "days": "Daily",
+        "trainType": "Express",
+        "availableClasses": [
+            {
+                "type": "CC",
+                "fare": 1372,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 143,
+                "availableSeats": 49
+            },
+            {
+                "type": "SL",
+                "fare": 559,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 76,
+                "availableSeats": 27
+            },
+            {
+                "type": "2A",
+                "fare": 569,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 138,
+                "availableSeats": 125
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-06"
+    },
+    {
+        "trainNumber": "126277",
+        "trainName": "Karnataka Express",
+        "from": "Ahmedabad",
+        "to": "Vadodara",
+        "departureTime": "04:59",
+        "arrivalTime": "14:12",
+        "duration": "7h 56m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "SL",
+                "fare": 1863,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 109,
+                "availableSeats": 91
+            },
+            {
+                "type": "CC",
+                "fare": 1382,
+                "status": "Waitlist",
+                "color": "red",
+                "totalSeats": 64,
+                "availableSeats": 0
+            },
+            {
+                "type": "1A",
+                "fare": 1846,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 50,
+                "availableSeats": 33
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-09"
+    },
+    {
+        "trainNumber": "129318",
+        "trainName": "Double Decker",
+        "from": "Ahmedabad",
+        "to": "Surat",
+        "departureTime": "08:31",
+        "arrivalTime": "04:07",
+        "duration": "10h 24m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "2A",
+                "fare": 471,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 133,
+                "availableSeats": 117
+            },
+            {
+                "type": "1A",
+                "fare": 1288,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 62,
+                "availableSeats": 15
+            },
+            {
+                "type": "3A",
+                "fare": 1318,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 126,
+                "availableSeats": 104
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-03"
+    },
+    {
+        "trainNumber": "126279",
+        "trainName": "Karnataka Express",
+        "from": "Surat",
+        "to": "Vadodara",
+        "departureTime": "10:49",
+        "arrivalTime": "23:33",
+        "duration": "21h 47m",
+        "days": "Daily",
+        "trainType": "Rajdhani",
+        "availableClasses": [
+            {
+                "type": "SL",
+                "fare": 516,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 116,
+                "availableSeats": 87
+            },
+            {
+                "type": "3A",
+                "fare": 864,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 109,
+                "availableSeats": 105
+            },
+            {
+                "type": "1A",
+                "fare": 1555,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 130,
+                "availableSeats": 40
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-05"
+    },
+    {
+        "trainNumber": "1293110",
+        "trainName": "Double Decker",
+        "from": "Mumbai",
+        "to": "Jaipur",
+        "departureTime": "22:29",
+        "arrivalTime": "07:54",
+        "duration": "11h 28m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "3A",
+                "fare": 1307,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 142,
+                "availableSeats": 106
+            },
+            {
+                "type": "CC",
+                "fare": 791,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 133,
+                "availableSeats": 87
+            },
+            {
+                "type": "1A",
+                "fare": 796,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 133,
+                "availableSeats": 117
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-10"
+    },
+    {
+        "trainNumber": "1293111",
+        "trainName": "Double Decker",
+        "from": "Vadodara",
+        "to": "Jaipur",
+        "departureTime": "11:36",
+        "arrivalTime": "20:58",
+        "duration": "6h 43m",
+        "days": "Daily",
+        "trainType": "Rajdhani",
+        "availableClasses": [
+            {
+                "type": "SL",
+                "fare": 1316,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 144,
+                "availableSeats": 91
+            },
+            {
+                "type": "1A",
+                "fare": 2071,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 68,
+                "availableSeats": 47
+            },
+            {
+                "type": "CC",
+                "fare": 359,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 61,
+                "availableSeats": 56
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-16"
+    },
+    {
+        "trainNumber": "1226712",
+        "trainName": "Duronto Express",
+        "from": "Surat",
+        "to": "Ahmedabad",
+        "departureTime": "22:15",
+        "arrivalTime": "22:19",
+        "duration": "14h 54m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "CC",
+                "fare": 566,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 108,
+                "availableSeats": 102
+            },
+            {
+                "type": "SL",
+                "fare": 324,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 77,
+                "availableSeats": 48
+            },
+            {
+                "type": "2A",
+                "fare": 1441,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 68,
+                "availableSeats": 17
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-16"
+    },
+    {
+        "trainNumber": "1293113",
+        "trainName": "Double Decker",
+        "from": "Surat",
+        "to": "Ahmedabad",
+        "departureTime": "00:01",
+        "arrivalTime": "11:10",
+        "duration": "15h 12m",
+        "days": "Daily",
+        "trainType": "Rajdhani",
+        "availableClasses": [
+            {
+                "type": "1A",
+                "fare": 397,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 67,
+                "availableSeats": 21
+            },
+            {
+                "type": "2A",
+                "fare": 669,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 90,
+                "availableSeats": 23
+            },
+            {
+                "type": "3A",
+                "fare": 2244,
+                "status": "Available",
+                "color": "orange",
+                "totalSeats": 90,
+                "availableSeats": 9
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-17"
+    },
+    {
+        "trainNumber": "1226714",
+        "trainName": "Duronto Express",
+        "from": "Ahmedabad",
+        "to": "Mumbai",
+        "departureTime": "09:07",
+        "arrivalTime": "01:54",
+        "duration": "12h 13m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "SL",
+                "fare": 620,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 129,
+                "availableSeats": 29
+            },
+            {
+                "type": "1A",
+                "fare": 1817,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 65,
+                "availableSeats": 63
+            },
+            {
+                "type": "2A",
+                "fare": 1526,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 58,
+                "availableSeats": 50
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-09"
+    },
+    {
+        "trainNumber": "1226715",
+        "trainName": "Duronto Express",
+        "from": "Vadodara",
+        "to": "Delhi",
+        "departureTime": "00:47",
+        "arrivalTime": "06:53",
+        "duration": "9h 27m",
+        "days": "Daily",
+        "trainType": "Rajdhani",
+        "availableClasses": [
+            {
+                "type": "2A",
+                "fare": 2252,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 103,
+                "availableSeats": 95
+            },
+            {
+                "type": "3A",
+                "fare": 1891,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 144,
+                "availableSeats": 130
+            },
+            {
+                "type": "SL",
+                "fare": 2175,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 72,
+                "availableSeats": 63
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-03"
+    },
+    {
+        "trainNumber": "1293116",
+        "trainName": "Double Decker",
+        "from": "Surat",
+        "to": "Ahmedabad",
+        "departureTime": "02:28",
+        "arrivalTime": "03:27",
+        "duration": "16h 27m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "3A",
+                "fare": 2018,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 51,
+                "availableSeats": 46
+            },
+            {
+                "type": "SL",
+                "fare": 2048,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 123,
+                "availableSeats": 21
+            },
+            {
+                "type": "CC",
+                "fare": 1883,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 73,
+                "availableSeats": 53
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-10"
+    },
+    {
+        "trainNumber": "1262717",
+        "trainName": "Karnataka Express",
+        "from": "Vadodara",
+        "to": "Jaipur",
+        "departureTime": "10:57",
+        "arrivalTime": "04:51",
+        "duration": "15h 13m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "1A",
+                "fare": 1190,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 112,
+                "availableSeats": 66
+            },
+            {
+                "type": "SL",
+                "fare": 1206,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 101,
+                "availableSeats": 51
+            },
+            {
+                "type": "CC",
+                "fare": 2423,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 56,
+                "availableSeats": 50
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-06"
+    },
+    {
+        "trainNumber": "1901518",
+        "trainName": "Saurashtra Express",
+        "from": "Delhi",
+        "to": "Ahmedabad",
+        "departureTime": "07:38",
+        "arrivalTime": "12:31",
+        "duration": "23h 54m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "CC",
+                "fare": 509,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 87,
+                "availableSeats": 13
+            },
+            {
+                "type": "3A",
+                "fare": 2425,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 54,
+                "availableSeats": 28
+            },
+            {
+                "type": "1A",
+                "fare": 2305,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 74,
+                "availableSeats": 25
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-13"
+    },
+    {
+        "trainNumber": "1901519",
+        "trainName": "Saurashtra Express",
+        "from": "Jaipur",
+        "to": "Mumbai",
+        "departureTime": "15:45",
+        "arrivalTime": "06:02",
+        "duration": "10h 49m",
+        "days": "Daily",
+        "trainType": "Express",
+        "availableClasses": [
+            {
+                "type": "1A",
+                "fare": 1978,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 62,
+                "availableSeats": 30
+            },
+            {
+                "type": "3A",
+                "fare": 2375,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 76,
+                "availableSeats": 31
+            },
+            {
+                "type": "SL",
+                "fare": 518,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 141,
+                "availableSeats": 127
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-09"
+    },
+    {
+        "trainNumber": "1901520",
+        "trainName": "Saurashtra Express",
+        "from": "Vadodara",
+        "to": "Jaipur",
+        "departureTime": "19:44",
+        "arrivalTime": "09:39",
+        "duration": "7h 53m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "SL",
+                "fare": 2116,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 108,
+                "availableSeats": 91
+            },
+            {
+                "type": "3A",
+                "fare": 2029,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 132,
+                "availableSeats": 122
+            },
+            {
+                "type": "1A",
+                "fare": 1943,
+                "status": "Waitlist",
+                "color": "red",
+                "totalSeats": 75,
+                "availableSeats": 0
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-04"
+    },
+    {
+        "trainNumber": "1200921",
+        "trainName": "Shatabdi Express",
+        "from": "Mumbai",
+        "to": "Ahmedabad",
+        "departureTime": "00:34",
+        "arrivalTime": "06:40",
+        "duration": "19h 4m",
+        "days": "Daily",
+        "trainType": "Express",
+        "availableClasses": [
+            {
+                "type": "SL",
+                "fare": 1033,
+                "status": "Available",
+                "color": "orange",
+                "totalSeats": 69,
+                "availableSeats": 10
+            },
+            {
+                "type": "3A",
+                "fare": 1396,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 113,
+                "availableSeats": 21
+            },
+            {
+                "type": "1A",
+                "fare": 781,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 117,
+                "availableSeats": 113
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-11"
+    },
+    {
+        "trainNumber": "1295122",
+        "trainName": "Mumbai Rajdhani",
+        "from": "Ahmedabad",
+        "to": "Jaipur",
+        "departureTime": "18:10",
+        "arrivalTime": "19:13",
+        "duration": "8h 54m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "2A",
+                "fare": 1255,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 95,
+                "availableSeats": 41
+            },
+            {
+                "type": "3A",
+                "fare": 2080,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 107,
+                "availableSeats": 12
+            },
+            {
+                "type": "CC",
+                "fare": 1289,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 112,
+                "availableSeats": 37
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-06"
+    },
+    {
+        "trainNumber": "1226723",
+        "trainName": "Duronto Express",
+        "from": "Bangalore",
+        "to": "Ahmedabad",
+        "departureTime": "12:15",
+        "arrivalTime": "09:47",
+        "duration": "21h 17m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "2A",
+                "fare": 403,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 140,
+                "availableSeats": 134
+            },
+            {
+                "type": "1A",
+                "fare": 2290,
+                "status": "Available",
+                "color": "orange",
+                "totalSeats": 144,
+                "availableSeats": 4
+            },
+            {
+                "type": "3A",
+                "fare": 761,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 84,
+                "availableSeats": 36
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-10"
+    },
+    {
+        "trainNumber": "1295124",
+        "trainName": "Mumbai Rajdhani",
+        "from": "Ahmedabad",
+        "to": "Jaipur",
+        "departureTime": "22:11",
+        "arrivalTime": "06:16",
+        "duration": "6h 35m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "CC",
+                "fare": 1993,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 102,
+                "availableSeats": 39
+            },
+            {
+                "type": "3A",
+                "fare": 1116,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 95,
+                "availableSeats": 72
+            },
+            {
+                "type": "SL",
+                "fare": 632,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 138,
+                "availableSeats": 64
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-03"
+    },
+    {
+        "trainNumber": "1262725",
+        "trainName": "Karnataka Express",
+        "from": "Ahmedabad",
+        "to": "Vadodara",
+        "departureTime": "15:35",
+        "arrivalTime": "09:18",
+        "duration": "15h 37m",
+        "days": "Daily",
+        "trainType": "Express",
+        "availableClasses": [
+            {
+                "type": "3A",
+                "fare": 377,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 91,
+                "availableSeats": 91
+            },
+            {
+                "type": "CC",
+                "fare": 2251,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 76,
+                "availableSeats": 66
+            },
+            {
+                "type": "1A",
+                "fare": 747,
+                "status": "Available",
+                "color": "orange",
+                "totalSeats": 108,
+                "availableSeats": 6
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-08"
+    },
+    {
+        "trainNumber": "1262726",
+        "trainName": "Karnataka Express",
+        "from": "Bangalore",
+        "to": "Delhi",
+        "departureTime": "05:36",
+        "arrivalTime": "21:19",
+        "duration": "9h 22m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "2A",
+                "fare": 648,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 58,
+                "availableSeats": 44
+            },
+            {
+                "type": "3A",
+                "fare": 610,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 111,
+                "availableSeats": 103
+            },
+            {
+                "type": "SL",
+                "fare": 712,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 132,
+                "availableSeats": 51
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-13"
+    },
+    {
+        "trainNumber": "1293127",
+        "trainName": "Double Decker",
+        "from": "Mumbai",
+        "to": "Surat",
+        "departureTime": "21:54",
+        "arrivalTime": "17:22",
+        "duration": "9h 34m",
+        "days": "Daily",
+        "trainType": "Rajdhani",
+        "availableClasses": [
+            {
+                "type": "2A",
+                "fare": 1753,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 120,
+                "availableSeats": 40
+            },
+            {
+                "type": "1A",
+                "fare": 443,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 73,
+                "availableSeats": 57
+            },
+            {
+                "type": "CC",
+                "fare": 2471,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 119,
+                "availableSeats": 105
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-05"
+    },
+    {
+        "trainNumber": "1226728",
+        "trainName": "Duronto Express",
+        "from": "Jaipur",
+        "to": "Mumbai",
+        "departureTime": "12:19",
+        "arrivalTime": "14:52",
+        "duration": "17h 34m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "2A",
+                "fare": 866,
+                "status": "Available",
+                "color": "orange",
+                "totalSeats": 59,
+                "availableSeats": 10
+            },
+            {
+                "type": "3A",
+                "fare": 2252,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 143,
+                "availableSeats": 77
+            },
+            {
+                "type": "1A",
+                "fare": 627,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 90,
+                "availableSeats": 20
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-10"
+    },
+    {
+        "trainNumber": "1295129",
+        "trainName": "Mumbai Rajdhani",
+        "from": "Ahmedabad",
+        "to": "Jaipur",
+        "departureTime": "02:44",
+        "arrivalTime": "05:26",
+        "duration": "17h 40m",
+        "days": "Daily",
+        "trainType": "Express",
+        "availableClasses": [
+            {
+                "type": "3A",
+                "fare": 1776,
+                "status": "Available",
+                "color": "orange",
+                "totalSeats": 136,
+                "availableSeats": 1
+            },
+            {
+                "type": "CC",
+                "fare": 531,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 133,
+                "availableSeats": 41
+            },
+            {
+                "type": "1A",
+                "fare": 1055,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 146,
+                "availableSeats": 67
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-17"
+    },
+    {
+        "trainNumber": "1200930",
+        "trainName": "Shatabdi Express",
+        "from": "Bangalore",
+        "to": "Mumbai",
+        "departureTime": "13:00",
+        "arrivalTime": "13:54",
+        "duration": "16h 34m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "3A",
+                "fare": 527,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 76,
+                "availableSeats": 18
+            },
+            {
+                "type": "CC",
+                "fare": 2316,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 106,
+                "availableSeats": 69
+            },
+            {
+                "type": "1A",
+                "fare": 1733,
+                "status": "Waitlist",
+                "color": "red",
+                "totalSeats": 106,
+                "availableSeats": 0
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-14"
+    },
+    {
+        "trainNumber": "1262731",
+        "trainName": "Karnataka Express",
+        "from": "Delhi",
+        "to": "Ahmedabad",
+        "departureTime": "07:20",
+        "arrivalTime": "14:23",
+        "duration": "6h 54m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "CC",
+                "fare": 1463,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 129,
+                "availableSeats": 86
+            },
+            {
+                "type": "1A",
+                "fare": 1435,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 150,
+                "availableSeats": 16
+            },
+            {
+                "type": "SL",
+                "fare": 357,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 115,
+                "availableSeats": 80
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-13"
+    },
+    {
+        "trainNumber": "1901532",
+        "trainName": "Saurashtra Express",
+        "from": "Vadodara",
+        "to": "Mumbai",
+        "departureTime": "14:20",
+        "arrivalTime": "15:46",
+        "duration": "8h 5m",
+        "days": "Daily",
+        "trainType": "Rajdhani",
+        "availableClasses": [
+            {
+                "type": "2A",
+                "fare": 1799,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 69,
+                "availableSeats": 23
+            },
+            {
+                "type": "CC",
+                "fare": 1560,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 119,
+                "availableSeats": 78
+            },
+            {
+                "type": "3A",
+                "fare": 1548,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 97,
+                "availableSeats": 12
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-05"
+    },
+    {
+        "trainNumber": "1295133",
+        "trainName": "Mumbai Rajdhani",
+        "from": "Delhi",
+        "to": "Bangalore",
+        "departureTime": "20:21",
+        "arrivalTime": "19:17",
+        "duration": "7h 49m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "1A",
+                "fare": 2384,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 137,
+                "availableSeats": 102
+            },
+            {
+                "type": "3A",
+                "fare": 1537,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 70,
+                "availableSeats": 57
+            },
+            {
+                "type": "SL",
+                "fare": 868,
+                "status": "Waitlist",
+                "color": "red",
+                "totalSeats": 97,
+                "availableSeats": 0
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-03"
+    },
+    {
+        "trainNumber": "1200934",
+        "trainName": "Shatabdi Express",
+        "from": "Mumbai",
+        "to": "Delhi",
+        "departureTime": "07:28",
+        "arrivalTime": "22:05",
+        "duration": "10h 21m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "2A",
+                "fare": 1001,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 105,
+                "availableSeats": 46
+            },
+            {
+                "type": "CC",
+                "fare": 653,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 144,
+                "availableSeats": 100
+            },
+            {
+                "type": "1A",
+                "fare": 1800,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 125,
+                "availableSeats": 61
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-16"
+    },
+    {
+        "trainNumber": "1295135",
+        "trainName": "Mumbai Rajdhani",
+        "from": "Ahmedabad",
+        "to": "Mumbai",
+        "departureTime": "10:52",
+        "arrivalTime": "22:40",
+        "duration": "7h 33m",
+        "days": "Daily",
+        "trainType": "Rajdhani",
+        "availableClasses": [
+            {
+                "type": "3A",
+                "fare": 2083,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 129,
+                "availableSeats": 106
+            },
+            {
+                "type": "2A",
+                "fare": 697,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 124,
+                "availableSeats": 17
+            },
+            {
+                "type": "1A",
+                "fare": 2500,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 53,
+                "availableSeats": 33
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-15"
+    },
+    {
+        "trainNumber": "1295136",
+        "trainName": "Mumbai Rajdhani",
+        "from": "Ahmedabad",
+        "to": "Surat",
+        "departureTime": "02:43",
+        "arrivalTime": "22:02",
+        "duration": "23h 29m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "3A",
+                "fare": 660,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 113,
+                "availableSeats": 67
+            },
+            {
+                "type": "2A",
+                "fare": 2109,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 118,
+                "availableSeats": 94
+            },
+            {
+                "type": "CC",
+                "fare": 844,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 124,
+                "availableSeats": 21
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-11"
+    },
+    {
+        "trainNumber": "1901537",
+        "trainName": "Saurashtra Express",
+        "from": "Vadodara",
+        "to": "Surat",
+        "departureTime": "16:01",
+        "arrivalTime": "08:34",
+        "duration": "22h 46m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "1A",
+                "fare": 1293,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 102,
+                "availableSeats": 60
+            },
+            {
+                "type": "3A",
+                "fare": 1615,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 77,
+                "availableSeats": 33
+            },
+            {
+                "type": "SL",
+                "fare": 1041,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 57,
+                "availableSeats": 13
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-06"
+    },
+    {
+        "trainNumber": "1200938",
+        "trainName": "Shatabdi Express",
+        "from": "Surat",
+        "to": "Vadodara",
+        "departureTime": "09:27",
+        "arrivalTime": "14:43",
+        "duration": "7h 11m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "1A",
+                "fare": 336,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 82,
+                "availableSeats": 28
+            },
+            {
+                "type": "SL",
+                "fare": 1075,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 73,
+                "availableSeats": 34
+            },
+            {
+                "type": "3A",
+                "fare": 825,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 51,
+                "availableSeats": 21
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-07"
+    },
+    {
+        "trainNumber": "1226739",
+        "trainName": "Duronto Express",
+        "from": "Vadodara",
+        "to": "Surat",
+        "departureTime": "14:23",
+        "arrivalTime": "10:45",
+        "duration": "14h 39m",
+        "days": "Daily",
+        "trainType": "Express",
+        "availableClasses": [
+            {
+                "type": "2A",
+                "fare": 1995,
+                "status": "Available",
+                "color": "orange",
+                "totalSeats": 60,
+                "availableSeats": 2
+            },
+            {
+                "type": "SL",
+                "fare": 2117,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 144,
+                "availableSeats": 142
+            },
+            {
+                "type": "1A",
+                "fare": 520,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 98,
+                "availableSeats": 96
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-05"
+    },
+    {
+        "trainNumber": "1262740",
+        "trainName": "Karnataka Express",
+        "from": "Jaipur",
+        "to": "Bangalore",
+        "departureTime": "06:53",
+        "arrivalTime": "15:26",
+        "duration": "9h 48m",
+        "days": "Daily",
+        "trainType": "Rajdhani",
+        "availableClasses": [
+            {
+                "type": "3A",
+                "fare": 317,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 129,
+                "availableSeats": 127
+            },
+            {
+                "type": "1A",
+                "fare": 1624,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 126,
+                "availableSeats": 105
+            },
+            {
+                "type": "2A",
+                "fare": 1469,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 57,
+                "availableSeats": 12
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-05"
+    },
+    {
+        "trainNumber": "1262741",
+        "trainName": "Karnataka Express",
+        "from": "Surat",
+        "to": "Delhi",
+        "departureTime": "16:03",
+        "arrivalTime": "19:02",
+        "duration": "9h 59m",
+        "days": "Daily",
+        "trainType": "Express",
+        "availableClasses": [
+            {
+                "type": "1A",
+                "fare": 2323,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 75,
+                "availableSeats": 62
+            },
+            {
+                "type": "CC",
+                "fare": 1050,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 90,
+                "availableSeats": 46
+            },
+            {
+                "type": "2A",
+                "fare": 2086,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 64,
+                "availableSeats": 23
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-05"
+    },
+    {
+        "trainNumber": "1262742",
+        "trainName": "Karnataka Express",
+        "from": "Delhi",
+        "to": "Jaipur",
+        "departureTime": "20:11",
+        "arrivalTime": "21:39",
+        "duration": "23h 10m",
+        "days": "Daily",
+        "trainType": "Express",
+        "availableClasses": [
+            {
+                "type": "1A",
+                "fare": 1174,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 142,
+                "availableSeats": 107
+            },
+            {
+                "type": "3A",
+                "fare": 741,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 58,
+                "availableSeats": 26
+            },
+            {
+                "type": "2A",
+                "fare": 2123,
+                "status": "Available",
+                "color": "orange",
+                "totalSeats": 103,
+                "availableSeats": 7
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-15"
+    },
+    {
+        "trainNumber": "1901543",
+        "trainName": "Saurashtra Express",
+        "from": "Surat",
+        "to": "Ahmedabad",
+        "departureTime": "06:11",
+        "arrivalTime": "13:21",
+        "duration": "16h 41m",
+        "days": "Daily",
+        "trainType": "Express",
+        "availableClasses": [
+            {
+                "type": "CC",
+                "fare": 1180,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 79,
+                "availableSeats": 76
+            },
+            {
+                "type": "2A",
+                "fare": 2463,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 50,
+                "availableSeats": 11
+            },
+            {
+                "type": "SL",
+                "fare": 2101,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 133,
+                "availableSeats": 71
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-17"
+    },
+    {
+        "trainNumber": "1901544",
+        "trainName": "Saurashtra Express",
+        "from": "Jaipur",
+        "to": "Ahmedabad",
+        "departureTime": "19:53",
+        "arrivalTime": "18:09",
+        "duration": "6h 15m",
+        "days": "Daily",
+        "trainType": "Rajdhani",
+        "availableClasses": [
+            {
+                "type": "SL",
+                "fare": 611,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 106,
+                "availableSeats": 44
+            },
+            {
+                "type": "2A",
+                "fare": 2169,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 125,
+                "availableSeats": 88
+            },
+            {
+                "type": "CC",
+                "fare": 2282,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 131,
+                "availableSeats": 129
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-14"
+    },
+    {
+        "trainNumber": "1901545",
+        "trainName": "Saurashtra Express",
+        "from": "Surat",
+        "to": "Bangalore",
+        "departureTime": "12:46",
+        "arrivalTime": "14:56",
+        "duration": "15h 26m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "3A",
+                "fare": 1189,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 150,
+                "availableSeats": 69
+            },
+            {
+                "type": "2A",
+                "fare": 2203,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 82,
+                "availableSeats": 13
+            },
+            {
+                "type": "SL",
+                "fare": 1142,
+                "status": "Available",
+                "color": "orange",
+                "totalSeats": 54,
+                "availableSeats": 5
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-11"
+    },
+    {
+        "trainNumber": "1901546",
+        "trainName": "Saurashtra Express",
+        "from": "Ahmedabad",
+        "to": "Surat",
+        "departureTime": "20:59",
+        "arrivalTime": "11:44",
+        "duration": "11h 19m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "SL",
+                "fare": 2370,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 79,
+                "availableSeats": 57
+            },
+            {
+                "type": "3A",
+                "fare": 1153,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 50,
+                "availableSeats": 15
+            },
+            {
+                "type": "2A",
+                "fare": 902,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 99,
+                "availableSeats": 45
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-04"
+    },
+    {
+        "trainNumber": "1293147",
+        "trainName": "Double Decker",
+        "from": "Jaipur",
+        "to": "Mumbai",
+        "departureTime": "04:38",
+        "arrivalTime": "06:15",
+        "duration": "21h 7m",
+        "days": "Daily",
+        "trainType": "Shatabdi",
+        "availableClasses": [
+            {
+                "type": "1A",
+                "fare": 859,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 52,
+                "availableSeats": 46
+            },
+            {
+                "type": "SL",
+                "fare": 1951,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 107,
+                "availableSeats": 88
+            },
+            {
+                "type": "2A",
+                "fare": 2080,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 102,
+                "availableSeats": 15
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-07"
+    },
+    {
+        "trainNumber": "1200948",
+        "trainName": "Shatabdi Express",
+        "from": "Jaipur",
+        "to": "Ahmedabad",
+        "departureTime": "12:35",
+        "arrivalTime": "05:39",
+        "duration": "19h 41m",
+        "days": "Daily",
+        "trainType": "Express",
+        "availableClasses": [
+            {
+                "type": "3A",
+                "fare": 604,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 132,
+                "availableSeats": 47
+            },
+            {
+                "type": "CC",
+                "fare": 1167,
+                "status": "Waitlist",
+                "color": "red",
+                "totalSeats": 128,
+                "availableSeats": 0
+            },
+            {
+                "type": "1A",
+                "fare": 1567,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 125,
+                "availableSeats": 78
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-15"
+    },
+    {
+        "trainNumber": "1226749",
+        "trainName": "Duronto Express",
+        "from": "Vadodara",
+        "to": "Bangalore",
+        "departureTime": "03:36",
+        "arrivalTime": "13:43",
+        "duration": "24h 29m",
+        "days": "Daily",
+        "trainType": "Superfast",
+        "availableClasses": [
+            {
+                "type": "3A",
+                "fare": 735,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 135,
+                "availableSeats": 24
+            },
+            {
+                "type": "1A",
+                "fare": 2471,
+                "status": "Available",
+                "color": "green",
+                "totalSeats": 135,
+                "availableSeats": 21
+            },
+            {
+                "type": "2A",
+                "fare": 1735,
+                "status": "Available",
+                "color": "orange",
+                "totalSeats": 83,
+                "availableSeats": 2
+            }
+        ],
+        "isActive": true,
+        "date": "2026-04-13"
+    }
+]

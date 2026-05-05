@@ -1,0 +1,1072 @@
+[
+    {
+        "cabTypeName": "MUV",
+        "numberOfSeats": 4,
+        "baseFare": 224,
+        "pricePerKm": 23,
+        "status": "active",
+        "description": "MUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,MUV,0",
+        "features": [
+            "Airbags",
+            "GPS",
+            "Music System",
+            "AC",
+            "Comfort Seats"
+        ],
+        "fuelType": "cng",
+        "bodyType": "muv",
+        "availableCities": [
+            "vadodara",
+            "surat",
+            "mumbai",
+            "ahmedabad"
+        ]
+    },
+    {
+        "cabTypeName": "Hatchback",
+        "numberOfSeats": 7,
+        "baseFare": 189,
+        "pricePerKm": 23,
+        "status": "active",
+        "description": "Hatchback cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Hatchback,1",
+        "features": [
+            "Music System",
+            "AC",
+            "Charging Port",
+            "Comfort Seats",
+            "Airbags"
+        ],
+        "fuelType": "petrol",
+        "bodyType": "hatchback",
+        "availableCities": [
+            "vadodara",
+            "bangalore"
+        ]
+    },
+    {
+        "cabTypeName": "Sedan",
+        "numberOfSeats": 7,
+        "baseFare": 106,
+        "pricePerKm": 23,
+        "status": "active",
+        "description": "Sedan cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Sedan,2",
+        "features": [
+            "Airbags",
+            "Music System",
+            "GPS"
+        ],
+        "fuelType": "cng",
+        "bodyType": "sedan",
+        "availableCities": [
+            "surat",
+            "bangalore",
+            "vadodara"
+        ]
+    },
+    {
+        "cabTypeName": "MUV",
+        "numberOfSeats": 5,
+        "baseFare": 281,
+        "pricePerKm": 25,
+        "status": "active",
+        "description": "MUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,MUV,3",
+        "features": [
+            "Charging Port",
+            "AC",
+            "Airbags",
+            "Comfort Seats",
+            "GPS"
+        ],
+        "fuelType": "ev",
+        "bodyType": "muv",
+        "availableCities": [
+            "delhi",
+            "ahmedabad"
+        ]
+    },
+    {
+        "cabTypeName": "MUV",
+        "numberOfSeats": 7,
+        "baseFare": 135,
+        "pricePerKm": 20,
+        "status": "active",
+        "description": "MUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,MUV,4",
+        "features": [
+            "Airbags",
+            "Comfort Seats"
+        ],
+        "fuelType": "petrol",
+        "bodyType": "muv",
+        "availableCities": [
+            "ahmedabad",
+            "surat"
+        ]
+    },
+    {
+        "cabTypeName": "SUV",
+        "numberOfSeats": 4,
+        "baseFare": 166,
+        "pricePerKm": 23,
+        "status": "active",
+        "description": "SUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,SUV,5",
+        "features": [
+            "AC",
+            "Comfort Seats",
+            "Airbags",
+            "Music System",
+            "Charging Port"
+        ],
+        "fuelType": "ev",
+        "bodyType": "suv",
+        "availableCities": [
+            "jaipur",
+            "surat",
+            "vadodara",
+            "mumbai"
+        ]
+    },
+    {
+        "cabTypeName": "Sedan",
+        "numberOfSeats": 5,
+        "baseFare": 246,
+        "pricePerKm": 18,
+        "status": "active",
+        "description": "Sedan cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Sedan,6",
+        "features": [
+            "AC",
+            "GPS"
+        ],
+        "fuelType": "diesel",
+        "bodyType": "sedan",
+        "availableCities": [
+            "surat",
+            "ahmedabad"
+        ]
+    },
+    {
+        "cabTypeName": "SUV",
+        "numberOfSeats": 4,
+        "baseFare": 273,
+        "pricePerKm": 14,
+        "status": "active",
+        "description": "SUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,SUV,7",
+        "features": [
+            "AC",
+            "Comfort Seats",
+            "GPS"
+        ],
+        "fuelType": "cng",
+        "bodyType": "suv",
+        "availableCities": [
+            "mumbai",
+            "delhi"
+        ]
+    },
+    {
+        "cabTypeName": "Luxury",
+        "numberOfSeats": 4,
+        "baseFare": 191,
+        "pricePerKm": 11,
+        "status": "active",
+        "description": "Luxury cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Luxury,8",
+        "features": [
+            "Airbags",
+            "Charging Port",
+            "Comfort Seats",
+            "GPS",
+            "Music System"
+        ],
+        "fuelType": "ev",
+        "bodyType": "luxury",
+        "availableCities": [
+            "vadodara",
+            "mumbai",
+            "surat"
+        ]
+    },
+    {
+        "cabTypeName": "Hatchback",
+        "numberOfSeats": 6,
+        "baseFare": 205,
+        "pricePerKm": 13,
+        "status": "active",
+        "description": "Hatchback cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Hatchback,9",
+        "features": [
+            "AC",
+            "Charging Port",
+            "GPS",
+            "Music System"
+        ],
+        "fuelType": "cng",
+        "bodyType": "hatchback",
+        "availableCities": [
+            "surat",
+            "delhi"
+        ]
+    },
+    {
+        "cabTypeName": "Luxury",
+        "numberOfSeats": 7,
+        "baseFare": 268,
+        "pricePerKm": 14,
+        "status": "active",
+        "description": "Luxury cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Luxury,10",
+        "features": [
+            "Comfort Seats",
+            "Music System"
+        ],
+        "fuelType": "petrol",
+        "bodyType": "luxury",
+        "availableCities": [
+            "ahmedabad",
+            "vadodara"
+        ]
+    },
+    {
+        "cabTypeName": "MUV",
+        "numberOfSeats": 4,
+        "baseFare": 91,
+        "pricePerKm": 9,
+        "status": "active",
+        "description": "MUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,MUV,11",
+        "features": [
+            "AC",
+            "Comfort Seats",
+            "GPS",
+            "Charging Port"
+        ],
+        "fuelType": "ev",
+        "bodyType": "muv",
+        "availableCities": [
+            "bangalore",
+            "delhi"
+        ]
+    },
+    {
+        "cabTypeName": "Sedan",
+        "numberOfSeats": 6,
+        "baseFare": 185,
+        "pricePerKm": 19,
+        "status": "active",
+        "description": "Sedan cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Sedan,12",
+        "features": [
+            "Music System",
+            "Charging Port"
+        ],
+        "fuelType": "ev",
+        "bodyType": "sedan",
+        "availableCities": [
+            "ahmedabad",
+            "delhi"
+        ]
+    },
+    {
+        "cabTypeName": "Hatchback",
+        "numberOfSeats": 5,
+        "baseFare": 127,
+        "pricePerKm": 25,
+        "status": "active",
+        "description": "Hatchback cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Hatchback,13",
+        "features": [
+            "GPS",
+            "AC",
+            "Charging Port"
+        ],
+        "fuelType": "cng",
+        "bodyType": "hatchback",
+        "availableCities": [
+            "surat",
+            "jaipur"
+        ]
+    },
+    {
+        "cabTypeName": "SUV",
+        "numberOfSeats": 5,
+        "baseFare": 109,
+        "pricePerKm": 19,
+        "status": "active",
+        "description": "SUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,SUV,14",
+        "features": [
+            "Comfort Seats",
+            "Music System",
+            "GPS",
+            "AC"
+        ],
+        "fuelType": "petrol",
+        "bodyType": "suv",
+        "availableCities": [
+            "ahmedabad",
+            "bangalore",
+            "vadodara"
+        ]
+    },
+    {
+        "cabTypeName": "Luxury",
+        "numberOfSeats": 8,
+        "baseFare": 289,
+        "pricePerKm": 24,
+        "status": "active",
+        "description": "Luxury cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Luxury,15",
+        "features": [
+            "Music System",
+            "GPS",
+            "Comfort Seats",
+            "AC",
+            "Airbags"
+        ],
+        "fuelType": "petrol",
+        "bodyType": "luxury",
+        "availableCities": [
+            "vadodara",
+            "jaipur",
+            "bangalore",
+            "delhi"
+        ]
+    },
+    {
+        "cabTypeName": "Sedan",
+        "numberOfSeats": 8,
+        "baseFare": 200,
+        "pricePerKm": 12,
+        "status": "active",
+        "description": "Sedan cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Sedan,16",
+        "features": [
+            "Charging Port",
+            "GPS",
+            "Comfort Seats"
+        ],
+        "fuelType": "diesel",
+        "bodyType": "sedan",
+        "availableCities": [
+            "surat",
+            "jaipur",
+            "mumbai",
+            "delhi"
+        ]
+    },
+    {
+        "cabTypeName": "SUV",
+        "numberOfSeats": 5,
+        "baseFare": 163,
+        "pricePerKm": 19,
+        "status": "active",
+        "description": "SUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,SUV,17",
+        "features": [
+            "AC",
+            "Music System"
+        ],
+        "fuelType": "ev",
+        "bodyType": "suv",
+        "availableCities": [
+            "surat",
+            "delhi",
+            "bangalore"
+        ]
+    },
+    {
+        "cabTypeName": "Luxury",
+        "numberOfSeats": 8,
+        "baseFare": 139,
+        "pricePerKm": 15,
+        "status": "active",
+        "description": "Luxury cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Luxury,18",
+        "features": [
+            "Charging Port",
+            "Comfort Seats"
+        ],
+        "fuelType": "cng",
+        "bodyType": "luxury",
+        "availableCities": [
+            "mumbai",
+            "ahmedabad",
+            "surat",
+            "jaipur"
+        ]
+    },
+    {
+        "cabTypeName": "SUV",
+        "numberOfSeats": 8,
+        "baseFare": 60,
+        "pricePerKm": 9,
+        "status": "active",
+        "description": "SUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,SUV,19",
+        "features": [
+            "Comfort Seats",
+            "AC",
+            "GPS"
+        ],
+        "fuelType": "petrol",
+        "bodyType": "suv",
+        "availableCities": [
+            "jaipur",
+            "delhi"
+        ]
+    },
+    {
+        "cabTypeName": "SUV",
+        "numberOfSeats": 7,
+        "baseFare": 200,
+        "pricePerKm": 22,
+        "status": "active",
+        "description": "SUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,SUV,20",
+        "features": [
+            "Comfort Seats",
+            "Airbags",
+            "Music System",
+            "AC"
+        ],
+        "fuelType": "ev",
+        "bodyType": "suv",
+        "availableCities": [
+            "jaipur",
+            "surat"
+        ]
+    },
+    {
+        "cabTypeName": "Hatchback",
+        "numberOfSeats": 4,
+        "baseFare": 288,
+        "pricePerKm": 8,
+        "status": "active",
+        "description": "Hatchback cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Hatchback,21",
+        "features": [
+            "Airbags",
+            "GPS",
+            "AC"
+        ],
+        "fuelType": "cng",
+        "bodyType": "hatchback",
+        "availableCities": [
+            "surat",
+            "jaipur",
+            "ahmedabad"
+        ]
+    },
+    {
+        "cabTypeName": "Hatchback",
+        "numberOfSeats": 7,
+        "baseFare": 240,
+        "pricePerKm": 12,
+        "status": "active",
+        "description": "Hatchback cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Hatchback,22",
+        "features": [
+            "Charging Port",
+            "Airbags",
+            "GPS",
+            "Comfort Seats",
+            "AC"
+        ],
+        "fuelType": "cng",
+        "bodyType": "hatchback",
+        "availableCities": [
+            "jaipur",
+            "mumbai",
+            "vadodara"
+        ]
+    },
+    {
+        "cabTypeName": "Luxury",
+        "numberOfSeats": 7,
+        "baseFare": 222,
+        "pricePerKm": 20,
+        "status": "active",
+        "description": "Luxury cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Luxury,23",
+        "features": [
+            "Airbags",
+            "AC"
+        ],
+        "fuelType": "ev",
+        "bodyType": "luxury",
+        "availableCities": [
+            "vadodara",
+            "surat"
+        ]
+    },
+    {
+        "cabTypeName": "Hatchback",
+        "numberOfSeats": 6,
+        "baseFare": 265,
+        "pricePerKm": 11,
+        "status": "active",
+        "description": "Hatchback cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Hatchback,24",
+        "features": [
+            "Airbags",
+            "Charging Port",
+            "AC",
+            "Music System",
+            "Comfort Seats"
+        ],
+        "fuelType": "cng",
+        "bodyType": "hatchback",
+        "availableCities": [
+            "jaipur",
+            "vadodara",
+            "bangalore",
+            "ahmedabad"
+        ]
+    },
+    {
+        "cabTypeName": "Sedan",
+        "numberOfSeats": 7,
+        "baseFare": 290,
+        "pricePerKm": 13,
+        "status": "active",
+        "description": "Sedan cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Sedan,25",
+        "features": [
+            "Comfort Seats",
+            "Airbags",
+            "GPS",
+            "AC",
+            "Charging Port"
+        ],
+        "fuelType": "diesel",
+        "bodyType": "sedan",
+        "availableCities": [
+            "surat",
+            "bangalore",
+            "jaipur",
+            "vadodara"
+        ]
+    },
+    {
+        "cabTypeName": "SUV",
+        "numberOfSeats": 4,
+        "baseFare": 234,
+        "pricePerKm": 15,
+        "status": "active",
+        "description": "SUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,SUV,26",
+        "features": [
+            "AC",
+            "GPS",
+            "Comfort Seats",
+            "Airbags",
+            "Charging Port"
+        ],
+        "fuelType": "diesel",
+        "bodyType": "suv",
+        "availableCities": [
+            "ahmedabad",
+            "vadodara",
+            "surat"
+        ]
+    },
+    {
+        "cabTypeName": "MUV",
+        "numberOfSeats": 5,
+        "baseFare": 235,
+        "pricePerKm": 9,
+        "status": "active",
+        "description": "MUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,MUV,27",
+        "features": [
+            "AC",
+            "Charging Port",
+            "GPS",
+            "Music System",
+            "Comfort Seats"
+        ],
+        "fuelType": "ev",
+        "bodyType": "muv",
+        "availableCities": [
+            "mumbai",
+            "jaipur"
+        ]
+    },
+    {
+        "cabTypeName": "SUV",
+        "numberOfSeats": 7,
+        "baseFare": 194,
+        "pricePerKm": 21,
+        "status": "active",
+        "description": "SUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,SUV,28",
+        "features": [
+            "GPS",
+            "Airbags",
+            "AC"
+        ],
+        "fuelType": "ev",
+        "bodyType": "suv",
+        "availableCities": [
+            "bangalore",
+            "surat"
+        ]
+    },
+    {
+        "cabTypeName": "Hatchback",
+        "numberOfSeats": 4,
+        "baseFare": 214,
+        "pricePerKm": 17,
+        "status": "active",
+        "description": "Hatchback cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Hatchback,29",
+        "features": [
+            "Airbags",
+            "Comfort Seats",
+            "Charging Port",
+            "Music System"
+        ],
+        "fuelType": "diesel",
+        "bodyType": "hatchback",
+        "availableCities": [
+            "mumbai",
+            "surat",
+            "bangalore",
+            "jaipur"
+        ]
+    },
+    {
+        "cabTypeName": "Hatchback",
+        "numberOfSeats": 8,
+        "baseFare": 119,
+        "pricePerKm": 17,
+        "status": "active",
+        "description": "Hatchback cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Hatchback,30",
+        "features": [
+            "GPS",
+            "Comfort Seats",
+            "AC",
+            "Airbags",
+            "Charging Port"
+        ],
+        "fuelType": "diesel",
+        "bodyType": "hatchback",
+        "availableCities": [
+            "jaipur",
+            "delhi"
+        ]
+    },
+    {
+        "cabTypeName": "MUV",
+        "numberOfSeats": 5,
+        "baseFare": 79,
+        "pricePerKm": 9,
+        "status": "active",
+        "description": "MUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,MUV,31",
+        "features": [
+            "GPS",
+            "Charging Port",
+            "Comfort Seats",
+            "AC"
+        ],
+        "fuelType": "diesel",
+        "bodyType": "muv",
+        "availableCities": [
+            "bangalore",
+            "ahmedabad",
+            "delhi"
+        ]
+    },
+    {
+        "cabTypeName": "Hatchback",
+        "numberOfSeats": 8,
+        "baseFare": 106,
+        "pricePerKm": 14,
+        "status": "active",
+        "description": "Hatchback cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Hatchback,32",
+        "features": [
+            "Airbags",
+            "AC"
+        ],
+        "fuelType": "ev",
+        "bodyType": "hatchback",
+        "availableCities": [
+            "delhi",
+            "ahmedabad"
+        ]
+    },
+    {
+        "cabTypeName": "MUV",
+        "numberOfSeats": 6,
+        "baseFare": 64,
+        "pricePerKm": 16,
+        "status": "active",
+        "description": "MUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,MUV,33",
+        "features": [
+            "Comfort Seats",
+            "Airbags"
+        ],
+        "fuelType": "diesel",
+        "bodyType": "muv",
+        "availableCities": [
+            "delhi",
+            "mumbai",
+            "jaipur",
+            "vadodara"
+        ]
+    },
+    {
+        "cabTypeName": "SUV",
+        "numberOfSeats": 8,
+        "baseFare": 184,
+        "pricePerKm": 18,
+        "status": "active",
+        "description": "SUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,SUV,34",
+        "features": [
+            "GPS",
+            "Comfort Seats"
+        ],
+        "fuelType": "ev",
+        "bodyType": "suv",
+        "availableCities": [
+            "surat",
+            "mumbai",
+            "delhi"
+        ]
+    },
+    {
+        "cabTypeName": "SUV",
+        "numberOfSeats": 7,
+        "baseFare": 289,
+        "pricePerKm": 16,
+        "status": "active",
+        "description": "SUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,SUV,35",
+        "features": [
+            "GPS",
+            "Music System",
+            "Comfort Seats",
+            "AC"
+        ],
+        "fuelType": "ev",
+        "bodyType": "suv",
+        "availableCities": [
+            "surat",
+            "mumbai",
+            "ahmedabad",
+            "vadodara"
+        ]
+    },
+    {
+        "cabTypeName": "Hatchback",
+        "numberOfSeats": 6,
+        "baseFare": 256,
+        "pricePerKm": 19,
+        "status": "active",
+        "description": "Hatchback cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Hatchback,36",
+        "features": [
+            "Charging Port",
+            "AC"
+        ],
+        "fuelType": "ev",
+        "bodyType": "hatchback",
+        "availableCities": [
+            "vadodara",
+            "jaipur",
+            "surat"
+        ]
+    },
+    {
+        "cabTypeName": "Sedan",
+        "numberOfSeats": 6,
+        "baseFare": 189,
+        "pricePerKm": 13,
+        "status": "active",
+        "description": "Sedan cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Sedan,37",
+        "features": [
+            "Airbags",
+            "GPS",
+            "Charging Port",
+            "Comfort Seats"
+        ],
+        "fuelType": "cng",
+        "bodyType": "sedan",
+        "availableCities": [
+            "delhi",
+            "bangalore",
+            "ahmedabad",
+            "surat"
+        ]
+    },
+    {
+        "cabTypeName": "SUV",
+        "numberOfSeats": 4,
+        "baseFare": 258,
+        "pricePerKm": 14,
+        "status": "active",
+        "description": "SUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,SUV,38",
+        "features": [
+            "Comfort Seats",
+            "Music System",
+            "Airbags",
+            "AC"
+        ],
+        "fuelType": "cng",
+        "bodyType": "suv",
+        "availableCities": [
+            "ahmedabad",
+            "surat",
+            "mumbai",
+            "delhi"
+        ]
+    },
+    {
+        "cabTypeName": "MUV",
+        "numberOfSeats": 5,
+        "baseFare": 232,
+        "pricePerKm": 11,
+        "status": "active",
+        "description": "MUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,MUV,39",
+        "features": [
+            "AC",
+            "Music System",
+            "Comfort Seats",
+            "GPS"
+        ],
+        "fuelType": "diesel",
+        "bodyType": "muv",
+        "availableCities": [
+            "mumbai",
+            "delhi",
+            "vadodara"
+        ]
+    },
+    {
+        "cabTypeName": "Hatchback",
+        "numberOfSeats": 7,
+        "baseFare": 106,
+        "pricePerKm": 10,
+        "status": "active",
+        "description": "Hatchback cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Hatchback,40",
+        "features": [
+            "Music System",
+            "GPS",
+            "Airbags"
+        ],
+        "fuelType": "ev",
+        "bodyType": "hatchback",
+        "availableCities": [
+            "bangalore",
+            "delhi"
+        ]
+    },
+    {
+        "cabTypeName": "Sedan",
+        "numberOfSeats": 8,
+        "baseFare": 263,
+        "pricePerKm": 23,
+        "status": "active",
+        "description": "Sedan cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Sedan,41",
+        "features": [
+            "AC",
+            "Music System",
+            "Comfort Seats",
+            "GPS"
+        ],
+        "fuelType": "cng",
+        "bodyType": "sedan",
+        "availableCities": [
+            "delhi",
+            "jaipur"
+        ]
+    },
+    {
+        "cabTypeName": "Luxury",
+        "numberOfSeats": 6,
+        "baseFare": 98,
+        "pricePerKm": 13,
+        "status": "active",
+        "description": "Luxury cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Luxury,42",
+        "features": [
+            "Charging Port",
+            "GPS",
+            "Airbags"
+        ],
+        "fuelType": "petrol",
+        "bodyType": "luxury",
+        "availableCities": [
+            "jaipur",
+            "vadodara"
+        ]
+    },
+    {
+        "cabTypeName": "Luxury",
+        "numberOfSeats": 5,
+        "baseFare": 68,
+        "pricePerKm": 12,
+        "status": "active",
+        "description": "Luxury cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Luxury,43",
+        "features": [
+            "Airbags",
+            "Charging Port",
+            "Comfort Seats",
+            "Music System",
+            "GPS"
+        ],
+        "fuelType": "ev",
+        "bodyType": "luxury",
+        "availableCities": [
+            "mumbai",
+            "vadodara",
+            "delhi",
+            "ahmedabad"
+        ]
+    },
+    {
+        "cabTypeName": "SUV",
+        "numberOfSeats": 5,
+        "baseFare": 242,
+        "pricePerKm": 24,
+        "status": "active",
+        "description": "SUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,SUV,44",
+        "features": [
+            "AC",
+            "Airbags"
+        ],
+        "fuelType": "cng",
+        "bodyType": "suv",
+        "availableCities": [
+            "bangalore",
+            "delhi",
+            "ahmedabad"
+        ]
+    },
+    {
+        "cabTypeName": "Luxury",
+        "numberOfSeats": 5,
+        "baseFare": 215,
+        "pricePerKm": 24,
+        "status": "active",
+        "description": "Luxury cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Luxury,45",
+        "features": [
+            "AC",
+            "Airbags"
+        ],
+        "fuelType": "ev",
+        "bodyType": "luxury",
+        "availableCities": [
+            "ahmedabad",
+            "bangalore",
+            "mumbai",
+            "surat"
+        ]
+    },
+    {
+        "cabTypeName": "Hatchback",
+        "numberOfSeats": 7,
+        "baseFare": 237,
+        "pricePerKm": 19,
+        "status": "active",
+        "description": "Hatchback cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Hatchback,46",
+        "features": [
+            "GPS",
+            "Music System",
+            "AC",
+            "Comfort Seats"
+        ],
+        "fuelType": "ev",
+        "bodyType": "hatchback",
+        "availableCities": [
+            "delhi",
+            "surat",
+            "bangalore"
+        ]
+    },
+    {
+        "cabTypeName": "SUV",
+        "numberOfSeats": 4,
+        "baseFare": 109,
+        "pricePerKm": 15,
+        "status": "active",
+        "description": "SUV cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,SUV,47",
+        "features": [
+            "Airbags",
+            "Music System",
+            "Comfort Seats"
+        ],
+        "fuelType": "diesel",
+        "bodyType": "suv",
+        "availableCities": [
+            "vadodara",
+            "jaipur",
+            "bangalore",
+            "delhi"
+        ]
+    },
+    {
+        "cabTypeName": "Luxury",
+        "numberOfSeats": 5,
+        "baseFare": 202,
+        "pricePerKm": 20,
+        "status": "active",
+        "description": "Luxury cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Luxury,48",
+        "features": [
+            "AC",
+            "Airbags"
+        ],
+        "fuelType": "ev",
+        "bodyType": "luxury",
+        "availableCities": [
+            "mumbai",
+            "vadodara"
+        ]
+    },
+    {
+        "cabTypeName": "Luxury",
+        "numberOfSeats": 6,
+        "baseFare": 179,
+        "pricePerKm": 24,
+        "status": "active",
+        "description": "Luxury cab suitable for city and outstation rides",
+        "image": "https://source.unsplash.com/400x300/?car,Luxury,49",
+        "features": [
+            "AC",
+            "Comfort Seats",
+            "Charging Port",
+            "Music System"
+        ],
+        "fuelType": "ev",
+        "bodyType": "luxury",
+        "availableCities": [
+            "delhi",
+            "bangalore",
+            "vadodara",
+            "surat"
+        ]
+    }
+]

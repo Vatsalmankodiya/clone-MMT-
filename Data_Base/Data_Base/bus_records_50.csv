@@ -1,0 +1,51 @@
+operatorName,busType,seatLayout,from,to,departureTime,arrivalTime,duration,price,totalSeats,availableSeats,rating,amenities,status,date
+Neeta Travels,Non-AC Semi Sleeper,1+2,Surat,Mumbai,04:45,13:45,6h 27m,1993,49,42,4.6,"Snacks,Wait Lounge,Pillow,Emergency Exit,Air Conditioning,WiFi",Active,2026-05-01
+Sharma Travels,Non-AC Semi Sleeper,2+1,Mumbai,Ahmedabad,16:00,10:45,9h 0m,944,58,57,4.2,"Snacks,Wait Lounge,Charging,Pillow,Emergency Exit",Active,2026-04-24
+VRL Travels,AC Seater,2+1,Rajkot,Ahmedabad,03:45,22:45,4h 25m,1518,51,12,4.0,"Reading Light,Emergency Exit,Wait Lounge,Pillow,Blanket",Active,2026-05-04
+VRL Travels,Non-AC Seater,1+2,Mumbai,Surat,01:15,03:15,6h 39m,337,51,43,4.3,"Snacks,Emergency Exit,Blanket",Active,2026-05-08
+GSRTC,AC Semi Sleeper,2+2,Surat,Vadodara,21:00,12:45,8h 37m,854,40,33,3.4,"Charging,Air Conditioning,Snacks,Water",Active,2026-05-05
+Neeta Travels,Scania AC,1+2,Ahmedabad,Surat,20:15,00:30,10h 10m,959,30,17,4.1,"WiFi,Pillow,Emergency Exit,Blanket,Water,Snacks",Active,2026-05-01
+Patel Travels,AC Semi Sleeper,1+2,Vadodara,Udaipur,22:45,10:00,5h 47m,1604,41,30,3.4,"Charging,Blanket,Snacks",Active,2026-04-17
+Patel Travels,Bharat Benz AC,1+1,Mumbai,Pune,03:00,20:15,10h 57m,1071,58,53,4.3,"Wait Lounge,Water,WiFi",Active,2026-05-03
+GSRTC,AC Seater,2+2,Pune,Vadodara,06:45,17:15,8h 52m,1549,46,38,4.2,"Charging,Pillow,Air Conditioning,Wait Lounge,WiFi,Reading Light",Active,2026-05-07
+Patel Travels,AC Seater,2+1,Udaipur,Rajkot,05:00,06:00,10h 13m,1424,43,25,4.3,"Snacks,Air Conditioning,WiFi,TV,Pillow,Reading Light",Active,2026-05-12
+Neeta Travels,Non-AC Sleeper,2+1,Surat,Mumbai,15:15,14:15,9h 18m,1110,33,22,4.8,"WiFi,Water,Air Conditioning",Active,2026-04-17
+Patel Travels,Non-AC Seater,1+1,Ahmedabad,Rajkot,09:30,04:30,5h 15m,1385,46,9,4.7,"Air Conditioning,Emergency Exit,WiFi",Active,2026-05-12
+Sharma Travels,AC Sleeper,2+1,Ahmedabad,Vadodara,23:15,11:45,9h 34m,424,45,28,5.0,"Snacks,Blanket,Air Conditioning,Emergency Exit,TV",Active,2026-05-15
+GSRTC,Non-AC Sleeper,1+1,Surat,Rajkot,09:45,02:15,10h 26m,947,39,11,4.0,"Reading Light,TV,Air Conditioning,Charging,Emergency Exit",Active,2026-04-19
+VRL Travels,Bharat Benz AC,1+1,Vadodara,Rajkot,06:00,11:30,5h 14m,702,52,46,4.1,"WiFi,Wait Lounge,Reading Light,Pillow,Water,Snacks",Active,2026-05-12
+VRL Travels,Non-AC Sleeper,1+1,Pune,Vadodara,05:30,17:15,4h 0m,1554,44,9,4.1,"Reading Light,Water,Wait Lounge",Active,2026-05-07
+VRL Travels,Bharat Benz AC,2+2,Vadodara,Surat,00:45,05:00,6h 0m,1856,37,0,3.7,"Charging,Water,Reading Light",Active,2026-04-28
+VRL Travels,Non-AC Sleeper,1+1,Vadodara,Pune,17:15,16:45,6h 19m,636,48,33,3.9,"Water,Air Conditioning,WiFi,Charging,Pillow,Emergency Exit",Active,2026-04-23
+Neeta Travels,Non-AC Semi Sleeper,1+2,Vadodara,Rajkot,05:30,03:45,12h 11m,628,31,0,3.7,"Charging,Reading Light,Emergency Exit,TV",Active,2026-05-16
+Sharma Travels,Non-AC Sleeper,1+2,Vadodara,Rajkot,13:15,16:00,10h 2m,1786,60,1,4.2,"Charging,Pillow,TV",Active,2026-05-16
+Neeta Travels,Non-AC Seater,2+1,Surat,Udaipur,20:30,00:45,9h 37m,540,59,0,4.8,"Water,Emergency Exit,WiFi,Reading Light,Wait Lounge,Air Conditioning",Active,2026-05-05
+Sharma Travels,Non-AC Sleeper,2+1,Mumbai,Vadodara,14:30,11:30,8h 42m,1274,52,15,4.0,"Blanket,Air Conditioning,Pillow,Water",Active,2026-04-28
+Neeta Travels,Scania AC,1+1,Pune,Mumbai,06:30,19:00,9h 23m,1173,57,39,4.1,"Reading Light,Wait Lounge,Snacks,Emergency Exit,Blanket",Active,2026-05-12
+VRL Travels,Volvo AC,2+1,Udaipur,Ahmedabad,05:30,15:30,6h 21m,553,37,32,4.3,"Charging,Emergency Exit,Blanket,WiFi",Active,2026-04-25
+VRL Travels,Bharat Benz AC,2+1,Pune,Vadodara,07:30,17:00,11h 54m,1566,60,53,3.7,"Blanket,WiFi,Charging,Reading Light,Pillow",Active,2026-05-04
+GSRTC,Non-AC Semi Sleeper,1+1,Vadodara,Surat,13:45,08:30,4h 56m,788,56,3,5.0,"Wait Lounge,WiFi,Emergency Exit,Charging",Active,2026-05-10
+Patel Travels,Volvo AC,1+2,Ahmedabad,Pune,21:00,15:45,9h 10m,1178,36,30,4.6,"Reading Light,Air Conditioning,Emergency Exit",Active,2026-05-16
+Sharma Travels,Non-AC Semi Sleeper,2+1,Vadodara,Ahmedabad,16:00,19:45,11h 36m,320,41,26,4.3,"Charging,Emergency Exit,Wait Lounge,Air Conditioning,Pillow",Active,2026-04-20
+VRL Travels,AC Sleeper,1+2,Pune,Udaipur,13:15,16:45,10h 56m,737,43,24,3.4,"Pillow,Wait Lounge,TV,Emergency Exit,Snacks",Active,2026-04-19
+VRL Travels,Non-AC Sleeper,1+2,Ahmedabad,Rajkot,02:30,16:45,10h 47m,1088,48,31,4.5,"Reading Light,Wait Lounge,Charging,Emergency Exit,Snacks",Active,2026-05-07
+GSRTC,Non-AC Sleeper,2+2,Mumbai,Udaipur,09:15,02:15,12h 23m,843,37,24,3.4,"Charging,Snacks,Air Conditioning,TV,Wait Lounge,Reading Light",Active,2026-05-14
+Neeta Travels,Non-AC Semi Sleeper,1+2,Udaipur,Pune,21:15,16:45,5h 0m,629,30,11,4.6,"Emergency Exit,Snacks,Wait Lounge,Charging,Water",Active,2026-04-27
+Patel Travels,AC Semi Sleeper,2+1,Ahmedabad,Pune,04:30,18:30,10h 43m,1084,41,5,3.1,"Blanket,Reading Light,Water,Pillow,WiFi,TV",Active,2026-04-17
+Neeta Travels,Volvo AC,1+2,Mumbai,Ahmedabad,15:15,20:45,9h 37m,1369,36,20,3.4,"Emergency Exit,TV,Blanket",Active,2026-05-16
+GSRTC,Non-AC Semi Sleeper,2+2,Udaipur,Rajkot,06:30,08:30,8h 56m,1342,33,5,3.8,"Blanket,Charging,Emergency Exit,TV,Air Conditioning",Active,2026-04-19
+Neeta Travels,Non-AC Semi Sleeper,1+1,Surat,Ahmedabad,21:00,15:00,10h 21m,1181,43,42,3.7,"TV,Water,Air Conditioning,WiFi,Snacks",Active,2026-04-27
+GSRTC,Bharat Benz AC,2+2,Ahmedabad,Udaipur,11:45,17:45,12h 42m,303,34,25,4.0,"Charging,Emergency Exit,TV,Pillow,Snacks,Blanket",Active,2026-04-18
+Neeta Travels,AC Seater,1+2,Ahmedabad,Udaipur,05:45,23:00,7h 42m,1431,53,24,3.0,"WiFi,Reading Light,Air Conditioning,Charging",Active,2026-05-16
+Sharma Travels,AC Seater,1+1,Rajkot,Surat,13:30,17:15,11h 1m,1066,38,27,3.4,"TV,Pillow,Reading Light,Water",Active,2026-04-23
+Sharma Travels,Volvo AC,1+2,Rajkot,Udaipur,15:00,06:30,5h 57m,1185,37,9,3.2,"WiFi,Pillow,TV",Active,2026-04-28
+Patel Travels,Non-AC Semi Sleeper,2+1,Mumbai,Vadodara,14:15,19:30,5h 39m,1738,55,51,3.0,"Wait Lounge,Snacks,Air Conditioning,Emergency Exit",Active,2026-05-09
+GSRTC,Bharat Benz AC,1+1,Rajkot,Vadodara,19:15,22:30,12h 5m,1925,43,34,3.9,"WiFi,TV,Wait Lounge,Pillow",Active,2026-05-10
+Sharma Travels,Bharat Benz AC,2+1,Vadodara,Surat,17:45,19:15,12h 23m,452,45,21,5.0,"Wait Lounge,Blanket,Water,Air Conditioning,Reading Light",Active,2026-04-17
+Patel Travels,Non-AC Seater,2+1,Rajkot,Mumbai,07:00,03:30,12h 32m,703,48,12,3.7,"TV,Emergency Exit,Air Conditioning,Water",Active,2026-05-08
+GSRTC,AC Semi Sleeper,2+2,Rajkot,Surat,03:30,19:45,6h 42m,1286,52,20,3.3,"Air Conditioning,Wait Lounge,Pillow,Charging",Active,2026-04-20
+Sharma Travels,Bharat Benz AC,1+1,Ahmedabad,Vadodara,13:15,02:00,10h 27m,1550,42,32,4.3,"Water,Pillow,Snacks",Active,2026-05-12
+Sharma Travels,Non-AC Sleeper,1+2,Pune,Ahmedabad,01:30,22:00,10h 54m,599,53,23,4.5,"Wait Lounge,WiFi,Water",Active,2026-04-17
+VRL Travels,AC Sleeper,1+1,Udaipur,Pune,08:15,09:30,5h 54m,1587,36,15,3.7,"Snacks,Reading Light,Wait Lounge,Blanket,Water",Active,2026-04-20
+Neeta Travels,Scania AC,1+2,Pune,Rajkot,19:45,19:45,11h 7m,1357,60,4,4.0,"WiFi,Snacks,Wait Lounge,Reading Light,Emergency Exit,TV",Active,2026-05-02
+GSRTC,Non-AC Seater,1+2,Surat,Mumbai,21:30,22:15,9h 33m,1784,44,30,4.8,"TV,Reading Light,Emergency Exit",Active,2026-05-13

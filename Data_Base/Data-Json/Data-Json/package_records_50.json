@@ -1,0 +1,3302 @@
+[
+  {
+    "packageId": "PKG001",
+    "packageTitle": "Dubai Luxury Trip",
+    "destination": "Alleppey",
+    "country": "India",
+    "city": "Alleppey",
+    "duration": "5N/4D",
+    "category": "Adventure",
+    "pricePerPerson": 21497,
+    "originalPrice": 27392,
+    "discount": 4,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-05-07",
+    "availableFrom": "2026-04-22T15:40:16.067571",
+    "availableTo": "2026-04-29T15:40:16.067571",
+    "seatsAvailable": 11,
+    "rating": 3.8,
+    "totalReviews": 34,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG002",
+    "packageTitle": "Thailand Tour",
+    "destination": "Bangkok",
+    "country": "UAE",
+    "city": "Bangkok",
+    "duration": "3N/5D",
+    "category": "Adventure",
+    "pricePerPerson": 19538,
+    "originalPrice": 29022,
+    "discount": 0,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Flight + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-05-07",
+    "availableFrom": "2026-04-19T15:40:16.067571",
+    "availableTo": "2026-04-29T15:40:16.067571",
+    "seatsAvailable": 14,
+    "rating": 4.1,
+    "totalReviews": 21,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG003",
+    "packageTitle": "Kashmir Paradise",
+    "destination": "Srinagar",
+    "country": "India",
+    "city": "Srinagar",
+    "duration": "6N/4D",
+    "category": "Honeymoon",
+    "pricePerPerson": 68122,
+    "originalPrice": 77946,
+    "discount": 10,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "5 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+    ],
+    "date": "2026-04-20",
+    "availableFrom": "2026-04-21T15:40:16.067571",
+    "availableTo": "2026-05-04T15:40:16.067571",
+    "seatsAvailable": 18,
+    "rating": 4.6,
+    "totalReviews": 14,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG004",
+    "packageTitle": "Kashmir Paradise",
+    "destination": "Srinagar",
+    "country": "India",
+    "city": "Srinagar",
+    "duration": "5N/8D",
+    "category": "Honeymoon",
+    "pricePerPerson": 59190,
+    "originalPrice": 63842,
+    "discount": 5,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-05-03",
+    "availableFrom": "2026-04-27T15:40:16.067571",
+    "availableTo": "2026-05-09T15:40:16.067571",
+    "seatsAvailable": 5,
+    "rating": 3.2,
+    "totalReviews": 6,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG005",
+    "packageTitle": "Kerala Backwaters",
+    "destination": "Manali",
+    "country": "India",
+    "city": "Manali",
+    "duration": "7N/6D",
+    "category": "Adventure",
+    "pricePerPerson": 23977,
+    "originalPrice": 26176,
+    "discount": 0,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-04-20",
+    "availableFrom": "2026-04-20T15:40:16.067571",
+    "availableTo": "2026-05-04T15:40:16.067571",
+    "seatsAvailable": 16,
+    "rating": 3.9,
+    "totalReviews": 16,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG006",
+    "packageTitle": "Dubai Luxury Trip",
+    "destination": "Manali",
+    "country": "India",
+    "city": "Manali",
+    "duration": "7N/6D",
+    "category": "Adventure",
+    "pricePerPerson": 61768,
+    "originalPrice": 69531,
+    "discount": 4,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-04-19",
+    "availableFrom": "2026-04-26T15:40:16.067571",
+    "availableTo": "2026-05-10T15:40:16.067571",
+    "seatsAvailable": 6,
+    "rating": 3.7,
+    "totalReviews": 43,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG007",
+    "packageTitle": "Dubai Luxury Trip",
+    "destination": "Dubai",
+    "country": "UAE",
+    "city": "Dubai",
+    "duration": "3N/5D",
+    "category": "Holiday",
+    "pricePerPerson": 15893,
+    "originalPrice": 22412,
+    "discount": 29,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-05-06",
+    "availableFrom": "2026-04-24T15:40:16.067571",
+    "availableTo": "2026-05-02T15:40:16.067571",
+    "seatsAvailable": 12,
+    "rating": 4.0,
+    "totalReviews": 17,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG008",
+    "packageTitle": "Dubai Luxury Trip",
+    "destination": "Dubai",
+    "country": "UAE",
+    "city": "Dubai",
+    "duration": "7N/5D",
+    "category": "Honeymoon",
+    "pricePerPerson": 39324,
+    "originalPrice": 44332,
+    "discount": 27,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-04-19",
+    "availableFrom": "2026-04-27T15:40:16.067571",
+    "availableTo": "2026-05-04T15:40:16.067571",
+    "seatsAvailable": 5,
+    "rating": 3.0,
+    "totalReviews": 37,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG009",
+    "packageTitle": "Goa Beach Escape",
+    "destination": "Alleppey",
+    "country": "India",
+    "city": "Alleppey",
+    "duration": "3N/7D",
+    "category": "Adventure",
+    "pricePerPerson": 71964,
+    "originalPrice": 76570,
+    "discount": 16,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+    ],
+    "date": "2026-05-07",
+    "availableFrom": "2026-04-22T15:40:16.067571",
+    "availableTo": "2026-05-04T15:40:16.067571",
+    "seatsAvailable": 6,
+    "rating": 3.2,
+    "totalReviews": 43,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG010",
+    "packageTitle": "Dubai Luxury Trip",
+    "destination": "Bangkok",
+    "country": "India",
+    "city": "Bangkok",
+    "duration": "4N/7D",
+    "category": "Adventure",
+    "pricePerPerson": 15729,
+    "originalPrice": 19223,
+    "discount": 0,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "5 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+    ],
+    "date": "2026-04-20",
+    "availableFrom": "2026-04-24T15:40:16.067571",
+    "availableTo": "2026-05-02T15:40:16.067571",
+    "seatsAvailable": 8,
+    "rating": 4.3,
+    "totalReviews": 2,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG011",
+    "packageTitle": "Goa Beach Escape",
+    "destination": "Manali",
+    "country": "India",
+    "city": "Manali",
+    "duration": "5N/4D",
+    "category": "Adventure",
+    "pricePerPerson": 71512,
+    "originalPrice": 73610,
+    "discount": 19,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Flight + Cab",
+    "hotelType": "5 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-05-04",
+    "availableFrom": "2026-04-27T15:40:16.067571",
+    "availableTo": "2026-05-04T15:40:16.067571",
+    "seatsAvailable": 11,
+    "rating": 4.0,
+    "totalReviews": 24,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG012",
+    "packageTitle": "Thailand Tour",
+    "destination": "Srinagar",
+    "country": "India",
+    "city": "Srinagar",
+    "duration": "4N/7D",
+    "category": "Honeymoon",
+    "pricePerPerson": 39816,
+    "originalPrice": 47116,
+    "discount": 7,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Flight + Cab",
+    "hotelType": "5 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+    ],
+    "date": "2026-05-03",
+    "availableFrom": "2026-04-19T15:40:16.067571",
+    "availableTo": "2026-04-29T15:40:16.067571",
+    "seatsAvailable": 8,
+    "rating": 3.5,
+    "totalReviews": 13,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG013",
+    "packageTitle": "Manali Adventure",
+    "destination": "Srinagar",
+    "country": "India",
+    "city": "Srinagar",
+    "duration": "4N/5D",
+    "category": "Adventure",
+    "pricePerPerson": 15927,
+    "originalPrice": 18757,
+    "discount": 18,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-05-07",
+    "availableFrom": "2026-04-20T15:40:16.067571",
+    "availableTo": "2026-05-05T15:40:16.067571",
+    "seatsAvailable": 17,
+    "rating": 4.3,
+    "totalReviews": 46,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG014",
+    "packageTitle": "Manali Adventure",
+    "destination": "Goa",
+    "country": "India",
+    "city": "Goa",
+    "duration": "3N/7D",
+    "category": "Adventure",
+    "pricePerPerson": 49076,
+    "originalPrice": 54265,
+    "discount": 0,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-04-19",
+    "availableFrom": "2026-04-26T15:40:16.067571",
+    "availableTo": "2026-05-08T15:40:16.067571",
+    "seatsAvailable": 16,
+    "rating": 4.1,
+    "totalReviews": 16,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG015",
+    "packageTitle": "Thailand Tour",
+    "destination": "Alleppey",
+    "country": "India",
+    "city": "Alleppey",
+    "duration": "4N/7D",
+    "category": "Holiday",
+    "pricePerPerson": 41155,
+    "originalPrice": 44466,
+    "discount": 18,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "5 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+    ],
+    "date": "2026-04-26",
+    "availableFrom": "2026-04-25T15:40:16.067571",
+    "availableTo": "2026-05-06T15:40:16.067571",
+    "seatsAvailable": 14,
+    "rating": 3.3,
+    "totalReviews": 2,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG016",
+    "packageTitle": "Kashmir Paradise",
+    "destination": "Srinagar",
+    "country": "India",
+    "city": "Srinagar",
+    "duration": "6N/8D",
+    "category": "Adventure",
+    "pricePerPerson": 42053,
+    "originalPrice": 48102,
+    "discount": 15,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Flight + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-04-30",
+    "availableFrom": "2026-04-24T15:40:16.067571",
+    "availableTo": "2026-05-03T15:40:16.067571",
+    "seatsAvailable": 7,
+    "rating": 3.0,
+    "totalReviews": 6,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG017",
+    "packageTitle": "Goa Beach Escape",
+    "destination": "Goa",
+    "country": "India",
+    "city": "Goa",
+    "duration": "3N/4D",
+    "category": "Honeymoon",
+    "pricePerPerson": 58227,
+    "originalPrice": 61433,
+    "discount": 2,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-05-03",
+    "availableFrom": "2026-04-21T15:40:16.067571",
+    "availableTo": "2026-04-30T15:40:16.067571",
+    "seatsAvailable": 12,
+    "rating": 4.4,
+    "totalReviews": 2,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG018",
+    "packageTitle": "Manali Adventure",
+    "destination": "Alleppey",
+    "country": "India",
+    "city": "Alleppey",
+    "duration": "7N/8D",
+    "category": "Holiday",
+    "pricePerPerson": 73616,
+    "originalPrice": 75844,
+    "discount": 3,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-05-03",
+    "availableFrom": "2026-04-22T15:40:16.067571",
+    "availableTo": "2026-05-06T15:40:16.067571",
+    "seatsAvailable": 11,
+    "rating": 4.7,
+    "totalReviews": 15,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG019",
+    "packageTitle": "Dubai Luxury Trip",
+    "destination": "Goa",
+    "country": "India",
+    "city": "Goa",
+    "duration": "7N/5D",
+    "category": "Adventure",
+    "pricePerPerson": 67052,
+    "originalPrice": 71710,
+    "discount": 14,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-04-30",
+    "availableFrom": "2026-04-19T15:40:16.067571",
+    "availableTo": "2026-04-27T15:40:16.067571",
+    "seatsAvailable": 19,
+    "rating": 3.2,
+    "totalReviews": 47,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG020",
+    "packageTitle": "Kashmir Paradise",
+    "destination": "Alleppey",
+    "country": "India",
+    "city": "Alleppey",
+    "duration": "7N/4D",
+    "category": "Honeymoon",
+    "pricePerPerson": 79242,
+    "originalPrice": 85549,
+    "discount": 20,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+    ],
+    "date": "2026-05-03",
+    "availableFrom": "2026-04-18T15:40:16.067571",
+    "availableTo": "2026-04-26T15:40:16.067571",
+    "seatsAvailable": 10,
+    "rating": 3.6,
+    "totalReviews": 45,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG021",
+    "packageTitle": "Goa Beach Escape",
+    "destination": "Bangkok",
+    "country": "India",
+    "city": "Bangkok",
+    "duration": "6N/5D",
+    "category": "Adventure",
+    "pricePerPerson": 75416,
+    "originalPrice": 84857,
+    "discount": 0,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-04-25",
+    "availableFrom": "2026-04-21T15:40:16.067571",
+    "availableTo": "2026-05-03T15:40:16.067571",
+    "seatsAvailable": 14,
+    "rating": 4.9,
+    "totalReviews": 35,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG022",
+    "packageTitle": "Kashmir Paradise",
+    "destination": "Dubai",
+    "country": "India",
+    "city": "Dubai",
+    "duration": "5N/5D",
+    "category": "Adventure",
+    "pricePerPerson": 55184,
+    "originalPrice": 58096,
+    "discount": 8,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-04-22",
+    "availableFrom": "2026-04-21T15:40:16.067571",
+    "availableTo": "2026-05-03T15:40:16.067571",
+    "seatsAvailable": 5,
+    "rating": 4.5,
+    "totalReviews": 49,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG023",
+    "packageTitle": "Dubai Luxury Trip",
+    "destination": "Manali",
+    "country": "India",
+    "city": "Manali",
+    "duration": "3N/7D",
+    "category": "Honeymoon",
+    "pricePerPerson": 22834,
+    "originalPrice": 31316,
+    "discount": 15,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-04-24",
+    "availableFrom": "2026-04-21T15:40:16.067571",
+    "availableTo": "2026-04-27T15:40:16.067571",
+    "seatsAvailable": 7,
+    "rating": 4.5,
+    "totalReviews": 50,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG024",
+    "packageTitle": "Goa Beach Escape",
+    "destination": "Manali",
+    "country": "India",
+    "city": "Manali",
+    "duration": "7N/6D",
+    "category": "Adventure",
+    "pricePerPerson": 12052,
+    "originalPrice": 18253,
+    "discount": 2,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "5 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-05-04",
+    "availableFrom": "2026-04-21T15:40:16.067571",
+    "availableTo": "2026-04-30T15:40:16.067571",
+    "seatsAvailable": 20,
+    "rating": 3.5,
+    "totalReviews": 46,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG025",
+    "packageTitle": "Thailand Tour",
+    "destination": "Bangkok",
+    "country": "India",
+    "city": "Bangkok",
+    "duration": "4N/6D",
+    "category": "Adventure",
+    "pricePerPerson": 33902,
+    "originalPrice": 36077,
+    "discount": 4,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-04-24",
+    "availableFrom": "2026-04-26T15:40:16.067571",
+    "availableTo": "2026-05-09T15:40:16.067571",
+    "seatsAvailable": 19,
+    "rating": 4.6,
+    "totalReviews": 48,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG026",
+    "packageTitle": "Manali Adventure",
+    "destination": "Srinagar",
+    "country": "India",
+    "city": "Srinagar",
+    "duration": "7N/7D",
+    "category": "Honeymoon",
+    "pricePerPerson": 30986,
+    "originalPrice": 39787,
+    "discount": 2,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+    ],
+    "date": "2026-04-25",
+    "availableFrom": "2026-04-19T15:40:16.067571",
+    "availableTo": "2026-04-24T15:40:16.067571",
+    "seatsAvailable": 9,
+    "rating": 4.7,
+    "totalReviews": 28,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG027",
+    "packageTitle": "Kashmir Paradise",
+    "destination": "Dubai",
+    "country": "Thailand",
+    "city": "Dubai",
+    "duration": "6N/5D",
+    "category": "Holiday",
+    "pricePerPerson": 44563,
+    "originalPrice": 47077,
+    "discount": 20,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-04-30",
+    "availableFrom": "2026-04-19T15:40:16.067571",
+    "availableTo": "2026-05-01T15:40:16.067571",
+    "seatsAvailable": 7,
+    "rating": 4.7,
+    "totalReviews": 7,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG028",
+    "packageTitle": "Goa Beach Escape",
+    "destination": "Srinagar",
+    "country": "India",
+    "city": "Srinagar",
+    "duration": "7N/5D",
+    "category": "Holiday",
+    "pricePerPerson": 24618,
+    "originalPrice": 31579,
+    "discount": 25,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Flight + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-04-20",
+    "availableFrom": "2026-04-21T15:40:16.067571",
+    "availableTo": "2026-04-26T15:40:16.067571",
+    "seatsAvailable": 15,
+    "rating": 3.8,
+    "totalReviews": 22,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG029",
+    "packageTitle": "Goa Beach Escape",
+    "destination": "Dubai",
+    "country": "Thailand",
+    "city": "Dubai",
+    "duration": "7N/5D",
+    "category": "Honeymoon",
+    "pricePerPerson": 11180,
+    "originalPrice": 18805,
+    "discount": 21,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+    ],
+    "date": "2026-04-30",
+    "availableFrom": "2026-04-18T15:40:16.067571",
+    "availableTo": "2026-04-28T15:40:16.067571",
+    "seatsAvailable": 14,
+    "rating": 3.4,
+    "totalReviews": 28,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG030",
+    "packageTitle": "Manali Adventure",
+    "destination": "Srinagar",
+    "country": "India",
+    "city": "Srinagar",
+    "duration": "5N/7D",
+    "category": "Holiday",
+    "pricePerPerson": 14534,
+    "originalPrice": 22908,
+    "discount": 12,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-04-20",
+    "availableFrom": "2026-04-27T15:40:16.067571",
+    "availableTo": "2026-05-06T15:40:16.067571",
+    "seatsAvailable": 14,
+    "rating": 4.4,
+    "totalReviews": 10,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG031",
+    "packageTitle": "Thailand Tour",
+    "destination": "Srinagar",
+    "country": "India",
+    "city": "Srinagar",
+    "duration": "7N/4D",
+    "category": "Holiday",
+    "pricePerPerson": 24664,
+    "originalPrice": 28332,
+    "discount": 12,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-04-29",
+    "availableFrom": "2026-04-21T15:40:16.067571",
+    "availableTo": "2026-04-30T15:40:16.067571",
+    "seatsAvailable": 17,
+    "rating": 3.4,
+    "totalReviews": 38,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG032",
+    "packageTitle": "Thailand Tour",
+    "destination": "Manali",
+    "country": "India",
+    "city": "Manali",
+    "duration": "7N/8D",
+    "category": "Honeymoon",
+    "pricePerPerson": 13602,
+    "originalPrice": 18936,
+    "discount": 20,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+    ],
+    "date": "2026-04-30",
+    "availableFrom": "2026-04-18T15:40:16.067571",
+    "availableTo": "2026-04-24T15:40:16.067571",
+    "seatsAvailable": 8,
+    "rating": 4.1,
+    "totalReviews": 20,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG033",
+    "packageTitle": "Kerala Backwaters",
+    "destination": "Dubai",
+    "country": "UAE",
+    "city": "Dubai",
+    "duration": "4N/8D",
+    "category": "Adventure",
+    "pricePerPerson": 52833,
+    "originalPrice": 57905,
+    "discount": 21,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Flight + Cab",
+    "hotelType": "5 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+    ],
+    "date": "2026-04-26",
+    "availableFrom": "2026-04-18T15:40:16.067571",
+    "availableTo": "2026-04-23T15:40:16.067571",
+    "seatsAvailable": 20,
+    "rating": 3.8,
+    "totalReviews": 3,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG034",
+    "packageTitle": "Kashmir Paradise",
+    "destination": "Goa",
+    "country": "India",
+    "city": "Goa",
+    "duration": "5N/7D",
+    "category": "Honeymoon",
+    "pricePerPerson": 77977,
+    "originalPrice": 85110,
+    "discount": 16,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Flight + Cab",
+    "hotelType": "5 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-04-28",
+    "availableFrom": "2026-04-27T15:40:16.067571",
+    "availableTo": "2026-05-04T15:40:16.067571",
+    "seatsAvailable": 18,
+    "rating": 5.0,
+    "totalReviews": 10,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG035",
+    "packageTitle": "Goa Beach Escape",
+    "destination": "Dubai",
+    "country": "Thailand",
+    "city": "Dubai",
+    "duration": "6N/6D",
+    "category": "Adventure",
+    "pricePerPerson": 56071,
+    "originalPrice": 62270,
+    "discount": 16,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-04-19",
+    "availableFrom": "2026-04-25T15:40:16.067571",
+    "availableTo": "2026-05-08T15:40:16.067571",
+    "seatsAvailable": 16,
+    "rating": 3.4,
+    "totalReviews": 23,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG036",
+    "packageTitle": "Thailand Tour",
+    "destination": "Manali",
+    "country": "India",
+    "city": "Manali",
+    "duration": "7N/5D",
+    "category": "Honeymoon",
+    "pricePerPerson": 34816,
+    "originalPrice": 39498,
+    "discount": 5,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+    ],
+    "date": "2026-04-22",
+    "availableFrom": "2026-04-25T15:40:16.067571",
+    "availableTo": "2026-05-07T15:40:16.067571",
+    "seatsAvailable": 17,
+    "rating": 4.0,
+    "totalReviews": 44,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG037",
+    "packageTitle": "Thailand Tour",
+    "destination": "Goa",
+    "country": "India",
+    "city": "Goa",
+    "duration": "5N/5D",
+    "category": "Holiday",
+    "pricePerPerson": 72616,
+    "originalPrice": 80655,
+    "discount": 24,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "5 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+    ],
+    "date": "2026-04-19",
+    "availableFrom": "2026-04-27T15:40:16.067571",
+    "availableTo": "2026-05-07T15:40:16.067571",
+    "seatsAvailable": 15,
+    "rating": 4.8,
+    "totalReviews": 30,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG038",
+    "packageTitle": "Thailand Tour",
+    "destination": "Srinagar",
+    "country": "India",
+    "city": "Srinagar",
+    "duration": "3N/7D",
+    "category": "Holiday",
+    "pricePerPerson": 42476,
+    "originalPrice": 49795,
+    "discount": 17,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Flight + Cab",
+    "hotelType": "5 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+    ],
+    "date": "2026-05-04",
+    "availableFrom": "2026-04-21T15:40:16.067571",
+    "availableTo": "2026-04-29T15:40:16.067571",
+    "seatsAvailable": 7,
+    "rating": 4.3,
+    "totalReviews": 38,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG039",
+    "packageTitle": "Kerala Backwaters",
+    "destination": "Srinagar",
+    "country": "India",
+    "city": "Srinagar",
+    "duration": "7N/6D",
+    "category": "Adventure",
+    "pricePerPerson": 25803,
+    "originalPrice": 33427,
+    "discount": 2,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Flight + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+    ],
+    "date": "2026-04-19",
+    "availableFrom": "2026-04-22T15:40:16.067571",
+    "availableTo": "2026-05-05T15:40:16.067571",
+    "seatsAvailable": 17,
+    "rating": 3.2,
+    "totalReviews": 48,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG040",
+    "packageTitle": "Manali Adventure",
+    "destination": "Alleppey",
+    "country": "India",
+    "city": "Alleppey",
+    "duration": "7N/5D",
+    "category": "Adventure",
+    "pricePerPerson": 74854,
+    "originalPrice": 77515,
+    "discount": 5,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Flight + Cab",
+    "hotelType": "5 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+    ],
+    "date": "2026-04-30",
+    "availableFrom": "2026-04-27T15:40:16.067571",
+    "availableTo": "2026-05-02T15:40:16.067571",
+    "seatsAvailable": 8,
+    "rating": 3.5,
+    "totalReviews": 46,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG041",
+    "packageTitle": "Kerala Backwaters",
+    "destination": "Srinagar",
+    "country": "India",
+    "city": "Srinagar",
+    "duration": "3N/8D",
+    "category": "Holiday",
+    "pricePerPerson": 15905,
+    "originalPrice": 18803,
+    "discount": 2,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+    ],
+    "date": "2026-05-03",
+    "availableFrom": "2026-04-27T15:40:16.067571",
+    "availableTo": "2026-05-11T15:40:16.067571",
+    "seatsAvailable": 16,
+    "rating": 4.4,
+    "totalReviews": 9,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG042",
+    "packageTitle": "Thailand Tour",
+    "destination": "Goa",
+    "country": "India",
+    "city": "Goa",
+    "duration": "5N/8D",
+    "category": "Honeymoon",
+    "pricePerPerson": 44679,
+    "originalPrice": 46694,
+    "discount": 12,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "5 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+    ],
+    "date": "2026-05-04",
+    "availableFrom": "2026-04-18T15:40:16.067571",
+    "availableTo": "2026-04-25T15:40:16.067571",
+    "seatsAvailable": 13,
+    "rating": 5.0,
+    "totalReviews": 27,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG043",
+    "packageTitle": "Goa Beach Escape",
+    "destination": "Goa",
+    "country": "India",
+    "city": "Goa",
+    "duration": "6N/5D",
+    "category": "Honeymoon",
+    "pricePerPerson": 71146,
+    "originalPrice": 78269,
+    "discount": 12,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-04-28",
+    "availableFrom": "2026-04-19T15:40:16.067571",
+    "availableTo": "2026-04-25T15:40:16.067571",
+    "seatsAvailable": 13,
+    "rating": 3.2,
+    "totalReviews": 9,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG044",
+    "packageTitle": "Goa Beach Escape",
+    "destination": "Bangkok",
+    "country": "UAE",
+    "city": "Bangkok",
+    "duration": "7N/5D",
+    "category": "Holiday",
+    "pricePerPerson": 78847,
+    "originalPrice": 88170,
+    "discount": 6,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+    ],
+    "date": "2026-04-24",
+    "availableFrom": "2026-04-21T15:40:16.067571",
+    "availableTo": "2026-05-02T15:40:16.067571",
+    "seatsAvailable": 20,
+    "rating": 4.8,
+    "totalReviews": 38,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG045",
+    "packageTitle": "Manali Adventure",
+    "destination": "Bangkok",
+    "country": "India",
+    "city": "Bangkok",
+    "duration": "6N/5D",
+    "category": "Adventure",
+    "pricePerPerson": 66752,
+    "originalPrice": 74706,
+    "discount": 6,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+    ],
+    "date": "2026-04-25",
+    "availableFrom": "2026-04-23T15:40:16.067571",
+    "availableTo": "2026-05-02T15:40:16.067571",
+    "seatsAvailable": 15,
+    "rating": 3.4,
+    "totalReviews": 28,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG046",
+    "packageTitle": "Kerala Backwaters",
+    "destination": "Manali",
+    "country": "India",
+    "city": "Manali",
+    "duration": "6N/7D",
+    "category": "Adventure",
+    "pricePerPerson": 79966,
+    "originalPrice": 85824,
+    "discount": 7,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-04-28",
+    "availableFrom": "2026-04-21T15:40:16.067571",
+    "availableTo": "2026-04-30T15:40:16.067571",
+    "seatsAvailable": 9,
+    "rating": 4.1,
+    "totalReviews": 21,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG047",
+    "packageTitle": "Kashmir Paradise",
+    "destination": "Goa",
+    "country": "India",
+    "city": "Goa",
+    "duration": "4N/6D",
+    "category": "Adventure",
+    "pricePerPerson": 38132,
+    "originalPrice": 40193,
+    "discount": 12,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Flight + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+    ],
+    "date": "2026-04-19",
+    "availableFrom": "2026-04-24T15:40:16.067571",
+    "availableTo": "2026-05-02T15:40:16.067571",
+    "seatsAvailable": 9,
+    "rating": 3.9,
+    "totalReviews": 32,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG048",
+    "packageTitle": "Manali Adventure",
+    "destination": "Dubai",
+    "country": "UAE",
+    "city": "Dubai",
+    "duration": "7N/5D",
+    "category": "Adventure",
+    "pricePerPerson": 36171,
+    "originalPrice": 39537,
+    "discount": 10,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+    ],
+    "date": "2026-04-22",
+    "availableFrom": "2026-04-24T15:40:16.067571",
+    "availableTo": "2026-05-09T15:40:16.067571",
+    "seatsAvailable": 11,
+    "rating": 4.4,
+    "totalReviews": 17,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG049",
+    "packageTitle": "Kerala Backwaters",
+    "destination": "Bangkok",
+    "country": "Thailand",
+    "city": "Bangkok",
+    "duration": "4N/8D",
+    "category": "Adventure",
+    "pricePerPerson": 53468,
+    "originalPrice": 57720,
+    "discount": 11,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Bus + Cab",
+    "hotelType": "3 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+    ],
+    "date": "2026-04-28",
+    "availableFrom": "2026-04-25T15:40:16.067571",
+    "availableTo": "2026-05-08T15:40:16.067571",
+    "seatsAvailable": 14,
+    "rating": 4.2,
+    "totalReviews": 14,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  },
+  {
+    "packageId": "PKG050",
+    "packageTitle": "Manali Adventure",
+    "destination": "Manali",
+    "country": "India",
+    "city": "Manali",
+    "duration": "5N/5D",
+    "category": "Adventure",
+    "pricePerPerson": 34087,
+    "originalPrice": 36383,
+    "discount": 6,
+    "currency": "INR",
+    "startLocation": "Ahmedabad",
+    "transportType": "Train + Cab",
+    "hotelType": "4 Star",
+    "mealsIncluded": "Breakfast & Dinner",
+    "highlights": [
+      "Sightseeing",
+      "Local Tours",
+      "Comfort Stay"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival",
+        "description": "Arrival and hotel check-in",
+        "activities": [
+          "Pickup",
+          "Hotel Check-in"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Exploration",
+        "description": "City sightseeing",
+        "activities": [
+          "Tour",
+          "Shopping"
+        ]
+      }
+    ],
+    "included": [
+      "Hotel",
+      "Transport",
+      "Meals"
+    ],
+    "excluded": [
+      "Flights",
+      "Personal Expenses"
+    ],
+    "thumbnailImage": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+    "galleryImages": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+      "https://images.unsplash.com/photo-1549887534-4b9bb8e9e4a8"
+    ],
+    "date": "2026-04-19",
+    "availableFrom": "2026-04-25T15:40:16.067571",
+    "availableTo": "2026-05-05T15:40:16.067571",
+    "seatsAvailable": 6,
+    "rating": 3.4,
+    "totalReviews": 1,
+    "reviews": [],
+    "bookings": [],
+    "status": "Active"
+  }
+]

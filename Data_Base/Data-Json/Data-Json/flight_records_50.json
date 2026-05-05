@@ -1,0 +1,2052 @@
+[
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI438",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Bangalore",
+    "to": "Ahmedabad",
+    "departureCity": "Bangalore",
+    "arrivalCity": "Ahmedabad",
+    "date": "2026-05-07",
+    "departureTime": "08:45",
+    "arrivalTime": "09:45",
+    "duration": "1h",
+    "stops": "1 Stop",
+    "basePrice": 7029,
+    "totalFare": 8586,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 74,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 7029,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 10029,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI157",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Delhi",
+    "to": "Bangalore",
+    "departureCity": "Delhi",
+    "arrivalCity": "Bangalore",
+    "date": "2026-04-23",
+    "departureTime": "20:30",
+    "arrivalTime": "00:30",
+    "duration": "4h",
+    "stops": "1 Stop",
+    "basePrice": 3078,
+    "totalFare": 3817,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 112,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 3078,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 6078,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Vistara",
+    "airlineName": "Vistara",
+    "flightNumber": "VI495",
+    "flightType": "Domestic",
+    "logo": "vistara.png",
+    "from": "Delhi",
+    "to": "Kolkata",
+    "departureCity": "Delhi",
+    "arrivalCity": "Kolkata",
+    "date": "2026-04-24",
+    "departureTime": "17:00",
+    "arrivalTime": "19:00",
+    "duration": "2h",
+    "stops": "1 Stop",
+    "basePrice": 4175,
+    "totalFare": 5744,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 54,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 4175,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 7175,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Akasa Air",
+    "airlineName": "Akasa Air",
+    "flightNumber": "AK710",
+    "flightType": "Domestic",
+    "logo": "akasa.png",
+    "from": "Ahmedabad",
+    "to": "Delhi",
+    "departureCity": "Ahmedabad",
+    "arrivalCity": "Delhi",
+    "date": "2026-04-18",
+    "departureTime": "23:00",
+    "arrivalTime": "02:00",
+    "duration": "3h",
+    "stops": "1 Stop",
+    "basePrice": 6135,
+    "totalFare": 7375,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 55,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 6135,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 9135,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI313",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Pune",
+    "to": "Delhi",
+    "departureCity": "Pune",
+    "arrivalCity": "Delhi",
+    "date": "2026-04-18",
+    "departureTime": "04:30",
+    "arrivalTime": "05:30",
+    "duration": "1h",
+    "stops": "1 Stop",
+    "basePrice": 7122,
+    "totalFare": 9045,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 61,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 7122,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 10122,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI228",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Mumbai",
+    "to": "Bangalore",
+    "departureCity": "Mumbai",
+    "arrivalCity": "Bangalore",
+    "date": "2026-04-22",
+    "departureTime": "12:00",
+    "arrivalTime": "16:00",
+    "duration": "4h",
+    "stops": "Non Stop",
+    "basePrice": 7846,
+    "totalFare": 9688,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 82,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 7846,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 10846,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI645",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Bangalore",
+    "to": "Chennai",
+    "departureCity": "Bangalore",
+    "arrivalCity": "Chennai",
+    "date": "2026-04-21",
+    "departureTime": "13:00",
+    "arrivalTime": "14:00",
+    "duration": "1h",
+    "stops": "1 Stop",
+    "basePrice": 6188,
+    "totalFare": 7775,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 60,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 6188,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 9188,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Akasa Air",
+    "airlineName": "Akasa Air",
+    "flightNumber": "AK190",
+    "flightType": "Domestic",
+    "logo": "akasa.png",
+    "from": "Hyderabad",
+    "to": "Ahmedabad",
+    "departureCity": "Hyderabad",
+    "arrivalCity": "Ahmedabad",
+    "date": "2026-04-19",
+    "departureTime": "22:30",
+    "arrivalTime": "01:30",
+    "duration": "3h",
+    "stops": "1 Stop",
+    "basePrice": 11740,
+    "totalFare": 13446,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 55,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 11740,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 14740,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN438",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Chennai",
+    "to": "Pune",
+    "departureCity": "Chennai",
+    "arrivalCity": "Pune",
+    "date": "2026-05-06",
+    "departureTime": "08:30",
+    "arrivalTime": "09:30",
+    "duration": "1h",
+    "stops": "Non Stop",
+    "basePrice": 5571,
+    "totalFare": 7346,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 89,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 5571,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 8571,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "SpiceJet",
+    "airlineName": "SpiceJet",
+    "flightNumber": "SP929",
+    "flightType": "Domestic",
+    "logo": "spicejet.png",
+    "from": "Mumbai",
+    "to": "Kolkata",
+    "departureCity": "Mumbai",
+    "arrivalCity": "Kolkata",
+    "date": "2026-04-19",
+    "departureTime": "09:00",
+    "arrivalTime": "13:00",
+    "duration": "4h",
+    "stops": "Non Stop",
+    "basePrice": 4078,
+    "totalFare": 4809,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 36,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 4078,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 7078,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN747",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Kolkata",
+    "to": "Pune",
+    "departureCity": "Kolkata",
+    "arrivalCity": "Pune",
+    "date": "2026-04-26",
+    "departureTime": "08:15",
+    "arrivalTime": "12:15",
+    "duration": "4h",
+    "stops": "Non Stop",
+    "basePrice": 6966,
+    "totalFare": 7680,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 98,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 6966,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 9966,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Akasa Air",
+    "airlineName": "Akasa Air",
+    "flightNumber": "AK188",
+    "flightType": "Domestic",
+    "logo": "akasa.png",
+    "from": "Pune",
+    "to": "Delhi",
+    "departureCity": "Pune",
+    "arrivalCity": "Delhi",
+    "date": "2026-04-21",
+    "departureTime": "23:15",
+    "arrivalTime": "01:15",
+    "duration": "2h",
+    "stops": "1 Stop",
+    "basePrice": 6659,
+    "totalFare": 8474,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 20,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 6659,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 9659,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI159",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Mumbai",
+    "to": "Delhi",
+    "departureCity": "Mumbai",
+    "arrivalCity": "Delhi",
+    "date": "2026-04-18",
+    "departureTime": "16:00",
+    "arrivalTime": "21:00",
+    "duration": "5h",
+    "stops": "1 Stop",
+    "basePrice": 9069,
+    "totalFare": 10734,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 40,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 9069,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 12069,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Vistara",
+    "airlineName": "Vistara",
+    "flightNumber": "VI685",
+    "flightType": "Domestic",
+    "logo": "vistara.png",
+    "from": "Mumbai",
+    "to": "Bangalore",
+    "departureCity": "Mumbai",
+    "arrivalCity": "Bangalore",
+    "date": "2026-05-02",
+    "departureTime": "00:15",
+    "arrivalTime": "04:15",
+    "duration": "4h",
+    "stops": "1 Stop",
+    "basePrice": 9075,
+    "totalFare": 10037,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 32,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 9075,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 12075,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "SpiceJet",
+    "airlineName": "SpiceJet",
+    "flightNumber": "SP897",
+    "flightType": "Domestic",
+    "logo": "spicejet.png",
+    "from": "Hyderabad",
+    "to": "Delhi",
+    "departureCity": "Hyderabad",
+    "arrivalCity": "Delhi",
+    "date": "2026-04-25",
+    "departureTime": "22:45",
+    "arrivalTime": "03:45",
+    "duration": "5h",
+    "stops": "Non Stop",
+    "basePrice": 10060,
+    "totalFare": 11984,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 77,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 10060,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 13060,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI172",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Hyderabad",
+    "to": "Ahmedabad",
+    "departureCity": "Hyderabad",
+    "arrivalCity": "Ahmedabad",
+    "date": "2026-04-22",
+    "departureTime": "10:00",
+    "arrivalTime": "12:00",
+    "duration": "2h",
+    "stops": "Non Stop",
+    "basePrice": 6634,
+    "totalFare": 7370,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 79,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 6634,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 9634,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI364",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Ahmedabad",
+    "to": "Chennai",
+    "departureCity": "Ahmedabad",
+    "arrivalCity": "Chennai",
+    "date": "2026-04-23",
+    "departureTime": "11:30",
+    "arrivalTime": "14:30",
+    "duration": "3h",
+    "stops": "1 Stop",
+    "basePrice": 8136,
+    "totalFare": 10088,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 74,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 8136,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 11136,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN864",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Ahmedabad",
+    "to": "Hyderabad",
+    "departureCity": "Ahmedabad",
+    "arrivalCity": "Hyderabad",
+    "date": "2026-05-01",
+    "departureTime": "06:15",
+    "arrivalTime": "08:15",
+    "duration": "2h",
+    "stops": "Non Stop",
+    "basePrice": 4915,
+    "totalFare": 5738,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 74,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 4915,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 7915,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "SpiceJet",
+    "airlineName": "SpiceJet",
+    "flightNumber": "SP346",
+    "flightType": "Domestic",
+    "logo": "spicejet.png",
+    "from": "Kolkata",
+    "to": "Mumbai",
+    "departureCity": "Kolkata",
+    "arrivalCity": "Mumbai",
+    "date": "2026-04-22",
+    "departureTime": "21:45",
+    "arrivalTime": "02:45",
+    "duration": "5h",
+    "stops": "Non Stop",
+    "basePrice": 11876,
+    "totalFare": 13493,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 69,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 11876,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 14876,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN758",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Ahmedabad",
+    "to": "Mumbai",
+    "departureCity": "Ahmedabad",
+    "arrivalCity": "Mumbai",
+    "date": "2026-04-29",
+    "departureTime": "19:15",
+    "arrivalTime": "21:15",
+    "duration": "2h",
+    "stops": "1 Stop",
+    "basePrice": 5817,
+    "totalFare": 6546,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 91,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 5817,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 8817,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI141",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Pune",
+    "to": "Hyderabad",
+    "departureCity": "Pune",
+    "arrivalCity": "Hyderabad",
+    "date": "2026-05-02",
+    "departureTime": "01:15",
+    "arrivalTime": "06:15",
+    "duration": "5h",
+    "stops": "Non Stop",
+    "basePrice": 8581,
+    "totalFare": 9543,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 44,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 8581,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 11581,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN149",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Delhi",
+    "to": "Chennai",
+    "departureCity": "Delhi",
+    "arrivalCity": "Chennai",
+    "date": "2026-04-27",
+    "departureTime": "01:30",
+    "arrivalTime": "04:30",
+    "duration": "3h",
+    "stops": "1 Stop",
+    "basePrice": 8045,
+    "totalFare": 9887,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 64,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 8045,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 11045,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI176",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Chennai",
+    "to": "Kolkata",
+    "departureCity": "Chennai",
+    "arrivalCity": "Kolkata",
+    "date": "2026-05-02",
+    "departureTime": "17:00",
+    "arrivalTime": "20:00",
+    "duration": "3h",
+    "stops": "Non Stop",
+    "basePrice": 3039,
+    "totalFare": 4832,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 42,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 3039,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 6039,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN889",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Hyderabad",
+    "to": "Delhi",
+    "departureCity": "Hyderabad",
+    "arrivalCity": "Delhi",
+    "date": "2026-05-07",
+    "departureTime": "16:00",
+    "arrivalTime": "20:00",
+    "duration": "4h",
+    "stops": "1 Stop",
+    "basePrice": 4766,
+    "totalFare": 6625,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 72,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 4766,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 7766,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI166",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Pune",
+    "to": "Chennai",
+    "departureCity": "Pune",
+    "arrivalCity": "Chennai",
+    "date": "2026-05-06",
+    "departureTime": "07:30",
+    "arrivalTime": "11:30",
+    "duration": "4h",
+    "stops": "Non Stop",
+    "basePrice": 4342,
+    "totalFare": 5682,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 95,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 4342,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 7342,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN642",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Pune",
+    "to": "Delhi",
+    "departureCity": "Pune",
+    "arrivalCity": "Delhi",
+    "date": "2026-04-18",
+    "departureTime": "18:15",
+    "arrivalTime": "22:15",
+    "duration": "4h",
+    "stops": "1 Stop",
+    "basePrice": 9774,
+    "totalFare": 11264,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 103,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 9774,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 12774,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI768",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Mumbai",
+    "to": "Pune",
+    "departureCity": "Mumbai",
+    "arrivalCity": "Pune",
+    "date": "2026-05-06",
+    "departureTime": "13:30",
+    "arrivalTime": "14:30",
+    "duration": "1h",
+    "stops": "Non Stop",
+    "basePrice": 10138,
+    "totalFare": 11510,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 27,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 10138,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 13138,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Akasa Air",
+    "airlineName": "Akasa Air",
+    "flightNumber": "AK315",
+    "flightType": "Domestic",
+    "logo": "akasa.png",
+    "from": "Mumbai",
+    "to": "Hyderabad",
+    "departureCity": "Mumbai",
+    "arrivalCity": "Hyderabad",
+    "date": "2026-04-18",
+    "departureTime": "03:00",
+    "arrivalTime": "05:00",
+    "duration": "2h",
+    "stops": "1 Stop",
+    "basePrice": 4583,
+    "totalFare": 6088,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 111,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 4583,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 7583,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "SpiceJet",
+    "airlineName": "SpiceJet",
+    "flightNumber": "SP803",
+    "flightType": "Domestic",
+    "logo": "spicejet.png",
+    "from": "Delhi",
+    "to": "Ahmedabad",
+    "departureCity": "Delhi",
+    "arrivalCity": "Ahmedabad",
+    "date": "2026-04-29",
+    "departureTime": "13:30",
+    "arrivalTime": "14:30",
+    "duration": "1h",
+    "stops": "1 Stop",
+    "basePrice": 4991,
+    "totalFare": 5851,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 27,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 4991,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 7991,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN361",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Pune",
+    "to": "Hyderabad",
+    "departureCity": "Pune",
+    "arrivalCity": "Hyderabad",
+    "date": "2026-04-28",
+    "departureTime": "16:45",
+    "arrivalTime": "20:45",
+    "duration": "4h",
+    "stops": "1 Stop",
+    "basePrice": 10209,
+    "totalFare": 11418,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 90,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 10209,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 13209,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Vistara",
+    "airlineName": "Vistara",
+    "flightNumber": "VI829",
+    "flightType": "Domestic",
+    "logo": "vistara.png",
+    "from": "Kolkata",
+    "to": "Pune",
+    "departureCity": "Kolkata",
+    "arrivalCity": "Pune",
+    "date": "2026-05-07",
+    "departureTime": "13:45",
+    "arrivalTime": "14:45",
+    "duration": "1h",
+    "stops": "Non Stop",
+    "basePrice": 3384,
+    "totalFare": 5071,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 60,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 3384,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 6384,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Akasa Air",
+    "airlineName": "Akasa Air",
+    "flightNumber": "AK563",
+    "flightType": "Domestic",
+    "logo": "akasa.png",
+    "from": "Bangalore",
+    "to": "Kolkata",
+    "departureCity": "Bangalore",
+    "arrivalCity": "Kolkata",
+    "date": "2026-04-26",
+    "departureTime": "06:15",
+    "arrivalTime": "08:15",
+    "duration": "2h",
+    "stops": "1 Stop",
+    "basePrice": 4475,
+    "totalFare": 6005,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 28,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 4475,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 7475,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Vistara",
+    "airlineName": "Vistara",
+    "flightNumber": "VI944",
+    "flightType": "Domestic",
+    "logo": "vistara.png",
+    "from": "Ahmedabad",
+    "to": "Mumbai",
+    "departureCity": "Ahmedabad",
+    "arrivalCity": "Mumbai",
+    "date": "2026-05-07",
+    "departureTime": "18:30",
+    "arrivalTime": "20:30",
+    "duration": "2h",
+    "stops": "1 Stop",
+    "basePrice": 4740,
+    "totalFare": 5631,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 104,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 4740,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 7740,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN225",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Ahmedabad",
+    "to": "Mumbai",
+    "departureCity": "Ahmedabad",
+    "arrivalCity": "Mumbai",
+    "date": "2026-04-28",
+    "departureTime": "11:30",
+    "arrivalTime": "15:30",
+    "duration": "4h",
+    "stops": "1 Stop",
+    "basePrice": 9846,
+    "totalFare": 11381,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 111,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 9846,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 12846,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "SpiceJet",
+    "airlineName": "SpiceJet",
+    "flightNumber": "SP768",
+    "flightType": "Domestic",
+    "logo": "spicejet.png",
+    "from": "Hyderabad",
+    "to": "Delhi",
+    "departureCity": "Hyderabad",
+    "arrivalCity": "Delhi",
+    "date": "2026-04-28",
+    "departureTime": "19:45",
+    "arrivalTime": "21:45",
+    "duration": "2h",
+    "stops": "Non Stop",
+    "basePrice": 8830,
+    "totalFare": 10793,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 65,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 8830,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 11830,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN658",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Mumbai",
+    "to": "Chennai",
+    "departureCity": "Mumbai",
+    "arrivalCity": "Chennai",
+    "date": "2026-04-28",
+    "departureTime": "11:15",
+    "arrivalTime": "12:15",
+    "duration": "1h",
+    "stops": "Non Stop",
+    "basePrice": 9982,
+    "totalFare": 11327,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 119,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 9982,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 12982,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN608",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Delhi",
+    "to": "Pune",
+    "departureCity": "Delhi",
+    "arrivalCity": "Pune",
+    "date": "2026-04-18",
+    "departureTime": "07:15",
+    "arrivalTime": "12:15",
+    "duration": "5h",
+    "stops": "Non Stop",
+    "basePrice": 8874,
+    "totalFare": 9402,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 81,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 8874,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 11874,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN976",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Delhi",
+    "to": "Ahmedabad",
+    "departureCity": "Delhi",
+    "arrivalCity": "Ahmedabad",
+    "date": "2026-04-20",
+    "departureTime": "11:30",
+    "arrivalTime": "13:30",
+    "duration": "2h",
+    "stops": "Non Stop",
+    "basePrice": 3630,
+    "totalFare": 5017,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 54,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 3630,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 6630,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN843",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Mumbai",
+    "to": "Bangalore",
+    "departureCity": "Mumbai",
+    "arrivalCity": "Bangalore",
+    "date": "2026-05-01",
+    "departureTime": "00:45",
+    "arrivalTime": "02:45",
+    "duration": "2h",
+    "stops": "1 Stop",
+    "basePrice": 11291,
+    "totalFare": 12801,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 111,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 11291,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 14291,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Vistara",
+    "airlineName": "Vistara",
+    "flightNumber": "VI171",
+    "flightType": "Domestic",
+    "logo": "vistara.png",
+    "from": "Hyderabad",
+    "to": "Ahmedabad",
+    "departureCity": "Hyderabad",
+    "arrivalCity": "Ahmedabad",
+    "date": "2026-04-20",
+    "departureTime": "23:45",
+    "arrivalTime": "00:45",
+    "duration": "1h",
+    "stops": "Non Stop",
+    "basePrice": 5510,
+    "totalFare": 7474,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 67,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 5510,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 8510,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Vistara",
+    "airlineName": "Vistara",
+    "flightNumber": "VI728",
+    "flightType": "Domestic",
+    "logo": "vistara.png",
+    "from": "Hyderabad",
+    "to": "Mumbai",
+    "departureCity": "Hyderabad",
+    "arrivalCity": "Mumbai",
+    "date": "2026-04-28",
+    "departureTime": "10:45",
+    "arrivalTime": "15:45",
+    "duration": "5h",
+    "stops": "Non Stop",
+    "basePrice": 8152,
+    "totalFare": 9317,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 29,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 8152,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 11152,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "SpiceJet",
+    "airlineName": "SpiceJet",
+    "flightNumber": "SP167",
+    "flightType": "Domestic",
+    "logo": "spicejet.png",
+    "from": "Delhi",
+    "to": "Pune",
+    "departureCity": "Delhi",
+    "arrivalCity": "Pune",
+    "date": "2026-04-30",
+    "departureTime": "02:30",
+    "arrivalTime": "06:30",
+    "duration": "4h",
+    "stops": "Non Stop",
+    "basePrice": 6678,
+    "totalFare": 7601,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 26,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 6678,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 9678,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI883",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Kolkata",
+    "to": "Chennai",
+    "departureCity": "Kolkata",
+    "arrivalCity": "Chennai",
+    "date": "2026-04-27",
+    "departureTime": "18:00",
+    "arrivalTime": "20:00",
+    "duration": "2h",
+    "stops": "1 Stop",
+    "basePrice": 11223,
+    "totalFare": 12050,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 20,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 11223,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 14223,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "SpiceJet",
+    "airlineName": "SpiceJet",
+    "flightNumber": "SP540",
+    "flightType": "Domestic",
+    "logo": "spicejet.png",
+    "from": "Kolkata",
+    "to": "Pune",
+    "departureCity": "Kolkata",
+    "arrivalCity": "Pune",
+    "date": "2026-05-01",
+    "departureTime": "18:30",
+    "arrivalTime": "22:30",
+    "duration": "4h",
+    "stops": "1 Stop",
+    "basePrice": 11836,
+    "totalFare": 13829,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 78,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 11836,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 14836,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI505",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Chennai",
+    "to": "Ahmedabad",
+    "departureCity": "Chennai",
+    "arrivalCity": "Ahmedabad",
+    "date": "2026-05-07",
+    "departureTime": "02:30",
+    "arrivalTime": "06:30",
+    "duration": "4h",
+    "stops": "1 Stop",
+    "basePrice": 10256,
+    "totalFare": 12201,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 84,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 10256,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 13256,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN472",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Pune",
+    "to": "Bangalore",
+    "departureCity": "Pune",
+    "arrivalCity": "Bangalore",
+    "date": "2026-04-18",
+    "departureTime": "10:30",
+    "arrivalTime": "12:30",
+    "duration": "2h",
+    "stops": "1 Stop",
+    "basePrice": 9827,
+    "totalFare": 11126,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 72,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 9827,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 12827,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "SpiceJet",
+    "airlineName": "SpiceJet",
+    "flightNumber": "SP833",
+    "flightType": "Domestic",
+    "logo": "spicejet.png",
+    "from": "Bangalore",
+    "to": "Ahmedabad",
+    "departureCity": "Bangalore",
+    "arrivalCity": "Ahmedabad",
+    "date": "2026-05-06",
+    "departureTime": "18:45",
+    "arrivalTime": "23:45",
+    "duration": "5h",
+    "stops": "Non Stop",
+    "basePrice": 6010,
+    "totalFare": 7806,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 69,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 6010,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 9010,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN755",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Delhi",
+    "to": "Chennai",
+    "departureCity": "Delhi",
+    "arrivalCity": "Chennai",
+    "date": "2026-05-02",
+    "departureTime": "01:15",
+    "arrivalTime": "04:15",
+    "duration": "3h",
+    "stops": "1 Stop",
+    "basePrice": 4263,
+    "totalFare": 5921,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 118,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 4263,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 7263,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "IndiGo",
+    "airlineName": "IndiGo",
+    "flightNumber": "IN112",
+    "flightType": "Domestic",
+    "logo": "indigo.png",
+    "from": "Bangalore",
+    "to": "Kolkata",
+    "departureCity": "Bangalore",
+    "arrivalCity": "Kolkata",
+    "date": "2026-05-07",
+    "departureTime": "17:30",
+    "arrivalTime": "22:30",
+    "duration": "5h",
+    "stops": "Non Stop",
+    "basePrice": 6860,
+    "totalFare": 8330,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 62,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 6860,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 9860,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  },
+  {
+    "airline": "Air India",
+    "airlineName": "Air India",
+    "flightNumber": "AI586",
+    "flightType": "Domestic",
+    "logo": "airindia.png",
+    "from": "Ahmedabad",
+    "to": "Kolkata",
+    "departureCity": "Ahmedabad",
+    "arrivalCity": "Kolkata",
+    "date": "2026-04-24",
+    "departureTime": "13:45",
+    "arrivalTime": "15:45",
+    "duration": "2h",
+    "stops": "Non Stop",
+    "basePrice": 4027,
+    "totalFare": 5935,
+    "currency": "INR",
+    "passportRequired": false,
+    "visaRequired": false,
+    "availableSeats": 106,
+    "fares": [
+      {
+        "type": "Economy",
+        "price": 4027,
+        "benefits": [
+          "Seat",
+          "Meal"
+        ]
+      },
+      {
+        "type": "Business",
+        "price": 7027,
+        "benefits": [
+          "Priority Boarding",
+          "Extra Baggage"
+        ]
+      }
+    ],
+    "occupiedSeats": []
+  }
+]

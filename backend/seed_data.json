@@ -1,0 +1,2950 @@
+{
+  "flights": [
+    {
+      "airline": "Indigo",
+      "airlineName": "IndiGo",
+      "flightNumber": "IN-1456",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1436491865332-7a61e109cc05?w=50",
+      "from": "London",
+      "to": "Bangalore",
+      "departureCity": "London",
+      "arrivalCity": "Bangalore",
+      "date": "2026-04-06",
+      "departureTime": "11:00",
+      "arrivalTime": "14:00",
+      "duration": "6h 10m",
+      "stops": "2+ Stops",
+      "basePrice": 38216,
+      "totalFare": 38894,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 58,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 38216,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 114648,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Indigo",
+      "airlineName": "IndiGo",
+      "flightNumber": "IN-1646",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1436491865332-7a61e109cc05?w=50",
+      "from": "Bangalore",
+      "to": "Dubai",
+      "departureCity": "Bangalore",
+      "arrivalCity": "Dubai",
+      "date": "2026-04-17",
+      "departureTime": "20:00",
+      "arrivalTime": "23:00",
+      "duration": "6h 29m",
+      "stops": "2+ Stops",
+      "basePrice": 44688,
+      "totalFare": 45321,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 40,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 44688,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 134064,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Emirates",
+      "airlineName": "Emirates",
+      "flightNumber": "EM-8768",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1569154941061-e231b4732ef1?w=50",
+      "from": "New York",
+      "to": "Singapore",
+      "departureCity": "New York",
+      "arrivalCity": "Singapore",
+      "date": "2026-04-07",
+      "departureTime": "03:00",
+      "arrivalTime": "15:00",
+      "duration": "10h 35m",
+      "stops": "1 Stop",
+      "basePrice": 50314,
+      "totalFare": 51957,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 119,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 50314,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 150942,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Indigo",
+      "airlineName": "IndiGo",
+      "flightNumber": "IN-3252",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1436491865332-7a61e109cc05?w=50",
+      "from": "Bangalore",
+      "to": "London",
+      "departureCity": "Bangalore",
+      "arrivalCity": "London",
+      "date": "2026-04-18",
+      "departureTime": "21:00",
+      "arrivalTime": "23:00",
+      "duration": "7h 11m",
+      "stops": "1 Stop",
+      "basePrice": 37461,
+      "totalFare": 38633,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 97,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 37461,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 112383,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "SpiceJet",
+      "airlineName": "SpiceJet",
+      "flightNumber": "SP-463",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1556388158-158ea5ccacbd?w=50",
+      "from": "Delhi",
+      "to": "New York",
+      "departureCity": "Delhi",
+      "arrivalCity": "New York",
+      "date": "2026-04-10",
+      "departureTime": "03:00",
+      "arrivalTime": "00:00",
+      "duration": "6h 23m",
+      "stops": "2+ Stops",
+      "basePrice": 33127,
+      "totalFare": 34590,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 93,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 33127,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 99381,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Indigo",
+      "airlineName": "IndiGo",
+      "flightNumber": "IN-8160",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1436491865332-7a61e109cc05?w=50",
+      "from": "London",
+      "to": "Delhi",
+      "departureCity": "London",
+      "arrivalCity": "Delhi",
+      "date": "2026-04-08",
+      "departureTime": "07:00",
+      "arrivalTime": "18:00",
+      "duration": "5h 8m",
+      "stops": "2+ Stops",
+      "basePrice": 57069,
+      "totalFare": 58238,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 32,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 57069,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 171207,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Air India",
+      "airlineName": "Air India",
+      "flightNumber": "AI-3469",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1517400508447-f8dd518b86db?w=50",
+      "from": "New York",
+      "to": "Singapore",
+      "departureCity": "New York",
+      "arrivalCity": "Singapore",
+      "date": "2026-04-10",
+      "departureTime": "12:00",
+      "arrivalTime": "12:00",
+      "duration": "12h 30m",
+      "stops": "1 Stop",
+      "basePrice": 52972,
+      "totalFare": 54144,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 59,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 52972,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 158916,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Air India",
+      "airlineName": "Air India",
+      "flightNumber": "AI-1951",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1517400508447-f8dd518b86db?w=50",
+      "from": "London",
+      "to": "Bangalore",
+      "departureCity": "London",
+      "arrivalCity": "Bangalore",
+      "date": "2026-04-09",
+      "departureTime": "14:00",
+      "arrivalTime": "08:00",
+      "duration": "12h 37m",
+      "stops": "1 Stop",
+      "basePrice": 53823,
+      "totalFare": 54747,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 124,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 53823,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 161469,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Indigo",
+      "airlineName": "IndiGo",
+      "flightNumber": "IN-229",
+      "flightType": "Domestic",
+      "logo": "https://images.unsplash.com/photo-1436491865332-7a61e109cc05?w=50",
+      "from": "Delhi",
+      "to": "Mumbai",
+      "departureCity": "Delhi",
+      "arrivalCity": "Mumbai",
+      "date": "2026-04-07",
+      "departureTime": "13:00",
+      "arrivalTime": "19:00",
+      "duration": "4h 38m",
+      "stops": "2+ Stops",
+      "basePrice": 5988,
+      "totalFare": 7529,
+      "currency": "INR",
+      "passportRequired": false,
+      "visaRequired": false,
+      "availableSeats": 63,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 5988,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 17964,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "SpiceJet",
+      "airlineName": "SpiceJet",
+      "flightNumber": "SP-386",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1556388158-158ea5ccacbd?w=50",
+      "from": "Singapore",
+      "to": "London",
+      "departureCity": "Singapore",
+      "arrivalCity": "London",
+      "date": "2026-04-08",
+      "departureTime": "13:00",
+      "arrivalTime": "07:00",
+      "duration": "7h 26m",
+      "stops": "2+ Stops",
+      "basePrice": 38444,
+      "totalFare": 39624,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 130,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 38444,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 115332,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Vistara",
+      "airlineName": "Vistara",
+      "flightNumber": "VI-4375",
+      "flightType": "Domestic",
+      "logo": "https://images.unsplash.com/photo-1540339832862-4745ea98d356?w=50",
+      "from": "Bangalore",
+      "to": "Delhi",
+      "departureCity": "Bangalore",
+      "arrivalCity": "Delhi",
+      "date": "2026-04-09",
+      "departureTime": "05:00",
+      "arrivalTime": "07:00",
+      "duration": "12h 11m",
+      "stops": "2+ Stops",
+      "basePrice": 5155,
+      "totalFare": 6213,
+      "currency": "INR",
+      "passportRequired": false,
+      "visaRequired": false,
+      "availableSeats": 32,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 5155,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 15465,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Indigo",
+      "airlineName": "IndiGo",
+      "flightNumber": "IN-3400",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1436491865332-7a61e109cc05?w=50",
+      "from": "New York",
+      "to": "London",
+      "departureCity": "New York",
+      "arrivalCity": "London",
+      "date": "2026-04-18",
+      "departureTime": "03:00",
+      "arrivalTime": "23:00",
+      "duration": "1h 29m",
+      "stops": "Non Stop",
+      "basePrice": 45892,
+      "totalFare": 47390,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 122,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 45892,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 137676,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Indigo",
+      "airlineName": "IndiGo",
+      "flightNumber": "IN-4790",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1436491865332-7a61e109cc05?w=50",
+      "from": "Singapore",
+      "to": "London",
+      "departureCity": "Singapore",
+      "arrivalCity": "London",
+      "date": "2026-04-17",
+      "departureTime": "04:00",
+      "arrivalTime": "07:00",
+      "duration": "2h 16m",
+      "stops": "2+ Stops",
+      "basePrice": 41335,
+      "totalFare": 41864,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 132,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 41335,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 124005,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Emirates",
+      "airlineName": "Emirates",
+      "flightNumber": "EM-5350",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1569154941061-e231b4732ef1?w=50",
+      "from": "Mumbai",
+      "to": "Dubai",
+      "departureCity": "Mumbai",
+      "arrivalCity": "Dubai",
+      "date": "2026-04-10",
+      "departureTime": "22:00",
+      "arrivalTime": "11:00",
+      "duration": "2h 2m",
+      "stops": "1 Stop",
+      "basePrice": 55726,
+      "totalFare": 57646,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 146,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 55726,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 167178,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Air India",
+      "airlineName": "Air India",
+      "flightNumber": "AI-5766",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1517400508447-f8dd518b86db?w=50",
+      "from": "Singapore",
+      "to": "Mumbai",
+      "departureCity": "Singapore",
+      "arrivalCity": "Mumbai",
+      "date": "2026-04-11",
+      "departureTime": "12:00",
+      "arrivalTime": "05:00",
+      "duration": "8h 54m",
+      "stops": "2+ Stops",
+      "basePrice": 47778,
+      "totalFare": 49162,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 131,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 47778,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 143334,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "SpiceJet",
+      "airlineName": "SpiceJet",
+      "flightNumber": "SP-1413",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1556388158-158ea5ccacbd?w=50",
+      "from": "Bangalore",
+      "to": "London",
+      "departureCity": "Bangalore",
+      "arrivalCity": "London",
+      "date": "2026-04-12",
+      "departureTime": "04:00",
+      "arrivalTime": "15:00",
+      "duration": "11h 49m",
+      "stops": "1 Stop",
+      "basePrice": 58965,
+      "totalFare": 59680,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 45,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 58965,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 176895,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "SpiceJet",
+      "airlineName": "SpiceJet",
+      "flightNumber": "SP-320",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1556388158-158ea5ccacbd?w=50",
+      "from": "Dubai",
+      "to": "Bangalore",
+      "departureCity": "Dubai",
+      "arrivalCity": "Bangalore",
+      "date": "2026-04-10",
+      "departureTime": "13:00",
+      "arrivalTime": "00:00",
+      "duration": "5h 31m",
+      "stops": "2+ Stops",
+      "basePrice": 46838,
+      "totalFare": 48761,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 11,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 46838,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 140514,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Vistara",
+      "airlineName": "Vistara",
+      "flightNumber": "VI-6716",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1540339832862-4745ea98d356?w=50",
+      "from": "Dubai",
+      "to": "London",
+      "departureCity": "Dubai",
+      "arrivalCity": "London",
+      "date": "2026-04-07",
+      "departureTime": "22:00",
+      "arrivalTime": "05:00",
+      "duration": "3h 14m",
+      "stops": "Non Stop",
+      "basePrice": 22916,
+      "totalFare": 24086,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 60,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 22916,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 68748,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Indigo",
+      "airlineName": "IndiGo",
+      "flightNumber": "IN-9791",
+      "flightType": "Domestic",
+      "logo": "https://images.unsplash.com/photo-1436491865332-7a61e109cc05?w=50",
+      "from": "Bangalore",
+      "to": "Mumbai",
+      "departureCity": "Bangalore",
+      "arrivalCity": "Mumbai",
+      "date": "2026-04-19",
+      "departureTime": "06:00",
+      "arrivalTime": "03:00",
+      "duration": "12h 59m",
+      "stops": "Non Stop",
+      "basePrice": 5343,
+      "totalFare": 6521,
+      "currency": "INR",
+      "passportRequired": false,
+      "visaRequired": false,
+      "availableSeats": 36,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 5343,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 16029,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    },
+    {
+      "airline": "Air India",
+      "airlineName": "Air India",
+      "flightNumber": "AI-9762",
+      "flightType": "International",
+      "logo": "https://images.unsplash.com/photo-1517400508447-f8dd518b86db?w=50",
+      "from": "Dubai",
+      "to": "New York",
+      "departureCity": "Dubai",
+      "arrivalCity": "New York",
+      "date": "2026-04-14",
+      "departureTime": "11:00",
+      "arrivalTime": "09:00",
+      "duration": "5h 30m",
+      "stops": "1 Stop",
+      "basePrice": 53177,
+      "totalFare": 54825,
+      "currency": "INR",
+      "passportRequired": true,
+      "visaRequired": true,
+      "availableSeats": 128,
+      "fares": [
+        {
+          "type": "Economy",
+          "price": 53177,
+          "benefits": [
+            "Cabin Baggage 7kg"
+          ]
+        },
+        {
+          "type": "Business",
+          "price": 159531,
+          "benefits": [
+            "Cabin Baggage 14kg",
+            "Check-in 30kg",
+            "Lounge Access"
+          ]
+        }
+      ],
+      "occupiedSeats": []
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Grand Palace 100",
+      "category": "Hotel",
+      "location": {
+        "city": "Goa",
+        "address": "Plot No 40, Main Road",
+        "state": "State",
+        "pincode": "726533"
+      },
+      "description": "A luxury stay with premium amenities.",
+      "rating": 3,
+      "stars": 3,
+      "images": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500",
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=500"
+      ],
+      "roomTypes": [
+        {
+          "type": "Single",
+          "pricePerNight": 3854,
+          "maxOccupancy": 1,
+          "amenities": [
+            "Wi-Fi",
+            "AC"
+          ]
+        },
+        {
+          "type": "Double",
+          "pricePerNight": 5732,
+          "maxOccupancy": 2,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "TV"
+          ]
+        },
+        {
+          "type": "Suite",
+          "pricePerNight": 22851,
+          "maxOccupancy": 4,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Mini-bar",
+            "City View"
+          ]
+        }
+      ],
+      "totalRooms": 194,
+      "availableRooms": 29,
+      "amenities": [
+        "Wi-Fi",
+        "AC",
+        "Swimming Pool",
+        "Restaurant"
+      ],
+      "checkInTime": "14:00",
+      "checkOutTime": "11:00",
+      "bookingStatus": "Available",
+      "contactInfo": {
+        "phone": "+919876543299",
+        "email": "contact@hotel.com"
+      },
+      "policies": {
+        "cancellationPolicy": "Free cancellation before 24 hrs",
+        "paymentPolicy": "Pay at hotel",
+        "checkInInstructions": "Show ID"
+      },
+      "isActive": true
+    },
+    {
+      "name": "Grand Palace 2",
+      "category": "Resort",
+      "location": {
+        "city": "Jaipur",
+        "address": "Plot No 8, Main Road",
+        "state": "State",
+        "pincode": "643558"
+      },
+      "description": "A luxury stay with premium amenities.",
+      "rating": 4,
+      "stars": 5,
+      "images": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500",
+        "https://images.unsplash.com/photo-1542314831-c6a4d14b8ba2?w=500"
+      ],
+      "roomTypes": [
+        {
+          "type": "Single",
+          "pricePerNight": 1702,
+          "maxOccupancy": 1,
+          "amenities": [
+            "Wi-Fi",
+            "AC"
+          ]
+        },
+        {
+          "type": "Double",
+          "pricePerNight": 9543,
+          "maxOccupancy": 2,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "TV"
+          ]
+        },
+        {
+          "type": "Suite",
+          "pricePerNight": 15982,
+          "maxOccupancy": 4,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Mini-bar",
+            "City View"
+          ]
+        }
+      ],
+      "totalRooms": 139,
+      "availableRooms": 13,
+      "amenities": [
+        "Wi-Fi",
+        "AC",
+        "Swimming Pool",
+        "Restaurant"
+      ],
+      "checkInTime": "14:00",
+      "checkOutTime": "11:00",
+      "bookingStatus": "Available",
+      "contactInfo": {
+        "phone": "+919876543875",
+        "email": "contact@hotel.com"
+      },
+      "policies": {
+        "cancellationPolicy": "Free cancellation before 24 hrs",
+        "paymentPolicy": "Pay at hotel",
+        "checkInInstructions": "Show ID"
+      },
+      "isActive": true
+    },
+    {
+      "name": "Grand Oasis 44",
+      "category": "Boutique Hotel",
+      "location": {
+        "city": "Goa",
+        "address": "Plot No 40, Main Road",
+        "state": "State",
+        "pincode": "700889"
+      },
+      "description": "A luxury stay with premium amenities.",
+      "rating": 4,
+      "stars": 4,
+      "images": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500",
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=500"
+      ],
+      "roomTypes": [
+        {
+          "type": "Single",
+          "pricePerNight": 4461,
+          "maxOccupancy": 1,
+          "amenities": [
+            "Wi-Fi",
+            "AC"
+          ]
+        },
+        {
+          "type": "Double",
+          "pricePerNight": 8260,
+          "maxOccupancy": 2,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "TV"
+          ]
+        },
+        {
+          "type": "Suite",
+          "pricePerNight": 19704,
+          "maxOccupancy": 4,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Mini-bar",
+            "City View"
+          ]
+        }
+      ],
+      "totalRooms": 99,
+      "availableRooms": 6,
+      "amenities": [
+        "Wi-Fi",
+        "AC",
+        "Swimming Pool",
+        "Restaurant"
+      ],
+      "checkInTime": "14:00",
+      "checkOutTime": "11:00",
+      "bookingStatus": "Available",
+      "contactInfo": {
+        "phone": "+919876543455",
+        "email": "contact@hotel.com"
+      },
+      "policies": {
+        "cancellationPolicy": "Free cancellation before 24 hrs",
+        "paymentPolicy": "Pay at hotel",
+        "checkInInstructions": "Show ID"
+      },
+      "isActive": true
+    },
+    {
+      "name": "Grand Oasis 11",
+      "category": "Hotel",
+      "location": {
+        "city": "Dubai",
+        "address": "Plot No 36, Main Road",
+        "state": "State",
+        "pincode": "314652"
+      },
+      "description": "A luxury stay with premium amenities.",
+      "rating": 5,
+      "stars": 3,
+      "images": [
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=500",
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=500"
+      ],
+      "roomTypes": [
+        {
+          "type": "Single",
+          "pricePerNight": 3331,
+          "maxOccupancy": 1,
+          "amenities": [
+            "Wi-Fi",
+            "AC"
+          ]
+        },
+        {
+          "type": "Double",
+          "pricePerNight": 6296,
+          "maxOccupancy": 2,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "TV"
+          ]
+        },
+        {
+          "type": "Suite",
+          "pricePerNight": 17351,
+          "maxOccupancy": 4,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Mini-bar",
+            "City View"
+          ]
+        }
+      ],
+      "totalRooms": 92,
+      "availableRooms": 13,
+      "amenities": [
+        "Wi-Fi",
+        "AC",
+        "Swimming Pool",
+        "Restaurant"
+      ],
+      "checkInTime": "14:00",
+      "checkOutTime": "11:00",
+      "bookingStatus": "Available",
+      "contactInfo": {
+        "phone": "+919876543252",
+        "email": "contact@hotel.com"
+      },
+      "policies": {
+        "cancellationPolicy": "Free cancellation before 24 hrs",
+        "paymentPolicy": "Pay at hotel",
+        "checkInInstructions": "Show ID"
+      },
+      "isActive": true
+    },
+    {
+      "name": "Grand Oasis 44",
+      "category": "Villa",
+      "location": {
+        "city": "Goa",
+        "address": "Plot No 49, Main Road",
+        "state": "State",
+        "pincode": "682374"
+      },
+      "description": "A luxury stay with premium amenities.",
+      "rating": 4,
+      "stars": 4,
+      "images": [
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=500",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500"
+      ],
+      "roomTypes": [
+        {
+          "type": "Single",
+          "pricePerNight": 4588,
+          "maxOccupancy": 1,
+          "amenities": [
+            "Wi-Fi",
+            "AC"
+          ]
+        },
+        {
+          "type": "Double",
+          "pricePerNight": 7423,
+          "maxOccupancy": 2,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "TV"
+          ]
+        },
+        {
+          "type": "Suite",
+          "pricePerNight": 24161,
+          "maxOccupancy": 4,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Mini-bar",
+            "City View"
+          ]
+        }
+      ],
+      "totalRooms": 124,
+      "availableRooms": 25,
+      "amenities": [
+        "Wi-Fi",
+        "AC",
+        "Swimming Pool",
+        "Restaurant"
+      ],
+      "checkInTime": "14:00",
+      "checkOutTime": "11:00",
+      "bookingStatus": "Available",
+      "contactInfo": {
+        "phone": "+919876543709",
+        "email": "contact@hotel.com"
+      },
+      "policies": {
+        "cancellationPolicy": "Free cancellation before 24 hrs",
+        "paymentPolicy": "Pay at hotel",
+        "checkInInstructions": "Show ID"
+      },
+      "isActive": true
+    },
+    {
+      "name": "Grand Residency 78",
+      "category": "Hotel",
+      "location": {
+        "city": "Dubai",
+        "address": "Plot No 8, Main Road",
+        "state": "State",
+        "pincode": "173425"
+      },
+      "description": "A luxury stay with premium amenities.",
+      "rating": 5,
+      "stars": 4,
+      "images": [
+        "https://images.unsplash.com/photo-1542314831-c6a4d14b8ba2?w=500",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500"
+      ],
+      "roomTypes": [
+        {
+          "type": "Single",
+          "pricePerNight": 2945,
+          "maxOccupancy": 1,
+          "amenities": [
+            "Wi-Fi",
+            "AC"
+          ]
+        },
+        {
+          "type": "Double",
+          "pricePerNight": 5137,
+          "maxOccupancy": 2,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "TV"
+          ]
+        },
+        {
+          "type": "Suite",
+          "pricePerNight": 14251,
+          "maxOccupancy": 4,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Mini-bar",
+            "City View"
+          ]
+        }
+      ],
+      "totalRooms": 181,
+      "availableRooms": 35,
+      "amenities": [
+        "Wi-Fi",
+        "AC",
+        "Swimming Pool",
+        "Restaurant"
+      ],
+      "checkInTime": "14:00",
+      "checkOutTime": "11:00",
+      "bookingStatus": "Limited",
+      "contactInfo": {
+        "phone": "+919876543511",
+        "email": "contact@hotel.com"
+      },
+      "policies": {
+        "cancellationPolicy": "Free cancellation before 24 hrs",
+        "paymentPolicy": "Pay at hotel",
+        "checkInInstructions": "Show ID"
+      },
+      "isActive": true
+    },
+    {
+      "name": "Grand Oasis 28",
+      "category": "Boutique Hotel",
+      "location": {
+        "city": "Jaipur",
+        "address": "Plot No 37, Main Road",
+        "state": "State",
+        "pincode": "709332"
+      },
+      "description": "A luxury stay with premium amenities.",
+      "rating": 4,
+      "stars": 5,
+      "images": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500",
+        "https://images.unsplash.com/photo-1542314831-c6a4d14b8ba2?w=500"
+      ],
+      "roomTypes": [
+        {
+          "type": "Single",
+          "pricePerNight": 4122,
+          "maxOccupancy": 1,
+          "amenities": [
+            "Wi-Fi",
+            "AC"
+          ]
+        },
+        {
+          "type": "Double",
+          "pricePerNight": 3911,
+          "maxOccupancy": 2,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "TV"
+          ]
+        },
+        {
+          "type": "Suite",
+          "pricePerNight": 11190,
+          "maxOccupancy": 4,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Mini-bar",
+            "City View"
+          ]
+        }
+      ],
+      "totalRooms": 68,
+      "availableRooms": 28,
+      "amenities": [
+        "Wi-Fi",
+        "AC",
+        "Swimming Pool",
+        "Restaurant"
+      ],
+      "checkInTime": "14:00",
+      "checkOutTime": "11:00",
+      "bookingStatus": "Limited",
+      "contactInfo": {
+        "phone": "+919876543453",
+        "email": "contact@hotel.com"
+      },
+      "policies": {
+        "cancellationPolicy": "Free cancellation before 24 hrs",
+        "paymentPolicy": "Pay at hotel",
+        "checkInInstructions": "Show ID"
+      },
+      "isActive": true
+    },
+    {
+      "name": "Grand Palace 98",
+      "category": "Resort",
+      "location": {
+        "city": "Jaipur",
+        "address": "Plot No 7, Main Road",
+        "state": "State",
+        "pincode": "553414"
+      },
+      "description": "A luxury stay with premium amenities.",
+      "rating": 5,
+      "stars": 5,
+      "images": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500"
+      ],
+      "roomTypes": [
+        {
+          "type": "Single",
+          "pricePerNight": 2459,
+          "maxOccupancy": 1,
+          "amenities": [
+            "Wi-Fi",
+            "AC"
+          ]
+        },
+        {
+          "type": "Double",
+          "pricePerNight": 6235,
+          "maxOccupancy": 2,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "TV"
+          ]
+        },
+        {
+          "type": "Suite",
+          "pricePerNight": 20396,
+          "maxOccupancy": 4,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Mini-bar",
+            "City View"
+          ]
+        }
+      ],
+      "totalRooms": 74,
+      "availableRooms": 27,
+      "amenities": [
+        "Wi-Fi",
+        "AC",
+        "Swimming Pool",
+        "Restaurant"
+      ],
+      "checkInTime": "14:00",
+      "checkOutTime": "11:00",
+      "bookingStatus": "Limited",
+      "contactInfo": {
+        "phone": "+919876543179",
+        "email": "contact@hotel.com"
+      },
+      "policies": {
+        "cancellationPolicy": "Free cancellation before 24 hrs",
+        "paymentPolicy": "Pay at hotel",
+        "checkInInstructions": "Show ID"
+      },
+      "isActive": true
+    },
+    {
+      "name": "Grand Residency 11",
+      "category": "Villa",
+      "location": {
+        "city": "Goa",
+        "address": "Plot No 37, Main Road",
+        "state": "State",
+        "pincode": "761549"
+      },
+      "description": "A luxury stay with premium amenities.",
+      "rating": 4,
+      "stars": 3,
+      "images": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500",
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=500"
+      ],
+      "roomTypes": [
+        {
+          "type": "Single",
+          "pricePerNight": 3762,
+          "maxOccupancy": 1,
+          "amenities": [
+            "Wi-Fi",
+            "AC"
+          ]
+        },
+        {
+          "type": "Double",
+          "pricePerNight": 6545,
+          "maxOccupancy": 2,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "TV"
+          ]
+        },
+        {
+          "type": "Suite",
+          "pricePerNight": 22276,
+          "maxOccupancy": 4,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Mini-bar",
+            "City View"
+          ]
+        }
+      ],
+      "totalRooms": 74,
+      "availableRooms": 23,
+      "amenities": [
+        "Wi-Fi",
+        "AC",
+        "Swimming Pool",
+        "Restaurant"
+      ],
+      "checkInTime": "14:00",
+      "checkOutTime": "11:00",
+      "bookingStatus": "Available",
+      "contactInfo": {
+        "phone": "+919876543960",
+        "email": "contact@hotel.com"
+      },
+      "policies": {
+        "cancellationPolicy": "Free cancellation before 24 hrs",
+        "paymentPolicy": "Pay at hotel",
+        "checkInInstructions": "Show ID"
+      },
+      "isActive": true
+    },
+    {
+      "name": "Grand Palace 29",
+      "category": "Boutique Hotel",
+      "location": {
+        "city": "Jaipur",
+        "address": "Plot No 23, Main Road",
+        "state": "State",
+        "pincode": "330929"
+      },
+      "description": "A luxury stay with premium amenities.",
+      "rating": 3,
+      "stars": 4,
+      "images": [
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=500",
+        "https://images.unsplash.com/photo-1542314831-c6a4d14b8ba2?w=500"
+      ],
+      "roomTypes": [
+        {
+          "type": "Single",
+          "pricePerNight": 3944,
+          "maxOccupancy": 1,
+          "amenities": [
+            "Wi-Fi",
+            "AC"
+          ]
+        },
+        {
+          "type": "Double",
+          "pricePerNight": 3470,
+          "maxOccupancy": 2,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "TV"
+          ]
+        },
+        {
+          "type": "Suite",
+          "pricePerNight": 17029,
+          "maxOccupancy": 4,
+          "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Mini-bar",
+            "City View"
+          ]
+        }
+      ],
+      "totalRooms": 145,
+      "availableRooms": 6,
+      "amenities": [
+        "Wi-Fi",
+        "AC",
+        "Swimming Pool",
+        "Restaurant"
+      ],
+      "checkInTime": "14:00",
+      "checkOutTime": "11:00",
+      "bookingStatus": "Limited",
+      "contactInfo": {
+        "phone": "+919876543440",
+        "email": "contact@hotel.com"
+      },
+      "policies": {
+        "cancellationPolicy": "Free cancellation before 24 hrs",
+        "paymentPolicy": "Pay at hotel",
+        "checkInInstructions": "Show ID"
+      },
+      "isActive": true
+    }
+  ],
+  "buses": [
+    {
+      "operatorName": "Zingbus Travels",
+      "busType": "AC Sleeper",
+      "seatLayout": "2+1",
+      "from": "Bangalore",
+      "to": "Mumbai",
+      "departureTime": "09:30",
+      "arrivalTime": "23:30",
+      "duration": "16h",
+      "price": 2125,
+      "totalSeats": 40,
+      "availableSeats": 34,
+      "rating": 4.549405842192409,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-12"
+    },
+    {
+      "operatorName": "VRL Travels",
+      "busType": "Volvo AC",
+      "seatLayout": "2+1",
+      "from": "Delhi",
+      "to": "Manali",
+      "departureTime": "11:30",
+      "arrivalTime": "13:30",
+      "duration": "5h",
+      "price": 1426,
+      "totalSeats": 40,
+      "availableSeats": 40,
+      "rating": 4.19866382373914,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-10"
+    },
+    {
+      "operatorName": "VRL Travels",
+      "busType": "AC Sleeper",
+      "seatLayout": "2+2",
+      "from": "Delhi",
+      "to": "Manali",
+      "departureTime": "20:30",
+      "arrivalTime": "00:30",
+      "duration": "5h",
+      "price": 1900,
+      "totalSeats": 40,
+      "availableSeats": 7,
+      "rating": 4.14263205186945,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-11"
+    },
+    {
+      "operatorName": "IntrCity Travels",
+      "busType": "AC Semi Sleeper",
+      "seatLayout": "2+2",
+      "from": "Manali",
+      "to": "Hyderabad",
+      "departureTime": "15:30",
+      "arrivalTime": "13:30",
+      "duration": "7h",
+      "price": 2993,
+      "totalSeats": 40,
+      "availableSeats": 26,
+      "rating": 4.914417468315649,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-14"
+    },
+    {
+      "operatorName": "IntrCity Travels",
+      "busType": "AC Semi Sleeper",
+      "seatLayout": "2+1",
+      "from": "Goa",
+      "to": "Manali",
+      "departureTime": "13:30",
+      "arrivalTime": "06:30",
+      "duration": "6h",
+      "price": 3348,
+      "totalSeats": 40,
+      "availableSeats": 31,
+      "rating": 4.6529874694650255,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-13"
+    },
+    {
+      "operatorName": "RedB Travels",
+      "busType": "Scania AC",
+      "seatLayout": "2+1",
+      "from": "Hyderabad",
+      "to": "Bangalore",
+      "departureTime": "02:30",
+      "arrivalTime": "02:30",
+      "duration": "10h",
+      "price": 1532,
+      "totalSeats": 40,
+      "availableSeats": 35,
+      "rating": 4.6034399291195784,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-07"
+    },
+    {
+      "operatorName": "Zingbus Travels",
+      "busType": "AC Sleeper",
+      "seatLayout": "2+2",
+      "from": "Pune",
+      "to": "Goa",
+      "departureTime": "12:30",
+      "arrivalTime": "14:30",
+      "duration": "13h",
+      "price": 1707,
+      "totalSeats": 40,
+      "availableSeats": 29,
+      "rating": 4.968682891780789,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-13"
+    },
+    {
+      "operatorName": "KTC Travels",
+      "busType": "AC Semi Sleeper",
+      "seatLayout": "2+2",
+      "from": "Goa",
+      "to": "Bangalore",
+      "departureTime": "19:30",
+      "arrivalTime": "13:30",
+      "duration": "7h",
+      "price": 2851,
+      "totalSeats": 40,
+      "availableSeats": 21,
+      "rating": 4.866285014622479,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-05"
+    },
+    {
+      "operatorName": "VRL Travels",
+      "busType": "Volvo AC",
+      "seatLayout": "2+2",
+      "from": "Delhi",
+      "to": "Pune",
+      "departureTime": "10:30",
+      "arrivalTime": "07:30",
+      "duration": "9h",
+      "price": 2438,
+      "totalSeats": 40,
+      "availableSeats": 26,
+      "rating": 4.712527004971634,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-15"
+    },
+    {
+      "operatorName": "IntrCity Travels",
+      "busType": "AC Semi Sleeper",
+      "seatLayout": "2+2",
+      "from": "Pune",
+      "to": "Delhi",
+      "departureTime": "17:30",
+      "arrivalTime": "00:30",
+      "duration": "4h",
+      "price": 2863,
+      "totalSeats": 40,
+      "availableSeats": 20,
+      "rating": 4.604567911105095,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-16"
+    },
+    {
+      "operatorName": "Zingbus Travels",
+      "busType": "AC Sleeper",
+      "seatLayout": "2+1",
+      "from": "Hyderabad",
+      "to": "Goa",
+      "departureTime": "05:30",
+      "arrivalTime": "10:30",
+      "duration": "10h",
+      "price": 2575,
+      "totalSeats": 40,
+      "availableSeats": 10,
+      "rating": 4.277413102555558,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-14"
+    },
+    {
+      "operatorName": "KTC Travels",
+      "busType": "Scania AC",
+      "seatLayout": "2+1",
+      "from": "Goa",
+      "to": "Manali",
+      "departureTime": "11:30",
+      "arrivalTime": "10:30",
+      "duration": "18h",
+      "price": 1674,
+      "totalSeats": 40,
+      "availableSeats": 25,
+      "rating": 4.578833044294426,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-05"
+    },
+    {
+      "operatorName": "RedB Travels",
+      "busType": "Scania AC",
+      "seatLayout": "2+1",
+      "from": "Delhi",
+      "to": "Pune",
+      "departureTime": "21:30",
+      "arrivalTime": "02:30",
+      "duration": "12h",
+      "price": 3123,
+      "totalSeats": 40,
+      "availableSeats": 17,
+      "rating": 4.245223727820546,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-06"
+    },
+    {
+      "operatorName": "KTC Travels",
+      "busType": "AC Sleeper",
+      "seatLayout": "2+2",
+      "from": "Goa",
+      "to": "Hyderabad",
+      "departureTime": "16:30",
+      "arrivalTime": "05:30",
+      "duration": "8h",
+      "price": 2330,
+      "totalSeats": 40,
+      "availableSeats": 38,
+      "rating": 4.669954162089042,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-14"
+    },
+    {
+      "operatorName": "KTC Travels",
+      "busType": "AC Semi Sleeper",
+      "seatLayout": "2+2",
+      "from": "Mumbai",
+      "to": "Manali",
+      "departureTime": "04:30",
+      "arrivalTime": "16:30",
+      "duration": "7h",
+      "price": 1704,
+      "totalSeats": 40,
+      "availableSeats": 8,
+      "rating": 4.5378181658763195,
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Blanket",
+        "Charging"
+      ],
+      "status": "Active",
+      "date": "2026-04-09"
+    }
+  ],
+  "trains": [
+    {
+      "trainNumber": "69518",
+      "trainName": "New Chennai Express",
+      "from": "New Delhi",
+      "to": "Chennai Central",
+      "departureTime": "06:15",
+      "arrivalTime": "05:45",
+      "duration": "24h",
+      "days": "Daily",
+      "trainType": "Shatabdi",
+      "availableClasses": [
+        {
+          "type": "1A",
+          "fare": 3842,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 24,
+          "availableSeats": 5
+        },
+        {
+          "type": "2A",
+          "fare": 2957,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 46,
+          "availableSeats": 17
+        },
+        {
+          "type": "3A",
+          "fare": 1252,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 64,
+          "availableSeats": 33
+        },
+        {
+          "type": "SL",
+          "fare": 344,
+          "status": "WL",
+          "color": "orange",
+          "totalSeats": 72,
+          "availableSeats": 0
+        }
+      ],
+      "isActive": true,
+      "date": "2026-04-16"
+    },
+    {
+      "trainNumber": "29028",
+      "trainName": "Howrah Chennai Express",
+      "from": "Howrah",
+      "to": "Chennai Central",
+      "departureTime": "04:15",
+      "arrivalTime": "14:45",
+      "duration": "31h",
+      "days": "Daily",
+      "trainType": "Duronto",
+      "availableClasses": [
+        {
+          "type": "1A",
+          "fare": 4607,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 24,
+          "availableSeats": 0
+        },
+        {
+          "type": "2A",
+          "fare": 2611,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 46,
+          "availableSeats": 13
+        },
+        {
+          "type": "3A",
+          "fare": 1629,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 64,
+          "availableSeats": 20
+        },
+        {
+          "type": "SL",
+          "fare": 639,
+          "status": "WL",
+          "color": "orange",
+          "totalSeats": 72,
+          "availableSeats": 0
+        }
+      ],
+      "isActive": true,
+      "date": "2026-04-10"
+    },
+    {
+      "trainNumber": "74644",
+      "trainName": "Mumbai Howrah Express",
+      "from": "Mumbai Central",
+      "to": "Howrah",
+      "departureTime": "10:15",
+      "arrivalTime": "15:45",
+      "duration": "13h",
+      "days": "Daily",
+      "trainType": "Shatabdi",
+      "availableClasses": [
+        {
+          "type": "1A",
+          "fare": 4462,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 24,
+          "availableSeats": 10
+        },
+        {
+          "type": "2A",
+          "fare": 2907,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 46,
+          "availableSeats": 14
+        },
+        {
+          "type": "3A",
+          "fare": 1342,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 64,
+          "availableSeats": 22
+        },
+        {
+          "type": "SL",
+          "fare": 372,
+          "status": "WL",
+          "color": "orange",
+          "totalSeats": 72,
+          "availableSeats": 0
+        }
+      ],
+      "isActive": true,
+      "date": "2026-04-08"
+    },
+    {
+      "trainNumber": "70316",
+      "trainName": "Howrah Mumbai Express",
+      "from": "Howrah",
+      "to": "Mumbai Central",
+      "departureTime": "19:15",
+      "arrivalTime": "19:45",
+      "duration": "30h",
+      "days": "Daily",
+      "trainType": "Rajdhani",
+      "availableClasses": [
+        {
+          "type": "1A",
+          "fare": 4018,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 24,
+          "availableSeats": 3
+        },
+        {
+          "type": "2A",
+          "fare": 2730,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 46,
+          "availableSeats": 16
+        },
+        {
+          "type": "3A",
+          "fare": 1266,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 64,
+          "availableSeats": 13
+        },
+        {
+          "type": "SL",
+          "fare": 647,
+          "status": "WL",
+          "color": "orange",
+          "totalSeats": 72,
+          "availableSeats": 0
+        }
+      ],
+      "isActive": true,
+      "date": "2026-04-13"
+    },
+    {
+      "trainNumber": "92185",
+      "trainName": "Chennai Patna Express",
+      "from": "Chennai Central",
+      "to": "Patna",
+      "departureTime": "11:15",
+      "arrivalTime": "08:45",
+      "duration": "27h",
+      "days": "Daily",
+      "trainType": "Rajdhani",
+      "availableClasses": [
+        {
+          "type": "1A",
+          "fare": 3020,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 24,
+          "availableSeats": 5
+        },
+        {
+          "type": "2A",
+          "fare": 2146,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 46,
+          "availableSeats": 12
+        },
+        {
+          "type": "3A",
+          "fare": 1548,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 64,
+          "availableSeats": 40
+        },
+        {
+          "type": "SL",
+          "fare": 301,
+          "status": "WL",
+          "color": "orange",
+          "totalSeats": 72,
+          "availableSeats": 0
+        }
+      ],
+      "isActive": true,
+      "date": "2026-04-08"
+    },
+    {
+      "trainNumber": "20349",
+      "trainName": "Secunderabad Chennai Express",
+      "from": "Secunderabad",
+      "to": "Chennai Central",
+      "departureTime": "11:15",
+      "arrivalTime": "11:45",
+      "duration": "21h",
+      "days": "Daily",
+      "trainType": "Shatabdi",
+      "availableClasses": [
+        {
+          "type": "1A",
+          "fare": 4328,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 24,
+          "availableSeats": 6
+        },
+        {
+          "type": "2A",
+          "fare": 2634,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 46,
+          "availableSeats": 19
+        },
+        {
+          "type": "3A",
+          "fare": 1484,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 64,
+          "availableSeats": 24
+        },
+        {
+          "type": "SL",
+          "fare": 761,
+          "status": "WL",
+          "color": "orange",
+          "totalSeats": 72,
+          "availableSeats": 0
+        }
+      ],
+      "isActive": true,
+      "date": "2026-04-19"
+    },
+    {
+      "trainNumber": "10456",
+      "trainName": "Secunderabad New Express",
+      "from": "Secunderabad",
+      "to": "New Delhi",
+      "departureTime": "03:15",
+      "arrivalTime": "10:45",
+      "duration": "30h",
+      "days": "Daily",
+      "trainType": "Shatabdi",
+      "availableClasses": [
+        {
+          "type": "1A",
+          "fare": 4535,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 24,
+          "availableSeats": 4
+        },
+        {
+          "type": "2A",
+          "fare": 2067,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 46,
+          "availableSeats": 9
+        },
+        {
+          "type": "3A",
+          "fare": 1871,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 64,
+          "availableSeats": 21
+        },
+        {
+          "type": "SL",
+          "fare": 667,
+          "status": "WL",
+          "color": "orange",
+          "totalSeats": 72,
+          "availableSeats": 0
+        }
+      ],
+      "isActive": true,
+      "date": "2026-04-12"
+    },
+    {
+      "trainNumber": "74689",
+      "trainName": "Chennai Howrah Express",
+      "from": "Chennai Central",
+      "to": "Howrah",
+      "departureTime": "10:15",
+      "arrivalTime": "06:45",
+      "duration": "22h",
+      "days": "Daily",
+      "trainType": "Shatabdi",
+      "availableClasses": [
+        {
+          "type": "1A",
+          "fare": 4180,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 24,
+          "availableSeats": 3
+        },
+        {
+          "type": "2A",
+          "fare": 2131,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 46,
+          "availableSeats": 5
+        },
+        {
+          "type": "3A",
+          "fare": 1487,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 64,
+          "availableSeats": 20
+        },
+        {
+          "type": "SL",
+          "fare": 451,
+          "status": "WL",
+          "color": "orange",
+          "totalSeats": 72,
+          "availableSeats": 0
+        }
+      ],
+      "isActive": true,
+      "date": "2026-04-08"
+    },
+    {
+      "trainNumber": "10884",
+      "trainName": "Chennai Secunderabad Express",
+      "from": "Chennai Central",
+      "to": "Secunderabad",
+      "departureTime": "19:15",
+      "arrivalTime": "10:45",
+      "duration": "23h",
+      "days": "Daily",
+      "trainType": "Shatabdi",
+      "availableClasses": [
+        {
+          "type": "1A",
+          "fare": 3981,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 24,
+          "availableSeats": 0
+        },
+        {
+          "type": "2A",
+          "fare": 2313,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 46,
+          "availableSeats": 17
+        },
+        {
+          "type": "3A",
+          "fare": 1151,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 64,
+          "availableSeats": 40
+        },
+        {
+          "type": "SL",
+          "fare": 638,
+          "status": "WL",
+          "color": "orange",
+          "totalSeats": 72,
+          "availableSeats": 0
+        }
+      ],
+      "isActive": true,
+      "date": "2026-04-18"
+    },
+    {
+      "trainNumber": "86347",
+      "trainName": "Howrah Patna Express",
+      "from": "Howrah",
+      "to": "Patna",
+      "departureTime": "01:15",
+      "arrivalTime": "10:45",
+      "duration": "22h",
+      "days": "Daily",
+      "trainType": "Rajdhani",
+      "availableClasses": [
+        {
+          "type": "1A",
+          "fare": 3432,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 24,
+          "availableSeats": 6
+        },
+        {
+          "type": "2A",
+          "fare": 2447,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 46,
+          "availableSeats": 6
+        },
+        {
+          "type": "3A",
+          "fare": 1079,
+          "status": "Available",
+          "color": "green",
+          "totalSeats": 64,
+          "availableSeats": 35
+        },
+        {
+          "type": "SL",
+          "fare": 305,
+          "status": "WL",
+          "color": "orange",
+          "totalSeats": 72,
+          "availableSeats": 0
+        }
+      ],
+      "isActive": true,
+      "date": "2026-04-06"
+    }
+  ],
+  "packages": [
+    {
+      "packageId": "PKG-4364",
+      "packageTitle": "Amazing Maldives Getaway",
+      "destination": "Maldives",
+      "country": "India",
+      "city": "Maldives",
+      "duration": "5N/9D",
+      "category": "Holiday",
+      "pricePerPerson": 52196,
+      "originalPrice": 65246,
+      "discount": 20,
+      "currency": "INR",
+      "startLocation": "Delhi",
+      "transportType": "Flight + Cab",
+      "hotelType": "3 Star",
+      "mealsIncluded": "Breakfast & Dinner",
+      "highlights": [
+        "Sightseeing",
+        "Transfers",
+        "Luxury Stay"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival",
+          "description": "Arrive and relax",
+          "activities": [
+            "Check-in"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "City Tour",
+          "description": "Explore the main attractions",
+          "activities": [
+            "Sightseeing"
+          ]
+        }
+      ],
+      "included": [
+        "Flights",
+        "Hotels",
+        "Meals",
+        "Transfers"
+      ],
+      "excluded": [
+        "Visa",
+        "Personal Expenses"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=500",
+      "galleryImages": [],
+      "availableFrom": "2026-04-05T00:00:00.000Z",
+      "availableTo": "2026-04-19T00:00:00.000Z",
+      "seatsAvailable": 10,
+      "rating": 4.158136927587128,
+      "totalReviews": 69,
+      "status": "Active"
+    },
+    {
+      "packageId": "PKG-2124",
+      "packageTitle": "Amazing Dubai Getaway",
+      "destination": "Dubai",
+      "country": "UAE",
+      "city": "Dubai",
+      "duration": "5N/4D",
+      "category": "Holiday",
+      "pricePerPerson": 44540,
+      "originalPrice": 55675,
+      "discount": 20,
+      "currency": "INR",
+      "startLocation": "Delhi",
+      "transportType": "Flight + Cab",
+      "hotelType": "5 Star",
+      "mealsIncluded": "Breakfast & Dinner",
+      "highlights": [
+        "Sightseeing",
+        "Transfers",
+        "Luxury Stay"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival",
+          "description": "Arrive and relax",
+          "activities": [
+            "Check-in"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "City Tour",
+          "description": "Explore the main attractions",
+          "activities": [
+            "Sightseeing"
+          ]
+        }
+      ],
+      "included": [
+        "Flights",
+        "Hotels",
+        "Meals",
+        "Transfers"
+      ],
+      "excluded": [
+        "Visa",
+        "Personal Expenses"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=500",
+      "galleryImages": [],
+      "availableFrom": "2026-04-05T00:00:00.000Z",
+      "availableTo": "2026-04-19T00:00:00.000Z",
+      "seatsAvailable": 18,
+      "rating": 4.672363184342022,
+      "totalReviews": 219,
+      "status": "Active"
+    },
+    {
+      "packageId": "PKG-6642",
+      "packageTitle": "Amazing Bali Getaway",
+      "destination": "Bali",
+      "country": "Indonesia",
+      "city": "Bali",
+      "duration": "7N/10D",
+      "category": "Holiday",
+      "pricePerPerson": 35035,
+      "originalPrice": 43794,
+      "discount": 20,
+      "currency": "INR",
+      "startLocation": "Delhi",
+      "transportType": "Flight + Cab",
+      "hotelType": "3 Star",
+      "mealsIncluded": "Breakfast & Dinner",
+      "highlights": [
+        "Sightseeing",
+        "Transfers",
+        "Luxury Stay"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival",
+          "description": "Arrive and relax",
+          "activities": [
+            "Check-in"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "City Tour",
+          "description": "Explore the main attractions",
+          "activities": [
+            "Sightseeing"
+          ]
+        }
+      ],
+      "included": [
+        "Flights",
+        "Hotels",
+        "Meals",
+        "Transfers"
+      ],
+      "excluded": [
+        "Visa",
+        "Personal Expenses"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=500",
+      "galleryImages": [],
+      "availableFrom": "2026-04-05T00:00:00.000Z",
+      "availableTo": "2026-04-19T00:00:00.000Z",
+      "seatsAvailable": 9,
+      "rating": 4.086429608708047,
+      "totalReviews": 298,
+      "status": "Active"
+    },
+    {
+      "packageId": "PKG-4778",
+      "packageTitle": "Amazing Europe Getaway",
+      "destination": "Europe",
+      "country": "Multiple",
+      "city": "Europe",
+      "duration": "5N/4D",
+      "category": "Holiday",
+      "pricePerPerson": 88868,
+      "originalPrice": 111086,
+      "discount": 20,
+      "currency": "INR",
+      "startLocation": "Delhi",
+      "transportType": "Flight + Cab",
+      "hotelType": "4 Star",
+      "mealsIncluded": "Breakfast & Dinner",
+      "highlights": [
+        "Sightseeing",
+        "Transfers",
+        "Luxury Stay"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival",
+          "description": "Arrive and relax",
+          "activities": [
+            "Check-in"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "City Tour",
+          "description": "Explore the main attractions",
+          "activities": [
+            "Sightseeing"
+          ]
+        }
+      ],
+      "included": [
+        "Flights",
+        "Hotels",
+        "Meals",
+        "Transfers"
+      ],
+      "excluded": [
+        "Visa",
+        "Personal Expenses"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+      "galleryImages": [],
+      "availableFrom": "2026-04-05T00:00:00.000Z",
+      "availableTo": "2026-04-19T00:00:00.000Z",
+      "seatsAvailable": 9,
+      "rating": 4.119824205454844,
+      "totalReviews": 435,
+      "status": "Active"
+    },
+    {
+      "packageId": "PKG-3242",
+      "packageTitle": "Amazing Europe Getaway",
+      "destination": "Europe",
+      "country": "Multiple",
+      "city": "Europe",
+      "duration": "4N/10D",
+      "category": "Honeymoon",
+      "pricePerPerson": 33048,
+      "originalPrice": 41311,
+      "discount": 20,
+      "currency": "INR",
+      "startLocation": "Delhi",
+      "transportType": "Flight + Cab",
+      "hotelType": "5 Star",
+      "mealsIncluded": "Breakfast & Dinner",
+      "highlights": [
+        "Sightseeing",
+        "Transfers",
+        "Luxury Stay"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival",
+          "description": "Arrive and relax",
+          "activities": [
+            "Check-in"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "City Tour",
+          "description": "Explore the main attractions",
+          "activities": [
+            "Sightseeing"
+          ]
+        }
+      ],
+      "included": [
+        "Flights",
+        "Hotels",
+        "Meals",
+        "Transfers"
+      ],
+      "excluded": [
+        "Visa",
+        "Personal Expenses"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=500",
+      "galleryImages": [],
+      "availableFrom": "2026-04-05T00:00:00.000Z",
+      "availableTo": "2026-04-19T00:00:00.000Z",
+      "seatsAvailable": 19,
+      "rating": 4.8356432384256856,
+      "totalReviews": 232,
+      "status": "Active"
+    },
+    {
+      "packageId": "PKG-9530",
+      "packageTitle": "Amazing Dubai Getaway",
+      "destination": "Dubai",
+      "country": "UAE",
+      "city": "Dubai",
+      "duration": "4N/9D",
+      "category": "Holiday",
+      "pricePerPerson": 31679,
+      "originalPrice": 39599,
+      "discount": 20,
+      "currency": "INR",
+      "startLocation": "Delhi",
+      "transportType": "Flight + Cab",
+      "hotelType": "3 Star",
+      "mealsIncluded": "Breakfast & Dinner",
+      "highlights": [
+        "Sightseeing",
+        "Transfers",
+        "Luxury Stay"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival",
+          "description": "Arrive and relax",
+          "activities": [
+            "Check-in"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "City Tour",
+          "description": "Explore the main attractions",
+          "activities": [
+            "Sightseeing"
+          ]
+        }
+      ],
+      "included": [
+        "Flights",
+        "Hotels",
+        "Meals",
+        "Transfers"
+      ],
+      "excluded": [
+        "Visa",
+        "Personal Expenses"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=500",
+      "galleryImages": [],
+      "availableFrom": "2026-04-05T00:00:00.000Z",
+      "availableTo": "2026-04-19T00:00:00.000Z",
+      "seatsAvailable": 25,
+      "rating": 4.6250737605675685,
+      "totalReviews": 349,
+      "status": "Active"
+    },
+    {
+      "packageId": "PKG-6220",
+      "packageTitle": "Amazing Maldives Getaway",
+      "destination": "Maldives",
+      "country": "India",
+      "city": "Maldives",
+      "duration": "4N/9D",
+      "category": "Holiday",
+      "pricePerPerson": 92121,
+      "originalPrice": 115152,
+      "discount": 20,
+      "currency": "INR",
+      "startLocation": "Delhi",
+      "transportType": "Flight + Cab",
+      "hotelType": "5 Star",
+      "mealsIncluded": "Breakfast & Dinner",
+      "highlights": [
+        "Sightseeing",
+        "Transfers",
+        "Luxury Stay"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival",
+          "description": "Arrive and relax",
+          "activities": [
+            "Check-in"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "City Tour",
+          "description": "Explore the main attractions",
+          "activities": [
+            "Sightseeing"
+          ]
+        }
+      ],
+      "included": [
+        "Flights",
+        "Hotels",
+        "Meals",
+        "Transfers"
+      ],
+      "excluded": [
+        "Visa",
+        "Personal Expenses"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=500",
+      "galleryImages": [],
+      "availableFrom": "2026-04-05T00:00:00.000Z",
+      "availableTo": "2026-04-19T00:00:00.000Z",
+      "seatsAvailable": 15,
+      "rating": 4.847722808048589,
+      "totalReviews": 240,
+      "status": "Active"
+    },
+    {
+      "packageId": "PKG-7290",
+      "packageTitle": "Amazing Bali Getaway",
+      "destination": "Bali",
+      "country": "Indonesia",
+      "city": "Bali",
+      "duration": "7N/9D",
+      "category": "Honeymoon",
+      "pricePerPerson": 113503,
+      "originalPrice": 141879,
+      "discount": 20,
+      "currency": "INR",
+      "startLocation": "Delhi",
+      "transportType": "Flight + Cab",
+      "hotelType": "5 Star",
+      "mealsIncluded": "Breakfast & Dinner",
+      "highlights": [
+        "Sightseeing",
+        "Transfers",
+        "Luxury Stay"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival",
+          "description": "Arrive and relax",
+          "activities": [
+            "Check-in"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "City Tour",
+          "description": "Explore the main attractions",
+          "activities": [
+            "Sightseeing"
+          ]
+        }
+      ],
+      "included": [
+        "Flights",
+        "Hotels",
+        "Meals",
+        "Transfers"
+      ],
+      "excluded": [
+        "Visa",
+        "Personal Expenses"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+      "galleryImages": [],
+      "availableFrom": "2026-04-05T00:00:00.000Z",
+      "availableTo": "2026-04-19T00:00:00.000Z",
+      "seatsAvailable": 8,
+      "rating": 4.210630462976999,
+      "totalReviews": 226,
+      "status": "Active"
+    },
+    {
+      "packageId": "PKG-1342",
+      "packageTitle": "Amazing Rajasthan Getaway",
+      "destination": "Rajasthan",
+      "country": "India",
+      "city": "Rajasthan",
+      "duration": "4N/9D",
+      "category": "Honeymoon",
+      "pricePerPerson": 28349,
+      "originalPrice": 35437,
+      "discount": 20,
+      "currency": "INR",
+      "startLocation": "Delhi",
+      "transportType": "Flight + Cab",
+      "hotelType": "4 Star",
+      "mealsIncluded": "Breakfast & Dinner",
+      "highlights": [
+        "Sightseeing",
+        "Transfers",
+        "Luxury Stay"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival",
+          "description": "Arrive and relax",
+          "activities": [
+            "Check-in"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "City Tour",
+          "description": "Explore the main attractions",
+          "activities": [
+            "Sightseeing"
+          ]
+        }
+      ],
+      "included": [
+        "Flights",
+        "Hotels",
+        "Meals",
+        "Transfers"
+      ],
+      "excluded": [
+        "Visa",
+        "Personal Expenses"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=500",
+      "galleryImages": [],
+      "availableFrom": "2026-04-05T00:00:00.000Z",
+      "availableTo": "2026-04-19T00:00:00.000Z",
+      "seatsAvailable": 15,
+      "rating": 4.992584068247954,
+      "totalReviews": 130,
+      "status": "Active"
+    },
+    {
+      "packageId": "PKG-7977",
+      "packageTitle": "Amazing Europe Getaway",
+      "destination": "Europe",
+      "country": "Multiple",
+      "city": "Europe",
+      "duration": "9N/7D",
+      "category": "Holiday",
+      "pricePerPerson": 51906,
+      "originalPrice": 64883,
+      "discount": 20,
+      "currency": "INR",
+      "startLocation": "Delhi",
+      "transportType": "Flight + Cab",
+      "hotelType": "3 Star",
+      "mealsIncluded": "Breakfast & Dinner",
+      "highlights": [
+        "Sightseeing",
+        "Transfers",
+        "Luxury Stay"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival",
+          "description": "Arrive and relax",
+          "activities": [
+            "Check-in"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "City Tour",
+          "description": "Explore the main attractions",
+          "activities": [
+            "Sightseeing"
+          ]
+        }
+      ],
+      "included": [
+        "Flights",
+        "Hotels",
+        "Meals",
+        "Transfers"
+      ],
+      "excluded": [
+        "Visa",
+        "Personal Expenses"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+      "galleryImages": [],
+      "availableFrom": "2026-04-05T00:00:00.000Z",
+      "availableTo": "2026-04-19T00:00:00.000Z",
+      "seatsAvailable": 5,
+      "rating": 4.969977307723151,
+      "totalReviews": 449,
+      "status": "Active"
+    }
+  ],
+  "offers": [
+    {
+      "title": "Summer Flight Sale",
+      "description": "Get Flat 20% off on domestic flights.",
+      "promoCode": "SUMMER20",
+      "discountType": "percentage",
+      "discountValue": 20,
+      "minBookingAmount": 3000,
+      "maxDiscount": 2000,
+      "validTill": "2026-05-01T00:00:00.000Z",
+      "category": "flights",
+      "imageUrl": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=500"
+    },
+    {
+      "title": "Hotel Bonanza",
+      "description": "Save Flat ₹1000 on luxury hotels.",
+      "promoCode": "HOTEL1K",
+      "discountType": "flat",
+      "discountValue": 1000,
+      "minBookingAmount": 5000,
+      "maxDiscount": 0,
+      "validTill": "2026-06-01T00:00:00.000Z",
+      "category": "hotels",
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500"
+    },
+    {
+      "title": "Package Deal",
+      "description": "10% off on all honeymoon packages.",
+      "promoCode": "HONEYMOON10",
+      "discountType": "percentage",
+      "discountValue": 10,
+      "minBookingAmount": 50000,
+      "maxDiscount": 10000,
+      "validTill": "2026-12-31T00:00:00.000Z",
+      "category": "packages",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500"
+    }
+  ]
+}

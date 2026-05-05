@@ -1,0 +1,3602 @@
+[
+    {
+        "name": "Hyatt Regency Udaipur",
+        "category": "Villa",
+        "location": {
+            "city": "Udaipur",
+            "address": "62 Main Road, Udaipur",
+            "state": "Gujarat",
+            "pincode": "382795"
+        },
+        "description": "Hyatt Regency Udaipur offers comfortable stay with modern amenities.",
+        "rating": 4.1,
+        "stars": 4,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,0",
+            "https://source.unsplash.com/400x300/?hotel,lobby,0"
+        ],
+        "roomTypes": [
+            {
+                "type": "Executive",
+                "pricePerNight": 3443,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 6626,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Wi-Fi",
+                    "TV",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 8789,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 36,
+        "availableRooms": 11,
+        "amenities": [
+            "Restaurant",
+            "Swimming Pool",
+            "Room Service",
+            "Wi-Fi",
+            "Spa"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918551892247",
+            "email": "info0@hotel.com",
+            "website": "https://hotel0.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Lemon Tree Vadodara",
+        "category": "Villa",
+        "location": {
+            "city": "Vadodara",
+            "address": "29 Main Road, Vadodara",
+            "state": "Gujarat",
+            "pincode": "382015"
+        },
+        "description": "Lemon Tree Vadodara offers comfortable stay with modern amenities.",
+        "rating": 4.0,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,1",
+            "https://source.unsplash.com/400x300/?hotel,lobby,1"
+        ],
+        "roomTypes": [
+            {
+                "type": "Executive",
+                "pricePerNight": 7167,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 10897,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "TV",
+                    "AC",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 7661,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Wi-Fi",
+                    "TV",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 64,
+        "availableRooms": 22,
+        "amenities": [
+            "AC",
+            "Wi-Fi",
+            "Parking",
+            "Gym",
+            "Laundry"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918643372394",
+            "email": "info1@hotel.com",
+            "website": "https://hotel1.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "ITC Grand Mumbai",
+        "category": "Boutique Hotel",
+        "location": {
+            "city": "Mumbai",
+            "address": "14 Main Road, Mumbai",
+            "state": "Gujarat",
+            "pincode": "385554"
+        },
+        "description": "ITC Grand Mumbai offers comfortable stay with modern amenities.",
+        "rating": 5.0,
+        "stars": 4,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,2",
+            "https://source.unsplash.com/400x300/?hotel,lobby,2"
+        ],
+        "roomTypes": [
+            {
+                "type": "Double",
+                "pricePerNight": 8672,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 7880,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 11606,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "TV",
+                    "AC",
+                    "Wi-Fi"
+                ]
+            }
+        ],
+        "totalRooms": 61,
+        "availableRooms": 58,
+        "amenities": [
+            "Room Service",
+            "Swimming Pool",
+            "Spa",
+            "Parking",
+            "AC"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919307716396",
+            "email": "info2@hotel.com",
+            "website": "https://hotel2.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "ITC Grand Delhi",
+        "category": "Villa",
+        "location": {
+            "city": "Delhi",
+            "address": "179 Main Road, Delhi",
+            "state": "Gujarat",
+            "pincode": "393739"
+        },
+        "description": "ITC Grand Delhi offers comfortable stay with modern amenities.",
+        "rating": 4.3,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,3",
+            "https://source.unsplash.com/400x300/?hotel,lobby,3"
+        ],
+        "roomTypes": [
+            {
+                "type": "Family",
+                "pricePerNight": 7318,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "AC",
+                    "TV",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 8080,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "TV",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 11540,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            }
+        ],
+        "totalRooms": 123,
+        "availableRooms": 16,
+        "amenities": [
+            "Gym",
+            "AC",
+            "Parking",
+            "Swimming Pool",
+            "Spa"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919701732512",
+            "email": "info3@hotel.com",
+            "website": "https://hotel3.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Radisson Blu Ahmedabad",
+        "category": "Villa",
+        "location": {
+            "city": "Ahmedabad",
+            "address": "14 Main Road, Ahmedabad",
+            "state": "Gujarat",
+            "pincode": "391125"
+        },
+        "description": "Radisson Blu Ahmedabad offers comfortable stay with modern amenities.",
+        "rating": 4.4,
+        "stars": 4,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,4",
+            "https://source.unsplash.com/400x300/?hotel,lobby,4"
+        ],
+        "roomTypes": [
+            {
+                "type": "Double",
+                "pricePerNight": 10203,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 8856,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 9578,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "AC",
+                    "Mini Bar",
+                    "TV"
+                ]
+            }
+        ],
+        "totalRooms": 118,
+        "availableRooms": 37,
+        "amenities": [
+            "Spa",
+            "Parking",
+            "AC",
+            "Room Service",
+            "Laundry"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918942029718",
+            "email": "info4@hotel.com",
+            "website": "https://hotel4.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Lemon Tree Mumbai",
+        "category": "Hotel",
+        "location": {
+            "city": "Mumbai",
+            "address": "35 Main Road, Mumbai",
+            "state": "Gujarat",
+            "pincode": "385706"
+        },
+        "description": "Lemon Tree Mumbai offers comfortable stay with modern amenities.",
+        "rating": 3.2,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,5",
+            "https://source.unsplash.com/400x300/?hotel,lobby,5"
+        ],
+        "roomTypes": [
+            {
+                "type": "Single",
+                "pricePerNight": 6008,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "TV",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 11814,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Mini Bar",
+                    "TV",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Deluxe",
+                "pricePerNight": 3734,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "TV",
+                    "Wi-Fi",
+                    "AC"
+                ]
+            }
+        ],
+        "totalRooms": 56,
+        "availableRooms": 5,
+        "amenities": [
+            "Spa",
+            "AC",
+            "Room Service",
+            "Gym",
+            "Parking"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Limited",
+        "contactInfo": {
+            "phone": "+919026732153",
+            "email": "info5@hotel.com",
+            "website": "https://hotel5.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Taj Palace Jaipur",
+        "category": "Apartment",
+        "location": {
+            "city": "Jaipur",
+            "address": "183 Main Road, Jaipur",
+            "state": "Gujarat",
+            "pincode": "380861"
+        },
+        "description": "Taj Palace Jaipur offers comfortable stay with modern amenities.",
+        "rating": 4.3,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,6",
+            "https://source.unsplash.com/400x300/?hotel,lobby,6"
+        ],
+        "roomTypes": [
+            {
+                "type": "Executive",
+                "pricePerNight": 10410,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "TV",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 3803,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "Wi-Fi",
+                    "TV",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 6685,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Wi-Fi",
+                    "Mini Bar",
+                    "TV"
+                ]
+            }
+        ],
+        "totalRooms": 46,
+        "availableRooms": 38,
+        "amenities": [
+            "Wi-Fi",
+            "Room Service",
+            "Laundry",
+            "Gym",
+            "Parking"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918182948656",
+            "email": "info6@hotel.com",
+            "website": "https://hotel6.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Marriott Ahmedabad",
+        "category": "Hotel",
+        "location": {
+            "city": "Ahmedabad",
+            "address": "62 Main Road, Ahmedabad",
+            "state": "Gujarat",
+            "pincode": "386830"
+        },
+        "description": "Marriott Ahmedabad offers comfortable stay with modern amenities.",
+        "rating": 4.9,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,7",
+            "https://source.unsplash.com/400x300/?hotel,lobby,7"
+        ],
+        "roomTypes": [
+            {
+                "type": "Single",
+                "pricePerNight": 5339,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 10912,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "AC",
+                    "TV",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 6771,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Mini Bar",
+                    "AC",
+                    "TV"
+                ]
+            }
+        ],
+        "totalRooms": 68,
+        "availableRooms": 26,
+        "amenities": [
+            "Room Service",
+            "Parking",
+            "Laundry",
+            "AC",
+            "Gym"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918714154094",
+            "email": "info7@hotel.com",
+            "website": "https://hotel7.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Taj Palace Udaipur",
+        "category": "Hotel",
+        "location": {
+            "city": "Udaipur",
+            "address": "67 Main Road, Udaipur",
+            "state": "Gujarat",
+            "pincode": "393329"
+        },
+        "description": "Taj Palace Udaipur offers comfortable stay with modern amenities.",
+        "rating": 3.3,
+        "stars": 4,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,8",
+            "https://source.unsplash.com/400x300/?hotel,lobby,8"
+        ],
+        "roomTypes": [
+            {
+                "type": "Executive",
+                "pricePerNight": 10496,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Mini Bar",
+                    "TV",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 8304,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 4457,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "TV",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 23,
+        "availableRooms": 10,
+        "amenities": [
+            "Wi-Fi",
+            "Gym",
+            "Swimming Pool",
+            "Parking",
+            "Restaurant"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Limited",
+        "contactInfo": {
+            "phone": "+918910657046",
+            "email": "info8@hotel.com",
+            "website": "https://hotel8.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Radisson Blu Goa",
+        "category": "Apartment",
+        "location": {
+            "city": "Goa",
+            "address": "53 Main Road, Goa",
+            "state": "Gujarat",
+            "pincode": "392969"
+        },
+        "description": "Radisson Blu Goa offers comfortable stay with modern amenities.",
+        "rating": 4.7,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,9",
+            "https://source.unsplash.com/400x300/?hotel,lobby,9"
+        ],
+        "roomTypes": [
+            {
+                "type": "Family",
+                "pricePerNight": 4702,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "AC",
+                    "TV",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 6415,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 5418,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "TV",
+                    "AC"
+                ]
+            }
+        ],
+        "totalRooms": 23,
+        "availableRooms": 6,
+        "amenities": [
+            "AC",
+            "Room Service",
+            "Wi-Fi",
+            "Restaurant",
+            "Spa"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Limited",
+        "contactInfo": {
+            "phone": "+919274011514",
+            "email": "info9@hotel.com",
+            "website": "https://hotel9.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Taj Palace Ahmedabad",
+        "category": "Apartment",
+        "location": {
+            "city": "Ahmedabad",
+            "address": "128 Main Road, Ahmedabad",
+            "state": "Gujarat",
+            "pincode": "381768"
+        },
+        "description": "Taj Palace Ahmedabad offers comfortable stay with modern amenities.",
+        "rating": 4.7,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,10",
+            "https://source.unsplash.com/400x300/?hotel,lobby,10"
+        ],
+        "roomTypes": [
+            {
+                "type": "Executive",
+                "pricePerNight": 6326,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 5357,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Wi-Fi",
+                    "Mini Bar",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 11443,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "TV",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 24,
+        "availableRooms": 1,
+        "amenities": [
+            "Laundry",
+            "Parking",
+            "Restaurant",
+            "Wi-Fi",
+            "Spa"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Limited",
+        "contactInfo": {
+            "phone": "+917069392066",
+            "email": "info10@hotel.com",
+            "website": "https://hotel10.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Oberoi Grand Ahmedabad",
+        "category": "Hotel",
+        "location": {
+            "city": "Ahmedabad",
+            "address": "32 Main Road, Ahmedabad",
+            "state": "Gujarat",
+            "pincode": "395542"
+        },
+        "description": "Oberoi Grand Ahmedabad offers comfortable stay with modern amenities.",
+        "rating": 4.3,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,11",
+            "https://source.unsplash.com/400x300/?hotel,lobby,11"
+        ],
+        "roomTypes": [
+            {
+                "type": "Single",
+                "pricePerNight": 9983,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 4865,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 3802,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "AC",
+                    "Mini Bar",
+                    "TV"
+                ]
+            }
+        ],
+        "totalRooms": 91,
+        "availableRooms": 34,
+        "amenities": [
+            "Wi-Fi",
+            "Room Service",
+            "Gym",
+            "Restaurant",
+            "Spa"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918628907947",
+            "email": "info11@hotel.com",
+            "website": "https://hotel11.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Taj Palace Goa",
+        "category": "Boutique Hotel",
+        "location": {
+            "city": "Goa",
+            "address": "135 Main Road, Goa",
+            "state": "Gujarat",
+            "pincode": "386123"
+        },
+        "description": "Taj Palace Goa offers comfortable stay with modern amenities.",
+        "rating": 4.3,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,12",
+            "https://source.unsplash.com/400x300/?hotel,lobby,12"
+        ],
+        "roomTypes": [
+            {
+                "type": "Double",
+                "pricePerNight": 5765,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Wi-Fi",
+                    "TV",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 9520,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 1510,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "TV",
+                    "AC",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 77,
+        "availableRooms": 19,
+        "amenities": [
+            "Parking",
+            "Swimming Pool",
+            "Wi-Fi",
+            "AC",
+            "Room Service"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919491259418",
+            "email": "info12@hotel.com",
+            "website": "https://hotel12.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Lemon Tree Vadodara",
+        "category": "Boutique Hotel",
+        "location": {
+            "city": "Vadodara",
+            "address": "30 Main Road, Vadodara",
+            "state": "Gujarat",
+            "pincode": "394493"
+        },
+        "description": "Lemon Tree Vadodara offers comfortable stay with modern amenities.",
+        "rating": 4.3,
+        "stars": 4,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,13",
+            "https://source.unsplash.com/400x300/?hotel,lobby,13"
+        ],
+        "roomTypes": [
+            {
+                "type": "Double",
+                "pricePerNight": 3869,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "AC",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 9214,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 4941,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 41,
+        "availableRooms": 39,
+        "amenities": [
+            "Gym",
+            "Wi-Fi",
+            "Parking",
+            "Laundry",
+            "Restaurant"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918474562970",
+            "email": "info13@hotel.com",
+            "website": "https://hotel13.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Lemon Tree Jaipur",
+        "category": "Hotel",
+        "location": {
+            "city": "Jaipur",
+            "address": "124 Main Road, Jaipur",
+            "state": "Gujarat",
+            "pincode": "388320"
+        },
+        "description": "Lemon Tree Jaipur offers comfortable stay with modern amenities.",
+        "rating": 3.9,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,14",
+            "https://source.unsplash.com/400x300/?hotel,lobby,14"
+        ],
+        "roomTypes": [
+            {
+                "type": "Suite",
+                "pricePerNight": 3819,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Mini Bar",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 6910,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Wi-Fi",
+                    "TV",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Deluxe",
+                "pricePerNight": 7775,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "Wi-Fi",
+                    "TV",
+                    "AC"
+                ]
+            }
+        ],
+        "totalRooms": 34,
+        "availableRooms": 33,
+        "amenities": [
+            "Spa",
+            "AC",
+            "Room Service",
+            "Laundry",
+            "Parking"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919385523641",
+            "email": "info14@hotel.com",
+            "website": "https://hotel14.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Oberoi Grand Delhi",
+        "category": "Hotel",
+        "location": {
+            "city": "Delhi",
+            "address": "63 Main Road, Delhi",
+            "state": "Gujarat",
+            "pincode": "399202"
+        },
+        "description": "Oberoi Grand Delhi offers comfortable stay with modern amenities.",
+        "rating": 3.9,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,15",
+            "https://source.unsplash.com/400x300/?hotel,lobby,15"
+        ],
+        "roomTypes": [
+            {
+                "type": "Family",
+                "pricePerNight": 5234,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "AC",
+                    "Mini Bar",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 11903,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "TV",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 3192,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Mini Bar",
+                    "TV",
+                    "Wi-Fi"
+                ]
+            }
+        ],
+        "totalRooms": 66,
+        "availableRooms": 18,
+        "amenities": [
+            "Gym",
+            "Parking",
+            "Room Service",
+            "Wi-Fi",
+            "Laundry"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917801084515",
+            "email": "info15@hotel.com",
+            "website": "https://hotel15.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Marriott Udaipur",
+        "category": "Boutique Hotel",
+        "location": {
+            "city": "Udaipur",
+            "address": "66 Main Road, Udaipur",
+            "state": "Gujarat",
+            "pincode": "392624"
+        },
+        "description": "Marriott Udaipur offers comfortable stay with modern amenities.",
+        "rating": 3.6,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,16",
+            "https://source.unsplash.com/400x300/?hotel,lobby,16"
+        ],
+        "roomTypes": [
+            {
+                "type": "Double",
+                "pricePerNight": 6814,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Wi-Fi",
+                    "Mini Bar",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 6049,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Wi-Fi",
+                    "TV",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 4430,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Wi-Fi",
+                    "TV",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 118,
+        "availableRooms": 60,
+        "amenities": [
+            "Room Service",
+            "AC",
+            "Laundry",
+            "Parking",
+            "Wi-Fi"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918069195961",
+            "email": "info16@hotel.com",
+            "website": "https://hotel16.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Radisson Blu Jaipur",
+        "category": "Villa",
+        "location": {
+            "city": "Jaipur",
+            "address": "117 Main Road, Jaipur",
+            "state": "Gujarat",
+            "pincode": "399268"
+        },
+        "description": "Radisson Blu Jaipur offers comfortable stay with modern amenities.",
+        "rating": 4.6,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,17",
+            "https://source.unsplash.com/400x300/?hotel,lobby,17"
+        ],
+        "roomTypes": [
+            {
+                "type": "Family",
+                "pricePerNight": 10839,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "AC",
+                    "Mini Bar",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Deluxe",
+                "pricePerNight": 10567,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "Mini Bar",
+                    "TV",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 1932,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            }
+        ],
+        "totalRooms": 81,
+        "availableRooms": 61,
+        "amenities": [
+            "Room Service",
+            "Gym",
+            "Parking",
+            "Laundry",
+            "Spa"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917760759303",
+            "email": "info17@hotel.com",
+            "website": "https://hotel17.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "ITC Grand Mumbai",
+        "category": "Apartment",
+        "location": {
+            "city": "Mumbai",
+            "address": "180 Main Road, Mumbai",
+            "state": "Gujarat",
+            "pincode": "386423"
+        },
+        "description": "ITC Grand Mumbai offers comfortable stay with modern amenities.",
+        "rating": 4.6,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,18",
+            "https://source.unsplash.com/400x300/?hotel,lobby,18"
+        ],
+        "roomTypes": [
+            {
+                "type": "Double",
+                "pricePerNight": 11152,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 9874,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Deluxe",
+                "pricePerNight": 5970,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "TV"
+                ]
+            }
+        ],
+        "totalRooms": 88,
+        "availableRooms": 41,
+        "amenities": [
+            "Laundry",
+            "AC",
+            "Restaurant",
+            "Parking",
+            "Spa"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917762694419",
+            "email": "info18@hotel.com",
+            "website": "https://hotel18.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "ITC Grand Udaipur",
+        "category": "Resort",
+        "location": {
+            "city": "Udaipur",
+            "address": "9 Main Road, Udaipur",
+            "state": "Gujarat",
+            "pincode": "386969"
+        },
+        "description": "ITC Grand Udaipur offers comfortable stay with modern amenities.",
+        "rating": 3.9,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,19",
+            "https://source.unsplash.com/400x300/?hotel,lobby,19"
+        ],
+        "roomTypes": [
+            {
+                "type": "Family",
+                "pricePerNight": 3444,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 7187,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "TV",
+                    "AC",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 11844,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "TV",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 33,
+        "availableRooms": 9,
+        "amenities": [
+            "Gym",
+            "Room Service",
+            "Swimming Pool",
+            "Spa",
+            "Wi-Fi"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Limited",
+        "contactInfo": {
+            "phone": "+919514747688",
+            "email": "info19@hotel.com",
+            "website": "https://hotel19.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Oberoi Grand Ahmedabad",
+        "category": "Hotel",
+        "location": {
+            "city": "Ahmedabad",
+            "address": "1 Main Road, Ahmedabad",
+            "state": "Gujarat",
+            "pincode": "388882"
+        },
+        "description": "Oberoi Grand Ahmedabad offers comfortable stay with modern amenities.",
+        "rating": 4.3,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,20",
+            "https://source.unsplash.com/400x300/?hotel,lobby,20"
+        ],
+        "roomTypes": [
+            {
+                "type": "Deluxe",
+                "pricePerNight": 7129,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 9934,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 8493,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Mini Bar",
+                    "AC",
+                    "Wi-Fi"
+                ]
+            }
+        ],
+        "totalRooms": 73,
+        "availableRooms": 73,
+        "amenities": [
+            "Parking",
+            "Gym",
+            "AC",
+            "Restaurant",
+            "Laundry"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918024031432",
+            "email": "info20@hotel.com",
+            "website": "https://hotel20.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Hyatt Regency Delhi",
+        "category": "Resort",
+        "location": {
+            "city": "Delhi",
+            "address": "6 Main Road, Delhi",
+            "state": "Gujarat",
+            "pincode": "385945"
+        },
+        "description": "Hyatt Regency Delhi offers comfortable stay with modern amenities.",
+        "rating": 4.7,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,21",
+            "https://source.unsplash.com/400x300/?hotel,lobby,21"
+        ],
+        "roomTypes": [
+            {
+                "type": "Single",
+                "pricePerNight": 3678,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Mini Bar",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 4737,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Wi-Fi",
+                    "Mini Bar",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 2418,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "TV",
+                    "AC",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 133,
+        "availableRooms": 27,
+        "amenities": [
+            "Parking",
+            "Spa",
+            "Room Service",
+            "Gym",
+            "Wi-Fi"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918452427540",
+            "email": "info21@hotel.com",
+            "website": "https://hotel21.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Lemon Tree Delhi",
+        "category": "Boutique Hotel",
+        "location": {
+            "city": "Delhi",
+            "address": "79 Main Road, Delhi",
+            "state": "Gujarat",
+            "pincode": "387718"
+        },
+        "description": "Lemon Tree Delhi offers comfortable stay with modern amenities.",
+        "rating": 4.5,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,22",
+            "https://source.unsplash.com/400x300/?hotel,lobby,22"
+        ],
+        "roomTypes": [
+            {
+                "type": "Single",
+                "pricePerNight": 4777,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "Mini Bar",
+                    "TV",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 11653,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 5749,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            }
+        ],
+        "totalRooms": 88,
+        "availableRooms": 28,
+        "amenities": [
+            "AC",
+            "Restaurant",
+            "Wi-Fi",
+            "Parking",
+            "Gym"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917314432771",
+            "email": "info22@hotel.com",
+            "website": "https://hotel22.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Hyatt Regency Jaipur",
+        "category": "Villa",
+        "location": {
+            "city": "Jaipur",
+            "address": "84 Main Road, Jaipur",
+            "state": "Gujarat",
+            "pincode": "391554"
+        },
+        "description": "Hyatt Regency Jaipur offers comfortable stay with modern amenities.",
+        "rating": 3.0,
+        "stars": 4,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,23",
+            "https://source.unsplash.com/400x300/?hotel,lobby,23"
+        ],
+        "roomTypes": [
+            {
+                "type": "Suite",
+                "pricePerNight": 3317,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Mini Bar",
+                    "TV",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 9757,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 5684,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            }
+        ],
+        "totalRooms": 62,
+        "availableRooms": 49,
+        "amenities": [
+            "Wi-Fi",
+            "Spa",
+            "Room Service",
+            "Swimming Pool",
+            "Restaurant"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919468924600",
+            "email": "info23@hotel.com",
+            "website": "https://hotel23.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Hyatt Regency Jaipur",
+        "category": "Apartment",
+        "location": {
+            "city": "Jaipur",
+            "address": "61 Main Road, Jaipur",
+            "state": "Gujarat",
+            "pincode": "382746"
+        },
+        "description": "Hyatt Regency Jaipur offers comfortable stay with modern amenities.",
+        "rating": 3.6,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,24",
+            "https://source.unsplash.com/400x300/?hotel,lobby,24"
+        ],
+        "roomTypes": [
+            {
+                "type": "Family",
+                "pricePerNight": 3259,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "TV",
+                    "AC",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 10626,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "Mini Bar",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 4769,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            }
+        ],
+        "totalRooms": 104,
+        "availableRooms": 65,
+        "amenities": [
+            "Room Service",
+            "Swimming Pool",
+            "Gym",
+            "Wi-Fi",
+            "Parking"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918366990394",
+            "email": "info24@hotel.com",
+            "website": "https://hotel24.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Hyatt Regency Jaipur",
+        "category": "Resort",
+        "location": {
+            "city": "Jaipur",
+            "address": "43 Main Road, Jaipur",
+            "state": "Gujarat",
+            "pincode": "395676"
+        },
+        "description": "Hyatt Regency Jaipur offers comfortable stay with modern amenities.",
+        "rating": 3.1,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,25",
+            "https://source.unsplash.com/400x300/?hotel,lobby,25"
+        ],
+        "roomTypes": [
+            {
+                "type": "Deluxe",
+                "pricePerNight": 4343,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Wi-Fi",
+                    "Mini Bar",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 10577,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 3801,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 22,
+        "availableRooms": 15,
+        "amenities": [
+            "Spa",
+            "Room Service",
+            "Laundry",
+            "Parking",
+            "AC"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919999209448",
+            "email": "info25@hotel.com",
+            "website": "https://hotel25.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Lemon Tree Jaipur",
+        "category": "Boutique Hotel",
+        "location": {
+            "city": "Jaipur",
+            "address": "55 Main Road, Jaipur",
+            "state": "Gujarat",
+            "pincode": "383932"
+        },
+        "description": "Lemon Tree Jaipur offers comfortable stay with modern amenities.",
+        "rating": 4.0,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,26",
+            "https://source.unsplash.com/400x300/?hotel,lobby,26"
+        ],
+        "roomTypes": [
+            {
+                "type": "Executive",
+                "pricePerNight": 10686,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Wi-Fi",
+                    "TV",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 8932,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "TV",
+                    "Wi-Fi",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 11975,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "TV",
+                    "Wi-Fi"
+                ]
+            }
+        ],
+        "totalRooms": 40,
+        "availableRooms": 9,
+        "amenities": [
+            "Parking",
+            "Restaurant",
+            "Gym",
+            "Swimming Pool",
+            "Laundry"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Limited",
+        "contactInfo": {
+            "phone": "+919077139312",
+            "email": "info26@hotel.com",
+            "website": "https://hotel26.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "ITC Grand Delhi",
+        "category": "Apartment",
+        "location": {
+            "city": "Delhi",
+            "address": "77 Main Road, Delhi",
+            "state": "Gujarat",
+            "pincode": "382571"
+        },
+        "description": "ITC Grand Delhi offers comfortable stay with modern amenities.",
+        "rating": 4.4,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,27",
+            "https://source.unsplash.com/400x300/?hotel,lobby,27"
+        ],
+        "roomTypes": [
+            {
+                "type": "Executive",
+                "pricePerNight": 4999,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "TV",
+                    "Wi-Fi",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 4248,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "Wi-Fi",
+                    "Mini Bar",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 1775,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "TV",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 102,
+        "availableRooms": 29,
+        "amenities": [
+            "AC",
+            "Laundry",
+            "Gym",
+            "Swimming Pool",
+            "Wi-Fi"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919955467731",
+            "email": "info27@hotel.com",
+            "website": "https://hotel27.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Marriott Jaipur",
+        "category": "Hotel",
+        "location": {
+            "city": "Jaipur",
+            "address": "154 Main Road, Jaipur",
+            "state": "Gujarat",
+            "pincode": "398657"
+        },
+        "description": "Marriott Jaipur offers comfortable stay with modern amenities.",
+        "rating": 4.6,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,28",
+            "https://source.unsplash.com/400x300/?hotel,lobby,28"
+        ],
+        "roomTypes": [
+            {
+                "type": "Family",
+                "pricePerNight": 6023,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 7994,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 4266,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            }
+        ],
+        "totalRooms": 124,
+        "availableRooms": 41,
+        "amenities": [
+            "Parking",
+            "Restaurant",
+            "AC",
+            "Gym",
+            "Swimming Pool"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917673882665",
+            "email": "info28@hotel.com",
+            "website": "https://hotel28.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Hyatt Regency Udaipur",
+        "category": "Resort",
+        "location": {
+            "city": "Udaipur",
+            "address": "88 Main Road, Udaipur",
+            "state": "Gujarat",
+            "pincode": "392645"
+        },
+        "description": "Hyatt Regency Udaipur offers comfortable stay with modern amenities.",
+        "rating": 4.2,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,29",
+            "https://source.unsplash.com/400x300/?hotel,lobby,29"
+        ],
+        "roomTypes": [
+            {
+                "type": "Executive",
+                "pricePerNight": 7285,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "AC",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 11356,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 9294,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "AC"
+                ]
+            }
+        ],
+        "totalRooms": 90,
+        "availableRooms": 19,
+        "amenities": [
+            "Parking",
+            "Gym",
+            "Spa",
+            "Restaurant",
+            "Swimming Pool"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918461861463",
+            "email": "info29@hotel.com",
+            "website": "https://hotel29.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Oberoi Grand Vadodara",
+        "category": "Hotel",
+        "location": {
+            "city": "Vadodara",
+            "address": "172 Main Road, Vadodara",
+            "state": "Gujarat",
+            "pincode": "398529"
+        },
+        "description": "Oberoi Grand Vadodara offers comfortable stay with modern amenities.",
+        "rating": 4.4,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,30",
+            "https://source.unsplash.com/400x300/?hotel,lobby,30"
+        ],
+        "roomTypes": [
+            {
+                "type": "Single",
+                "pricePerNight": 8283,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 8803,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "AC",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 11927,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Mini Bar",
+                    "TV",
+                    "Wi-Fi"
+                ]
+            }
+        ],
+        "totalRooms": 89,
+        "availableRooms": 72,
+        "amenities": [
+            "Spa",
+            "Gym",
+            "Laundry",
+            "Room Service",
+            "Restaurant"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917735884878",
+            "email": "info30@hotel.com",
+            "website": "https://hotel30.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Taj Palace Vadodara",
+        "category": "Resort",
+        "location": {
+            "city": "Vadodara",
+            "address": "183 Main Road, Vadodara",
+            "state": "Gujarat",
+            "pincode": "389523"
+        },
+        "description": "Taj Palace Vadodara offers comfortable stay with modern amenities.",
+        "rating": 4.9,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,31",
+            "https://source.unsplash.com/400x300/?hotel,lobby,31"
+        ],
+        "roomTypes": [
+            {
+                "type": "Family",
+                "pricePerNight": 4513,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 9331,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "AC",
+                    "TV",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 4968,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            }
+        ],
+        "totalRooms": 71,
+        "availableRooms": 27,
+        "amenities": [
+            "Gym",
+            "Restaurant",
+            "Room Service",
+            "Laundry",
+            "Wi-Fi"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918386931872",
+            "email": "info31@hotel.com",
+            "website": "https://hotel31.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Marriott Delhi",
+        "category": "Hotel",
+        "location": {
+            "city": "Delhi",
+            "address": "64 Main Road, Delhi",
+            "state": "Gujarat",
+            "pincode": "397365"
+        },
+        "description": "Marriott Delhi offers comfortable stay with modern amenities.",
+        "rating": 3.5,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,32",
+            "https://source.unsplash.com/400x300/?hotel,lobby,32"
+        ],
+        "roomTypes": [
+            {
+                "type": "Executive",
+                "pricePerNight": 7504,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 8869,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 2292,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "TV",
+                    "Wi-Fi",
+                    "AC"
+                ]
+            }
+        ],
+        "totalRooms": 33,
+        "availableRooms": 20,
+        "amenities": [
+            "Spa",
+            "Room Service",
+            "Parking",
+            "Wi-Fi",
+            "AC"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+918118620217",
+            "email": "info32@hotel.com",
+            "website": "https://hotel32.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Marriott Ahmedabad",
+        "category": "Villa",
+        "location": {
+            "city": "Ahmedabad",
+            "address": "187 Main Road, Ahmedabad",
+            "state": "Gujarat",
+            "pincode": "380634"
+        },
+        "description": "Marriott Ahmedabad offers comfortable stay with modern amenities.",
+        "rating": 3.9,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,33",
+            "https://source.unsplash.com/400x300/?hotel,lobby,33"
+        ],
+        "roomTypes": [
+            {
+                "type": "Single",
+                "pricePerNight": 5803,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "TV",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 11069,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 4213,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "AC",
+                    "Mini Bar",
+                    "TV"
+                ]
+            }
+        ],
+        "totalRooms": 27,
+        "availableRooms": 10,
+        "amenities": [
+            "Restaurant",
+            "Laundry",
+            "Swimming Pool",
+            "Room Service",
+            "Spa"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Limited",
+        "contactInfo": {
+            "phone": "+917533860250",
+            "email": "info33@hotel.com",
+            "website": "https://hotel33.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Oberoi Grand Delhi",
+        "category": "Villa",
+        "location": {
+            "city": "Delhi",
+            "address": "80 Main Road, Delhi",
+            "state": "Gujarat",
+            "pincode": "399411"
+        },
+        "description": "Oberoi Grand Delhi offers comfortable stay with modern amenities.",
+        "rating": 4.8,
+        "stars": 4,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,34",
+            "https://source.unsplash.com/400x300/?hotel,lobby,34"
+        ],
+        "roomTypes": [
+            {
+                "type": "Executive",
+                "pricePerNight": 2339,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "TV",
+                    "AC",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 4951,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "TV",
+                    "AC",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 2908,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 98,
+        "availableRooms": 85,
+        "amenities": [
+            "Spa",
+            "Wi-Fi",
+            "AC",
+            "Laundry",
+            "Room Service"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919538125524",
+            "email": "info34@hotel.com",
+            "website": "https://hotel34.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Radisson Blu Udaipur",
+        "category": "Resort",
+        "location": {
+            "city": "Udaipur",
+            "address": "142 Main Road, Udaipur",
+            "state": "Gujarat",
+            "pincode": "388878"
+        },
+        "description": "Radisson Blu Udaipur offers comfortable stay with modern amenities.",
+        "rating": 4.7,
+        "stars": 4,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,35",
+            "https://source.unsplash.com/400x300/?hotel,lobby,35"
+        ],
+        "roomTypes": [
+            {
+                "type": "Deluxe",
+                "pricePerNight": 8726,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 9844,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 3352,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "Wi-Fi",
+                    "Mini Bar",
+                    "AC"
+                ]
+            }
+        ],
+        "totalRooms": 37,
+        "availableRooms": 13,
+        "amenities": [
+            "Wi-Fi",
+            "Laundry",
+            "Spa",
+            "Gym",
+            "AC"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917144191136",
+            "email": "info35@hotel.com",
+            "website": "https://hotel35.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Radisson Blu Mumbai",
+        "category": "Resort",
+        "location": {
+            "city": "Mumbai",
+            "address": "43 Main Road, Mumbai",
+            "state": "Gujarat",
+            "pincode": "397633"
+        },
+        "description": "Radisson Blu Mumbai offers comfortable stay with modern amenities.",
+        "rating": 4.5,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,36",
+            "https://source.unsplash.com/400x300/?hotel,lobby,36"
+        ],
+        "roomTypes": [
+            {
+                "type": "Single",
+                "pricePerNight": 4918,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "Mini Bar",
+                    "AC",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 5546,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "Mini Bar",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Deluxe",
+                "pricePerNight": 10466,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "TV",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 79,
+        "availableRooms": 61,
+        "amenities": [
+            "Wi-Fi",
+            "Spa",
+            "Gym",
+            "Swimming Pool",
+            "Room Service"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917410712667",
+            "email": "info36@hotel.com",
+            "website": "https://hotel36.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Taj Palace Mumbai",
+        "category": "Hotel",
+        "location": {
+            "city": "Mumbai",
+            "address": "73 Main Road, Mumbai",
+            "state": "Gujarat",
+            "pincode": "384264"
+        },
+        "description": "Taj Palace Mumbai offers comfortable stay with modern amenities.",
+        "rating": 3.0,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,37",
+            "https://source.unsplash.com/400x300/?hotel,lobby,37"
+        ],
+        "roomTypes": [
+            {
+                "type": "Suite",
+                "pricePerNight": 6371,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "Mini Bar",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 6644,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 8562,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            }
+        ],
+        "totalRooms": 44,
+        "availableRooms": 11,
+        "amenities": [
+            "Wi-Fi",
+            "Laundry",
+            "Room Service",
+            "Parking",
+            "Swimming Pool"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919828898529",
+            "email": "info37@hotel.com",
+            "website": "https://hotel37.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Oberoi Grand Vadodara",
+        "category": "Resort",
+        "location": {
+            "city": "Vadodara",
+            "address": "140 Main Road, Vadodara",
+            "state": "Gujarat",
+            "pincode": "386896"
+        },
+        "description": "Oberoi Grand Vadodara offers comfortable stay with modern amenities.",
+        "rating": 4.9,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,38",
+            "https://source.unsplash.com/400x300/?hotel,lobby,38"
+        ],
+        "roomTypes": [
+            {
+                "type": "Suite",
+                "pricePerNight": 6125,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "TV",
+                    "AC",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Deluxe",
+                "pricePerNight": 7949,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "TV",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 3711,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "Mini Bar",
+                    "AC",
+                    "TV"
+                ]
+            }
+        ],
+        "totalRooms": 53,
+        "availableRooms": 35,
+        "amenities": [
+            "Gym",
+            "Laundry",
+            "Restaurant",
+            "AC",
+            "Spa"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919948447162",
+            "email": "info38@hotel.com",
+            "website": "https://hotel38.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Lemon Tree Goa",
+        "category": "Villa",
+        "location": {
+            "city": "Goa",
+            "address": "36 Main Road, Goa",
+            "state": "Gujarat",
+            "pincode": "391766"
+        },
+        "description": "Lemon Tree Goa offers comfortable stay with modern amenities.",
+        "rating": 3.9,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,39",
+            "https://source.unsplash.com/400x300/?hotel,lobby,39"
+        ],
+        "roomTypes": [
+            {
+                "type": "Suite",
+                "pricePerNight": 11483,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 9859,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "Mini Bar",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 6973,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "AC"
+                ]
+            }
+        ],
+        "totalRooms": 108,
+        "availableRooms": 17,
+        "amenities": [
+            "Restaurant",
+            "Wi-Fi",
+            "Gym",
+            "Parking",
+            "Swimming Pool"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917897127217",
+            "email": "info39@hotel.com",
+            "website": "https://hotel39.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "ITC Grand Goa",
+        "category": "Boutique Hotel",
+        "location": {
+            "city": "Goa",
+            "address": "18 Main Road, Goa",
+            "state": "Gujarat",
+            "pincode": "398826"
+        },
+        "description": "ITC Grand Goa offers comfortable stay with modern amenities.",
+        "rating": 4.2,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,40",
+            "https://source.unsplash.com/400x300/?hotel,lobby,40"
+        ],
+        "roomTypes": [
+            {
+                "type": "Deluxe",
+                "pricePerNight": 6260,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "TV",
+                    "Wi-Fi",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 2316,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 7319,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "AC",
+                    "Wi-Fi"
+                ]
+            }
+        ],
+        "totalRooms": 141,
+        "availableRooms": 120,
+        "amenities": [
+            "Spa",
+            "Laundry",
+            "Wi-Fi",
+            "Swimming Pool",
+            "AC"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919791109397",
+            "email": "info40@hotel.com",
+            "website": "https://hotel40.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Lemon Tree Mumbai",
+        "category": "Villa",
+        "location": {
+            "city": "Mumbai",
+            "address": "63 Main Road, Mumbai",
+            "state": "Gujarat",
+            "pincode": "384526"
+        },
+        "description": "Lemon Tree Mumbai offers comfortable stay with modern amenities.",
+        "rating": 4.2,
+        "stars": 4,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,41",
+            "https://source.unsplash.com/400x300/?hotel,lobby,41"
+        ],
+        "roomTypes": [
+            {
+                "type": "Double",
+                "pricePerNight": 6645,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Wi-Fi",
+                    "Mini Bar",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 2308,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 2149,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "TV",
+                    "Wi-Fi"
+                ]
+            }
+        ],
+        "totalRooms": 83,
+        "availableRooms": 74,
+        "amenities": [
+            "Swimming Pool",
+            "Spa",
+            "Restaurant",
+            "Gym",
+            "AC"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919445351266",
+            "email": "info41@hotel.com",
+            "website": "https://hotel41.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Radisson Blu Jaipur",
+        "category": "Apartment",
+        "location": {
+            "city": "Jaipur",
+            "address": "179 Main Road, Jaipur",
+            "state": "Gujarat",
+            "pincode": "380868"
+        },
+        "description": "Radisson Blu Jaipur offers comfortable stay with modern amenities.",
+        "rating": 4.6,
+        "stars": 4,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,42",
+            "https://source.unsplash.com/400x300/?hotel,lobby,42"
+        ],
+        "roomTypes": [
+            {
+                "type": "Deluxe",
+                "pricePerNight": 8033,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 1847,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 3064,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "AC",
+                    "Mini Bar",
+                    "TV"
+                ]
+            }
+        ],
+        "totalRooms": 102,
+        "availableRooms": 97,
+        "amenities": [
+            "AC",
+            "Swimming Pool",
+            "Wi-Fi",
+            "Parking",
+            "Laundry"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917367991179",
+            "email": "info42@hotel.com",
+            "website": "https://hotel42.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Radisson Blu Jaipur",
+        "category": "Villa",
+        "location": {
+            "city": "Jaipur",
+            "address": "69 Main Road, Jaipur",
+            "state": "Gujarat",
+            "pincode": "386505"
+        },
+        "description": "Radisson Blu Jaipur offers comfortable stay with modern amenities.",
+        "rating": 4.8,
+        "stars": 4,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,43",
+            "https://source.unsplash.com/400x300/?hotel,lobby,43"
+        ],
+        "roomTypes": [
+            {
+                "type": "Family",
+                "pricePerNight": 3190,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 11958,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "TV",
+                    "AC",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 4766,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            }
+        ],
+        "totalRooms": 79,
+        "availableRooms": 69,
+        "amenities": [
+            "Parking",
+            "Swimming Pool",
+            "Restaurant",
+            "Gym",
+            "Spa"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917646651527",
+            "email": "info43@hotel.com",
+            "website": "https://hotel43.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "ITC Grand Udaipur",
+        "category": "Boutique Hotel",
+        "location": {
+            "city": "Udaipur",
+            "address": "110 Main Road, Udaipur",
+            "state": "Gujarat",
+            "pincode": "382099"
+        },
+        "description": "ITC Grand Udaipur offers comfortable stay with modern amenities.",
+        "rating": 4.1,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,44",
+            "https://source.unsplash.com/400x300/?hotel,lobby,44"
+        ],
+        "roomTypes": [
+            {
+                "type": "Deluxe",
+                "pricePerNight": 7684,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Wi-Fi",
+                    "Mini Bar",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 11010,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 2543,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "TV",
+                    "Wi-Fi",
+                    "AC"
+                ]
+            }
+        ],
+        "totalRooms": 44,
+        "availableRooms": 6,
+        "amenities": [
+            "Wi-Fi",
+            "AC",
+            "Swimming Pool",
+            "Gym",
+            "Spa"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Limited",
+        "contactInfo": {
+            "phone": "+918021511329",
+            "email": "info44@hotel.com",
+            "website": "https://hotel44.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Taj Palace Goa",
+        "category": "Villa",
+        "location": {
+            "city": "Goa",
+            "address": "199 Main Road, Goa",
+            "state": "Gujarat",
+            "pincode": "387285"
+        },
+        "description": "Taj Palace Goa offers comfortable stay with modern amenities.",
+        "rating": 3.3,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,45",
+            "https://source.unsplash.com/400x300/?hotel,lobby,45"
+        ],
+        "roomTypes": [
+            {
+                "type": "Double",
+                "pricePerNight": 6001,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Wi-Fi",
+                    "AC",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 4077,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 6674,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            }
+        ],
+        "totalRooms": 96,
+        "availableRooms": 69,
+        "amenities": [
+            "Room Service",
+            "Parking",
+            "Laundry",
+            "Wi-Fi",
+            "Gym"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919299303806",
+            "email": "info45@hotel.com",
+            "website": "https://hotel45.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Oberoi Grand Jaipur",
+        "category": "Resort",
+        "location": {
+            "city": "Jaipur",
+            "address": "123 Main Road, Jaipur",
+            "state": "Gujarat",
+            "pincode": "387819"
+        },
+        "description": "Oberoi Grand Jaipur offers comfortable stay with modern amenities.",
+        "rating": 4.9,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,46",
+            "https://source.unsplash.com/400x300/?hotel,lobby,46"
+        ],
+        "roomTypes": [
+            {
+                "type": "Single",
+                "pricePerNight": 8376,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 3494,
+                "maxOccupancy": 1,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Double",
+                "pricePerNight": 6883,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "Mini Bar",
+                    "AC",
+                    "Wi-Fi"
+                ]
+            }
+        ],
+        "totalRooms": 138,
+        "availableRooms": 124,
+        "amenities": [
+            "Spa",
+            "AC",
+            "Laundry",
+            "Room Service",
+            "Parking"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+919092510972",
+            "email": "info46@hotel.com",
+            "website": "https://hotel46.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Taj Palace Udaipur",
+        "category": "Villa",
+        "location": {
+            "city": "Udaipur",
+            "address": "12 Main Road, Udaipur",
+            "state": "Gujarat",
+            "pincode": "380877"
+        },
+        "description": "Taj Palace Udaipur offers comfortable stay with modern amenities.",
+        "rating": 3.7,
+        "stars": 4,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,47",
+            "https://source.unsplash.com/400x300/?hotel,lobby,47"
+        ],
+        "roomTypes": [
+            {
+                "type": "Family",
+                "pricePerNight": 8494,
+                "maxOccupancy": 3,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "TV"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 8825,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            },
+            {
+                "type": "Deluxe",
+                "pricePerNight": 11807,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "AC",
+                    "Wi-Fi",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 110,
+        "availableRooms": 47,
+        "amenities": [
+            "Wi-Fi",
+            "Parking",
+            "Gym",
+            "AC",
+            "Spa"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917048486039",
+            "email": "info47@hotel.com",
+            "website": "https://hotel47.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "Radisson Blu Udaipur",
+        "category": "Resort",
+        "location": {
+            "city": "Udaipur",
+            "address": "188 Main Road, Udaipur",
+            "state": "Gujarat",
+            "pincode": "393392"
+        },
+        "description": "Radisson Blu Udaipur offers comfortable stay with modern amenities.",
+        "rating": 3.8,
+        "stars": 5,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,48",
+            "https://source.unsplash.com/400x300/?hotel,lobby,48"
+        ],
+        "roomTypes": [
+            {
+                "type": "Double",
+                "pricePerNight": 3919,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "Mini Bar",
+                    "Wi-Fi",
+                    "AC"
+                ]
+            },
+            {
+                "type": "Suite",
+                "pricePerNight": 9389,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Family",
+                "pricePerNight": 11715,
+                "maxOccupancy": 4,
+                "amenities": [
+                    "TV",
+                    "Mini Bar",
+                    "AC"
+                ]
+            }
+        ],
+        "totalRooms": 94,
+        "availableRooms": 63,
+        "amenities": [
+            "Laundry",
+            "Wi-Fi",
+            "AC",
+            "Swimming Pool",
+            "Spa"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917760287200",
+            "email": "info48@hotel.com",
+            "website": "https://hotel48.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    },
+    {
+        "name": "ITC Grand Jaipur",
+        "category": "Apartment",
+        "location": {
+            "city": "Jaipur",
+            "address": "33 Main Road, Jaipur",
+            "state": "Gujarat",
+            "pincode": "388351"
+        },
+        "description": "ITC Grand Jaipur offers comfortable stay with modern amenities.",
+        "rating": 4.4,
+        "stars": 3,
+        "images": [
+            "https://source.unsplash.com/400x300/?hotel,room,49",
+            "https://source.unsplash.com/400x300/?hotel,lobby,49"
+        ],
+        "roomTypes": [
+            {
+                "type": "Suite",
+                "pricePerNight": 11957,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "TV",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Single",
+                "pricePerNight": 2880,
+                "maxOccupancy": 5,
+                "amenities": [
+                    "Mini Bar",
+                    "TV",
+                    "Wi-Fi"
+                ]
+            },
+            {
+                "type": "Executive",
+                "pricePerNight": 11294,
+                "maxOccupancy": 2,
+                "amenities": [
+                    "AC",
+                    "TV",
+                    "Mini Bar"
+                ]
+            }
+        ],
+        "totalRooms": 24,
+        "availableRooms": 15,
+        "amenities": [
+            "Restaurant",
+            "AC",
+            "Spa",
+            "Swimming Pool",
+            "Wi-Fi"
+        ],
+        "checkInTime": "12:00",
+        "checkOutTime": "11:00",
+        "bookingStatus": "Available",
+        "contactInfo": {
+            "phone": "+917145697543",
+            "email": "info49@hotel.com",
+            "website": "https://hotel49.com"
+        },
+        "policies": {
+            "cancellationPolicy": "Free cancellation within 24 hours",
+            "paymentPolicy": "Pay at hotel or online",
+            "checkInInstructions": "Carry valid ID proof"
+        },
+        "isActive": true
+    }
+]

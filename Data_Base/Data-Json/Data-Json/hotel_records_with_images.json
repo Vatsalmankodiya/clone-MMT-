@@ -1,0 +1,3152 @@
+[
+  {
+    "name": "Grand Palace 1",
+    "category": "Villa",
+    "location": {
+      "city": "Mumbai",
+      "address": "140, Main Road, Mumbai",
+      "state": "India",
+      "pincode": "632874"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.8,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1574,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 6029,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 73,
+    "availableRooms": 14,
+    "amenities": [
+      "Room Service",
+      "Restaurant",
+      "Gym",
+      "Spa",
+      "AC"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+918277748278",
+      "email": "hotel1@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-18",
+    "isActive": true
+  },
+  {
+    "name": "Grand Palace 2",
+    "category": "Apartment",
+    "location": {
+      "city": "Jaipur",
+      "address": "108, Main Road, Jaipur",
+      "state": "India",
+      "pincode": "201729"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.3,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1108,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 7331,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 143,
+    "availableRooms": 41,
+    "amenities": [
+      "Laundry",
+      "Wi-Fi",
+      "Spa",
+      "Gym",
+      "AC"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Full",
+    "contactInfo": {
+      "phone": "+917689426373",
+      "email": "hotel2@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-03",
+    "isActive": true
+  },
+  {
+    "name": "Lakeview Hotel 3",
+    "category": "Guest House",
+    "location": {
+      "city": "Delhi",
+      "address": "344, Main Road, Delhi",
+      "state": "India",
+      "pincode": "306352"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.7,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1678,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 6059,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 141,
+    "availableRooms": 35,
+    "amenities": [
+      "Swimming Pool",
+      "Wi-Fi",
+      "AC",
+      "Parking",
+      "Bar"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+917363331812",
+      "email": "hotel3@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-22",
+    "isActive": true
+  },
+  {
+    "name": "Royal Stay 4",
+    "category": "Guest House",
+    "location": {
+      "city": "Delhi",
+      "address": "155, Main Road, Delhi",
+      "state": "India",
+      "pincode": "118635"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.2,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3474,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 7715,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 143,
+    "availableRooms": 102,
+    "amenities": [
+      "AC",
+      "Restaurant",
+      "Gym",
+      "Room Service",
+      "Swimming Pool"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Full",
+    "contactInfo": {
+      "phone": "+918555701556",
+      "email": "hotel4@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-22",
+    "isActive": true
+  },
+  {
+    "name": "Lakeview Hotel 5",
+    "category": "Villa",
+    "location": {
+      "city": "Goa",
+      "address": "381, Main Road, Goa",
+      "state": "India",
+      "pincode": "981075"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.7,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1028,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5600,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 89,
+    "availableRooms": 81,
+    "amenities": [
+      "Laundry",
+      "Swimming Pool",
+      "Room Service",
+      "Restaurant",
+      "Bar"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+917611386871",
+      "email": "hotel5@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-03",
+    "isActive": true
+  },
+  {
+    "name": "Sea View Resort 6",
+    "category": "Apartment",
+    "location": {
+      "city": "Pune",
+      "address": "345, Main Road, Pune",
+      "state": "India",
+      "pincode": "484214"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.6,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1314,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 4029,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 36,
+    "availableRooms": 2,
+    "amenities": [
+      "Spa",
+      "Laundry",
+      "Swimming Pool",
+      "Restaurant",
+      "Wi-Fi"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+918489842337",
+      "email": "hotel6@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-03",
+    "isActive": true
+  },
+  {
+    "name": "Urban Nest 7",
+    "category": "Villa",
+    "location": {
+      "city": "Bangalore",
+      "address": "221, Main Road, Bangalore",
+      "state": "India",
+      "pincode": "912904"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.2,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2343,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5968,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 60,
+    "availableRooms": 32,
+    "amenities": [
+      "Room Service",
+      "Restaurant",
+      "Laundry",
+      "Swimming Pool",
+      "Gym"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+918363453411",
+      "email": "hotel7@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-25",
+    "isActive": true
+  },
+  {
+    "name": "City Inn 8",
+    "category": "Hotel",
+    "location": {
+      "city": "Jaipur",
+      "address": "475, Main Road, Jaipur",
+      "state": "India",
+      "pincode": "992711"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.0,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1789,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 7295,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 117,
+    "availableRooms": 74,
+    "amenities": [
+      "Swimming Pool",
+      "Wi-Fi",
+      "Spa",
+      "Parking",
+      "Room Service"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Full",
+    "contactInfo": {
+      "phone": "+919630603754",
+      "email": "hotel8@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-20",
+    "isActive": true
+  },
+  {
+    "name": "Urban Nest 9",
+    "category": "Apartment",
+    "location": {
+      "city": "Udaipur",
+      "address": "134, Main Road, Udaipur",
+      "state": "India",
+      "pincode": "808448"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.4,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2513,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 4419,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 91,
+    "availableRooms": 8,
+    "amenities": [
+      "Spa",
+      "Laundry",
+      "Room Service",
+      "Parking",
+      "Restaurant"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+917478611630",
+      "email": "hotel9@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-18",
+    "isActive": true
+  },
+  {
+    "name": "Royal Stay 10",
+    "category": "Guest House",
+    "location": {
+      "city": "Ahmedabad",
+      "address": "325, Main Road, Ahmedabad",
+      "state": "India",
+      "pincode": "191471"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.7,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3814,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5085,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 139,
+    "availableRooms": 46,
+    "amenities": [
+      "Room Service",
+      "Wi-Fi",
+      "AC",
+      "Gym",
+      "Bar"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+917207512354",
+      "email": "hotel10@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-29",
+    "isActive": true
+  },
+  {
+    "name": "Lakeview Hotel 11",
+    "category": "Guest House",
+    "location": {
+      "city": "Udaipur",
+      "address": "436, Main Road, Udaipur",
+      "state": "India",
+      "pincode": "680217"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.5,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2600,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 4959,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 69,
+    "availableRooms": 62,
+    "amenities": [
+      "Spa",
+      "Restaurant",
+      "Swimming Pool",
+      "Room Service",
+      "Laundry"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+917853794130",
+      "email": "hotel11@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-05",
+    "isActive": true
+  },
+  {
+    "name": "Royal Stay 12",
+    "category": "Apartment",
+    "location": {
+      "city": "Mumbai",
+      "address": "155, Main Road, Mumbai",
+      "state": "India",
+      "pincode": "101996"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.9,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1200,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 7166,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 35,
+    "availableRooms": 11,
+    "amenities": [
+      "Swimming Pool",
+      "Parking",
+      "Laundry",
+      "Bar",
+      "AC"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+919252537236",
+      "email": "hotel12@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-26",
+    "isActive": true
+  },
+  {
+    "name": "Sea View Resort 13",
+    "category": "Villa",
+    "location": {
+      "city": "Delhi",
+      "address": "241, Main Road, Delhi",
+      "state": "India",
+      "pincode": "447388"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.6,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3085,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 3582,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 142,
+    "availableRooms": 14,
+    "amenities": [
+      "Parking",
+      "Restaurant",
+      "Gym",
+      "Bar",
+      "Swimming Pool"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Full",
+    "contactInfo": {
+      "phone": "+918930826587",
+      "email": "hotel13@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-04",
+    "isActive": true
+  },
+  {
+    "name": "Royal Stay 14",
+    "category": "Boutique Hotel",
+    "location": {
+      "city": "Pune",
+      "address": "492, Main Road, Pune",
+      "state": "India",
+      "pincode": "216426"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.4,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1447,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 7151,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 87,
+    "availableRooms": 9,
+    "amenities": [
+      "AC",
+      "Restaurant",
+      "Parking",
+      "Room Service",
+      "Spa"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+918553572465",
+      "email": "hotel14@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-20",
+    "isActive": true
+  },
+  {
+    "name": "Grand Palace 15",
+    "category": "Apartment",
+    "location": {
+      "city": "Goa",
+      "address": "326, Main Road, Goa",
+      "state": "India",
+      "pincode": "896962"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.5,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1396,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 7596,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 94,
+    "availableRooms": 23,
+    "amenities": [
+      "Bar",
+      "Room Service",
+      "Wi-Fi",
+      "Gym",
+      "Spa"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Full",
+    "contactInfo": {
+      "phone": "+917454615338",
+      "email": "hotel15@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-07",
+    "isActive": true
+  },
+  {
+    "name": "City Inn 16",
+    "category": "Hotel",
+    "location": {
+      "city": "Pune",
+      "address": "96, Main Road, Pune",
+      "state": "India",
+      "pincode": "726866"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.0,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1159,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 3539,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 75,
+    "availableRooms": 16,
+    "amenities": [
+      "Gym",
+      "Bar",
+      "Spa",
+      "Room Service",
+      "AC"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+917308635782",
+      "email": "hotel16@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-22",
+    "isActive": true
+  },
+  {
+    "name": "Royal Stay 17",
+    "category": "Apartment",
+    "location": {
+      "city": "Delhi",
+      "address": "89, Main Road, Delhi",
+      "state": "India",
+      "pincode": "753914"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.7,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3831,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 7577,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 113,
+    "availableRooms": 1,
+    "amenities": [
+      "AC",
+      "Wi-Fi",
+      "Gym",
+      "Parking",
+      "Restaurant"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+918834080089",
+      "email": "hotel17@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-02",
+    "isActive": true
+  },
+  {
+    "name": "Grand Palace 18",
+    "category": "Hotel",
+    "location": {
+      "city": "Delhi",
+      "address": "93, Main Road, Delhi",
+      "state": "India",
+      "pincode": "325927"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.1,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3518,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5011,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 47,
+    "availableRooms": 15,
+    "amenities": [
+      "Swimming Pool",
+      "Gym",
+      "AC",
+      "Parking",
+      "Laundry"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+917357901694",
+      "email": "hotel18@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-26",
+    "isActive": true
+  },
+  {
+    "name": "Lakeview Hotel 19",
+    "category": "Guest House",
+    "location": {
+      "city": "Jaipur",
+      "address": "1, Main Road, Jaipur",
+      "state": "India",
+      "pincode": "786123"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.4,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1847,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 3234,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 146,
+    "availableRooms": 10,
+    "amenities": [
+      "Swimming Pool",
+      "Bar",
+      "Wi-Fi",
+      "Gym",
+      "Spa"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Full",
+    "contactInfo": {
+      "phone": "+919848432112",
+      "email": "hotel19@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-19",
+    "isActive": true
+  },
+  {
+    "name": "Urban Nest 20",
+    "category": "Resort",
+    "location": {
+      "city": "Goa",
+      "address": "36, Main Road, Goa",
+      "state": "India",
+      "pincode": "941769"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.7,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1362,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 3091,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 96,
+    "availableRooms": 24,
+    "amenities": [
+      "AC",
+      "Bar",
+      "Gym",
+      "Parking",
+      "Spa"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Full",
+    "contactInfo": {
+      "phone": "+919926117236",
+      "email": "hotel20@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-06",
+    "isActive": true
+  },
+  {
+    "name": "Sea View Resort 21",
+    "category": "Villa",
+    "location": {
+      "city": "Ahmedabad",
+      "address": "280, Main Road, Ahmedabad",
+      "state": "India",
+      "pincode": "648506"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.8,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2364,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 6376,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 21,
+    "availableRooms": 18,
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Swimming Pool",
+      "AC",
+      "Room Service"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+917953267229",
+      "email": "hotel21@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-01",
+    "isActive": true
+  },
+  {
+    "name": "Royal Stay 22",
+    "category": "Apartment",
+    "location": {
+      "city": "Udaipur",
+      "address": "314, Main Road, Udaipur",
+      "state": "India",
+      "pincode": "381831"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.4,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1752,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 7407,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 41,
+    "availableRooms": 15,
+    "amenities": [
+      "Parking",
+      "Gym",
+      "Wi-Fi",
+      "Room Service",
+      "Bar"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Full",
+    "contactInfo": {
+      "phone": "+919492771083",
+      "email": "hotel22@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-22",
+    "isActive": true
+  },
+  {
+    "name": "Sea View Resort 23",
+    "category": "Villa",
+    "location": {
+      "city": "Ahmedabad",
+      "address": "2, Main Road, Ahmedabad",
+      "state": "India",
+      "pincode": "977115"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.8,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3971,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 3215,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 150,
+    "availableRooms": 43,
+    "amenities": [
+      "Restaurant",
+      "Room Service",
+      "Laundry",
+      "Wi-Fi",
+      "AC"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+917289475233",
+      "email": "hotel23@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-22",
+    "isActive": true
+  },
+  {
+    "name": "Royal Stay 24",
+    "category": "Resort",
+    "location": {
+      "city": "Mumbai",
+      "address": "249, Main Road, Mumbai",
+      "state": "India",
+      "pincode": "432885"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.6,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1483,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 4634,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 32,
+    "availableRooms": 6,
+    "amenities": [
+      "Gym",
+      "Wi-Fi",
+      "Bar",
+      "Restaurant",
+      "Swimming Pool"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+917000862349",
+      "email": "hotel24@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-01",
+    "isActive": true
+  },
+  {
+    "name": "Urban Nest 25",
+    "category": "Resort",
+    "location": {
+      "city": "Goa",
+      "address": "151, Main Road, Goa",
+      "state": "India",
+      "pincode": "840276"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.5,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1493,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5878,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 97,
+    "availableRooms": 33,
+    "amenities": [
+      "Parking",
+      "Wi-Fi",
+      "Laundry",
+      "AC",
+      "Swimming Pool"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+918707131471",
+      "email": "hotel25@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-05",
+    "isActive": true
+  },
+  {
+    "name": "City Inn 26",
+    "category": "Boutique Hotel",
+    "location": {
+      "city": "Mumbai",
+      "address": "309, Main Road, Mumbai",
+      "state": "India",
+      "pincode": "604166"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.3,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2256,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 3752,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 136,
+    "availableRooms": 27,
+    "amenities": [
+      "Laundry",
+      "Wi-Fi",
+      "Room Service",
+      "Spa",
+      "Parking"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+917629036325",
+      "email": "hotel26@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-01",
+    "isActive": true
+  },
+  {
+    "name": "Urban Nest 27",
+    "category": "Apartment",
+    "location": {
+      "city": "Jaipur",
+      "address": "424, Main Road, Jaipur",
+      "state": "India",
+      "pincode": "503109"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.7,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1593,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5500,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 123,
+    "availableRooms": 0,
+    "amenities": [
+      "AC",
+      "Restaurant",
+      "Gym",
+      "Room Service",
+      "Parking"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+918388634395",
+      "email": "hotel27@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-21",
+    "isActive": true
+  },
+  {
+    "name": "Sea View Resort 28",
+    "category": "Hotel",
+    "location": {
+      "city": "Jaipur",
+      "address": "355, Main Road, Jaipur",
+      "state": "India",
+      "pincode": "449473"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.7,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3306,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 6311,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 132,
+    "availableRooms": 123,
+    "amenities": [
+      "Laundry",
+      "Gym",
+      "Parking",
+      "Wi-Fi",
+      "Bar"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+919452808440",
+      "email": "hotel28@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-06",
+    "isActive": true
+  },
+  {
+    "name": "Royal Stay 29",
+    "category": "Hotel",
+    "location": {
+      "city": "Ahmedabad",
+      "address": "483, Main Road, Ahmedabad",
+      "state": "India",
+      "pincode": "360115"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.9,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1097,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5862,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 98,
+    "availableRooms": 62,
+    "amenities": [
+      "Gym",
+      "Laundry",
+      "Parking",
+      "Wi-Fi",
+      "Restaurant"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+918565305554",
+      "email": "hotel29@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-04",
+    "isActive": true
+  },
+  {
+    "name": "Grand Palace 30",
+    "category": "Hotel",
+    "location": {
+      "city": "Goa",
+      "address": "351, Main Road, Goa",
+      "state": "India",
+      "pincode": "366185"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.3,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2751,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 3480,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 97,
+    "availableRooms": 75,
+    "amenities": [
+      "Room Service",
+      "Laundry",
+      "AC",
+      "Bar",
+      "Wi-Fi"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Full",
+    "contactInfo": {
+      "phone": "+919517480207",
+      "email": "hotel30@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-06",
+    "isActive": true
+  },
+  {
+    "name": "Lakeview Hotel 31",
+    "category": "Boutique Hotel",
+    "location": {
+      "city": "Udaipur",
+      "address": "437, Main Road, Udaipur",
+      "state": "India",
+      "pincode": "910632"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.0,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3492,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 4237,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 137,
+    "availableRooms": 123,
+    "amenities": [
+      "Spa",
+      "Wi-Fi",
+      "AC",
+      "Restaurant",
+      "Room Service"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+918595731625",
+      "email": "hotel31@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-19",
+    "isActive": true
+  },
+  {
+    "name": "Urban Nest 32",
+    "category": "Boutique Hotel",
+    "location": {
+      "city": "Pune",
+      "address": "328, Main Road, Pune",
+      "state": "India",
+      "pincode": "873028"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.9,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2292,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5945,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 138,
+    "availableRooms": 136,
+    "amenities": [
+      "Gym",
+      "Restaurant",
+      "Parking",
+      "AC",
+      "Spa"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+918665918132",
+      "email": "hotel32@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-26",
+    "isActive": true
+  },
+  {
+    "name": "Lakeview Hotel 33",
+    "category": "Boutique Hotel",
+    "location": {
+      "city": "Goa",
+      "address": "44, Main Road, Goa",
+      "state": "India",
+      "pincode": "321076"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.1,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3751,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 6503,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 87,
+    "availableRooms": 46,
+    "amenities": [
+      "Wi-Fi",
+      "AC",
+      "Swimming Pool",
+      "Bar",
+      "Gym"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+918206382768",
+      "email": "hotel33@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-26",
+    "isActive": true
+  },
+  {
+    "name": "Lakeview Hotel 34",
+    "category": "Villa",
+    "location": {
+      "city": "Mumbai",
+      "address": "344, Main Road, Mumbai",
+      "state": "India",
+      "pincode": "277836"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.3,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2724,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5561,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 119,
+    "availableRooms": 15,
+    "amenities": [
+      "Parking",
+      "Room Service",
+      "Gym",
+      "AC",
+      "Swimming Pool"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+917810433909",
+      "email": "hotel34@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-01",
+    "isActive": true
+  },
+  {
+    "name": "Royal Stay 35",
+    "category": "Hotel",
+    "location": {
+      "city": "Goa",
+      "address": "479, Main Road, Goa",
+      "state": "India",
+      "pincode": "700444"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.1,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3457,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 6156,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 103,
+    "availableRooms": 6,
+    "amenities": [
+      "Bar",
+      "Swimming Pool",
+      "AC",
+      "Restaurant",
+      "Wi-Fi"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+917397145164",
+      "email": "hotel35@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-28",
+    "isActive": true
+  },
+  {
+    "name": "City Inn 36",
+    "category": "Hotel",
+    "location": {
+      "city": "Udaipur",
+      "address": "112, Main Road, Udaipur",
+      "state": "India",
+      "pincode": "768967"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.1,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2887,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 4847,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 104,
+    "availableRooms": 35,
+    "amenities": [
+      "Restaurant",
+      "Room Service",
+      "Gym",
+      "Wi-Fi",
+      "Swimming Pool"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+918267165485",
+      "email": "hotel36@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-20",
+    "isActive": true
+  },
+  {
+    "name": "Urban Nest 37",
+    "category": "Resort",
+    "location": {
+      "city": "Goa",
+      "address": "201, Main Road, Goa",
+      "state": "India",
+      "pincode": "617106"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.3,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2499,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5871,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 46,
+    "availableRooms": 26,
+    "amenities": [
+      "Swimming Pool",
+      "Spa",
+      "Parking",
+      "Gym",
+      "Restaurant"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+917128254900",
+      "email": "hotel37@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-03",
+    "isActive": true
+  },
+  {
+    "name": "Grand Palace 38",
+    "category": "Boutique Hotel",
+    "location": {
+      "city": "Pune",
+      "address": "99, Main Road, Pune",
+      "state": "India",
+      "pincode": "161613"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.3,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3824,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 7489,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 141,
+    "availableRooms": 25,
+    "amenities": [
+      "Laundry",
+      "Restaurant",
+      "Room Service",
+      "AC",
+      "Swimming Pool"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Full",
+    "contactInfo": {
+      "phone": "+919249125227",
+      "email": "hotel38@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-22",
+    "isActive": true
+  },
+  {
+    "name": "Urban Nest 39",
+    "category": "Hotel",
+    "location": {
+      "city": "Jaipur",
+      "address": "269, Main Road, Jaipur",
+      "state": "India",
+      "pincode": "414561"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.6,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3004,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 7001,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 135,
+    "availableRooms": 107,
+    "amenities": [
+      "Swimming Pool",
+      "Parking",
+      "Laundry",
+      "Restaurant",
+      "Wi-Fi"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+919363245234",
+      "email": "hotel39@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-01",
+    "isActive": true
+  },
+  {
+    "name": "Lakeview Hotel 40",
+    "category": "Villa",
+    "location": {
+      "city": "Udaipur",
+      "address": "54, Main Road, Udaipur",
+      "state": "India",
+      "pincode": "608094"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.4,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1222,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 6504,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 76,
+    "availableRooms": 74,
+    "amenities": [
+      "Parking",
+      "Wi-Fi",
+      "Restaurant",
+      "Gym",
+      "Bar"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+919905749046",
+      "email": "hotel40@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-22",
+    "isActive": true
+  },
+  {
+    "name": "City Inn 41",
+    "category": "Resort",
+    "location": {
+      "city": "Jaipur",
+      "address": "182, Main Road, Jaipur",
+      "state": "India",
+      "pincode": "553751"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.7,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3839,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 4076,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 79,
+    "availableRooms": 14,
+    "amenities": [
+      "AC",
+      "Laundry",
+      "Restaurant",
+      "Bar",
+      "Swimming Pool"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Limited",
+    "contactInfo": {
+      "phone": "+917906723109",
+      "email": "hotel41@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-20",
+    "isActive": true
+  },
+  {
+    "name": "Grand Palace 42",
+    "category": "Resort",
+    "location": {
+      "city": "Goa",
+      "address": "36, Main Road, Goa",
+      "state": "India",
+      "pincode": "895903"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.3,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1785,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 4080,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 71,
+    "availableRooms": 18,
+    "amenities": [
+      "AC",
+      "Bar",
+      "Swimming Pool",
+      "Room Service",
+      "Wi-Fi"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Full",
+    "contactInfo": {
+      "phone": "+919215240557",
+      "email": "hotel42@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-23",
+    "isActive": true
+  },
+  {
+    "name": "City Inn 43",
+    "category": "Villa",
+    "location": {
+      "city": "Goa",
+      "address": "299, Main Road, Goa",
+      "state": "India",
+      "pincode": "337111"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.7,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3681,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5281,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 82,
+    "availableRooms": 38,
+    "amenities": [
+      "Swimming Pool",
+      "Spa",
+      "Restaurant",
+      "Wi-Fi",
+      "AC"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Full",
+    "contactInfo": {
+      "phone": "+919869614309",
+      "email": "hotel43@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-07",
+    "isActive": true
+  },
+  {
+    "name": "Grand Palace 44",
+    "category": "Resort",
+    "location": {
+      "city": "Mumbai",
+      "address": "316, Main Road, Mumbai",
+      "state": "India",
+      "pincode": "200099"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.6,
+    "stars": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2462,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5275,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 121,
+    "availableRooms": 120,
+    "amenities": [
+      "Restaurant",
+      "Spa",
+      "Laundry",
+      "Wi-Fi",
+      "Swimming Pool"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+918496671409",
+      "email": "hotel44@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-27",
+    "isActive": true
+  },
+  {
+    "name": "Sea View Resort 45",
+    "category": "Villa",
+    "location": {
+      "city": "Jaipur",
+      "address": "19, Main Road, Jaipur",
+      "state": "India",
+      "pincode": "602777"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.3,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3581,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 7823,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 115,
+    "availableRooms": 93,
+    "amenities": [
+      "Bar",
+      "Spa",
+      "AC",
+      "Laundry",
+      "Room Service"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+918298811565",
+      "email": "hotel45@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-03",
+    "isActive": true
+  },
+  {
+    "name": "City Inn 46",
+    "category": "Boutique Hotel",
+    "location": {
+      "city": "Ahmedabad",
+      "address": "347, Main Road, Ahmedabad",
+      "state": "India",
+      "pincode": "297658"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.5,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2612,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5933,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 45,
+    "availableRooms": 7,
+    "amenities": [
+      "Laundry",
+      "Gym",
+      "Spa",
+      "Wi-Fi",
+      "Swimming Pool"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Full",
+    "contactInfo": {
+      "phone": "+917001507698",
+      "email": "hotel46@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-30",
+    "isActive": true
+  },
+  {
+    "name": "City Inn 47",
+    "category": "Apartment",
+    "location": {
+      "city": "Udaipur",
+      "address": "447, Main Road, Udaipur",
+      "state": "India",
+      "pincode": "595949"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.2,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 3675,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5930,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 31,
+    "availableRooms": 20,
+    "amenities": [
+      "Parking",
+      "Bar",
+      "Swimming Pool",
+      "Wi-Fi",
+      "Laundry"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+919479361450",
+      "email": "hotel47@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-05-04",
+    "isActive": true
+  },
+  {
+    "name": "City Inn 48",
+    "category": "Hotel",
+    "location": {
+      "city": "Mumbai",
+      "address": "325, Main Road, Mumbai",
+      "state": "India",
+      "pincode": "899084"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.8,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2241,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 5148,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 118,
+    "availableRooms": 89,
+    "amenities": [
+      "Spa",
+      "Swimming Pool",
+      "AC",
+      "Bar",
+      "Gym"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+919743585112",
+      "email": "hotel48@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-26",
+    "isActive": true
+  },
+  {
+    "name": "City Inn 49",
+    "category": "Boutique Hotel",
+    "location": {
+      "city": "Pune",
+      "address": "103, Main Road, Pune",
+      "state": "India",
+      "pincode": "430805"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 4.3,
+    "stars": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 2893,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 6099,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 23,
+    "availableRooms": 6,
+    "amenities": [
+      "Room Service",
+      "Spa",
+      "Gym",
+      "Parking",
+      "Swimming Pool"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+919622191000",
+      "email": "hotel49@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-21",
+    "isActive": true
+  },
+  {
+    "name": "Royal Stay 50",
+    "category": "Boutique Hotel",
+    "location": {
+      "city": "Bangalore",
+      "address": "354, Main Road, Bangalore",
+      "state": "India",
+      "pincode": "250274"
+    },
+    "description": "A comfortable and luxurious stay with modern amenities.",
+    "rating": 3.7,
+    "stars": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461"
+    ],
+    "roomTypes": [
+      {
+        "type": "Single",
+        "pricePerNight": 1760,
+        "maxOccupancy": 1,
+        "amenities": [
+          "Wi-Fi",
+          "AC"
+        ]
+      },
+      {
+        "type": "Deluxe",
+        "pricePerNight": 3430,
+        "maxOccupancy": 3,
+        "amenities": [
+          "Wi-Fi",
+          "AC",
+          "TV"
+        ]
+      }
+    ],
+    "totalRooms": 62,
+    "availableRooms": 6,
+    "amenities": [
+      "Bar",
+      "Wi-Fi",
+      "AC",
+      "Laundry",
+      "Swimming Pool"
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00",
+    "bookingStatus": "Available",
+    "contactInfo": {
+      "phone": "+917980962902",
+      "email": "hotel50@example.com",
+      "website": "https://example.com"
+    },
+    "policies": {
+      "cancellationPolicy": "Free cancellation within 24 hours.",
+      "paymentPolicy": "Pay at hotel or online.",
+      "checkInInstructions": "Carry valid ID proof."
+    },
+    "date": "2026-04-30",
+    "isActive": true
+  }
+]
